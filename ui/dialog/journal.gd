@@ -27,18 +27,22 @@ static func available() -> PackedStringArray:
 	Progress.ensure_loaded()
 	var out := PackedStringArray()
 	for id in Progress.docs:
-		if id == MATCHBOOK or ResourceLoader.exists(id):
+		if id == MATCHBOOK or id.begins_with(Secrets.PREFIX) or ResourceLoader.exists(id):
 			out.append(id)
 	return out
 
 
 static func title(id: String) -> String:
+	if id.begins_with(Secrets.PREFIX):   # nájdená fotka (world/secrets/secrets.gd)
+		return Secrets.title(id.trim_prefix(Secrets.PREFIX))
 	if ENTRIES.has(id):
 		return ENTRIES[id][0]
 	return id.get_file().get_basename().trim_suffix("_big").replace("_", " ").to_upper()
 
 
 static func chapter(id: String) -> String:
+	if id.begins_with(Secrets.PREFIX):
+		return ["", "I", "II", "III", "IV"][clampi(Secrets.chapter(id.trim_prefix(Secrets.PREFIX)), 0, 4)]
 	if ENTRIES.has(id):
 		return ENTRIES[id][1]
 	const ROMAN := ["I", "II", "III", "IV"]
@@ -53,6 +57,8 @@ static func open(parent: Node, id: String) -> ReadCard:
 	var c: ReadCard
 	if id == MATCHBOOK:
 		c = ReadCard.open_card(parent, Level2.matchbook_card())
+	elif id.begins_with(Secrets.PREFIX):
+		c = ReadCard.open_card(parent, Secrets.card(id.trim_prefix(Secrets.PREFIX)))
 	elif ResourceLoader.exists(id):
 		c = ReadCard.open(parent, load(id) as Texture2D, false)
 	if c:

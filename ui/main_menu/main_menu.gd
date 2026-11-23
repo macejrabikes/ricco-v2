@@ -158,6 +158,7 @@ func _start(path: String) -> void:
 	Level2.reset()
 	Level3.reset()
 	Level4.reset()
+	RunStats.reset()   # nová hra / kapitola – štatistiky od nuly (settings/run_stats.gd)
 	get_viewport().gui_release_focus()
 	LoadingScreen.go(get_tree(), path, 0.4)
 

@@ -11,6 +11,8 @@ static var seen: PackedStringArray = []       ## zbrane, ktoré si hráč už po
 static var chapter: int = 0                   ## posledná rozohratá kapitola (0 = ešte nehral, CONTINUE sa neukáže)
 static var tips: PackedStringArray = []       ## okná „nová schopnosť“, ktoré už hráč videl (ui/dialog/ability_popup.gd)
 static var docs: PackedStringArray = []       ## prečítané dokumenty v poradí (ReadCard → denník v pause menu)
+static var secrets: PackedStringArray = []    ## nájdené tajomstvá – fotky rodiny Vito (world/secrets/secrets.gd)
+static var best_grades: Dictionary = {}       ## kapitola → najlepšia známka (S, A, B, C, D) z obrazovky na konci kapitoly
 static var _loaded: bool = false
 
 
@@ -26,6 +28,8 @@ static func ensure_loaded() -> void:
 	chapter = int(cfg.get_value("story", "chapter", 0))
 	tips = PackedStringArray(cfg.get_value("tips", "seen", []))
 	docs = PackedStringArray(cfg.get_value("journal", "docs", []))
+	secrets = PackedStringArray(cfg.get_value("secrets", "found", []))
+	best_grades = cfg.get_value("story", "best_grades", {})
 
 
 static func save() -> void:
@@ -36,6 +40,8 @@ static func save() -> void:
 	cfg.set_value("story", "chapter", chapter)
 	cfg.set_value("tips", "seen", Array(tips))
 	cfg.set_value("journal", "docs", Array(docs))
+	cfg.set_value("secrets", "found", Array(secrets))
+	cfg.set_value("story", "best_grades", best_grades)
 	cfg.save(PATH)
 
 
@@ -94,3 +100,30 @@ static func add_doc(id: String) -> void:
 		return
 	docs.append(id)
 	save()
+
+
+## Tajomstvo (fotka) nájdené – ostane nájdené navždy, v leveli sa už neukáže
+static func find_secret(id: String) -> bool:
+	ensure_loaded()
+	if id in secrets:
+		return false
+	secrets.append(id)
+	save()
+	return true
+
+
+static func has_secret(id: String) -> bool:
+	ensure_loaded()
+	return id in secrets
+
+
+## Známka z konca kapitoly – uloží sa, len ak je lepšia. Vráti true pri novom rekorde.
+static func record_grade(ch: int, grade: String) -> bool:
+	ensure_loaded()
+	const ORDER := ["D", "C", "B", "A", "S"]
+	var old: String = best_grades.get(ch, "")
+	if old != "" and ORDER.find(old) >= ORDER.find(grade):
+		return false
+	best_grades[ch] = grade
+	save()
+	return true

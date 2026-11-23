@@ -751,7 +751,7 @@ func _dive() -> void:
 	await t2.finished
 	Level3.reset()
 	Level4.reset()
-	LoadingScreen.go(get_tree(), CHAPTER_4, 0.6)
+	ChapterEnd.finish(self, 3, CHAPTER_4)   # štatistiky a známka (ui/chapter_end.gd), potom kapitola IV
 
 
 ## Hláška len raz za tento pokus (po smrti znova – na rozdiel od _once)

@@ -160,7 +160,7 @@ func _titles(black: ColorRect) -> void:
 	await tw.finished
 	Level2.reset()
 	Level3.reset()
-	LoadingScreen.go(get_tree(), CHAPTER_3, 0.6)
+	ChapterEnd.finish(self, 2, CHAPTER_3)   # štatistiky a známka (ui/chapter_end.gd), potom kapitola III
 
 
 func _label(t: String, size: int, col: Color, dy: float) -> Label:

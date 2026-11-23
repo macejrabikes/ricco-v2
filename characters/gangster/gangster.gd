@@ -550,6 +550,8 @@ func _physics_process(delta: float) -> void:
 func _alert() -> void:
 	if state in [State.PATROL, State.IDLE, State.STUN, State.INVESTIGATE]:
 		_show_alert_mark()
+		if state != State.STUN:
+			RunStats.alerted()   # štatistika kapitoly – koľkokrát si ťa všimli
 	if whistle and not _whistled:
 		_blow_whistle()
 	if _question_mark:
@@ -1319,6 +1321,7 @@ func _knock_hat(dir: Vector2) -> void:
 
 func _die(dir: Vector2, quiet: bool = false) -> void:
 	state = State.DEAD
+	RunStats.kill(quiet)   # štatistika kapitoly (settings/run_stats.gd)
 	if _question_mark:
 		_question_mark.visible = false
 	_notify_allies(quiet)

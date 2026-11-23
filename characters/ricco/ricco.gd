@@ -1001,8 +1001,10 @@ func _shoot() -> void:
 	_store_ammo()
 	ammo_changed.emit(ammo_in_mag, ammo_reserve, false)
 	var pellets: int = weapon.pellets * shells
+	var shot_id: int = RunStats.shot()   # štatistika kapitoly – presnosť (settings/run_stats.gd)
 	for i in pellets:
 		var b := bullet_scene.instantiate()
+		b.shot_id = shot_id
 		# broky sa rozložia do vejára, jedna guľka má len malý náhodný rozptyl;
 		# po jednom (SEMI) je samopal presnejší, dve hlavne naraz rozhodia vejár o trochu širšie
 		var spread: float = (weapon.spread_deg * (0.6 if semi else 1.0) + _bloom) * (1.2 if shells == 2 else 1.0) \
@@ -2559,6 +2561,7 @@ func _die() -> void:
 	sprite.play(&"death")
 	Sfx.play(&"death")
 	died.emit()
+	RunStats.died()
 	DeathPrompt.start(self, respawn_delay)   # [F] TRY AGAIN – hneď znova, inak reštart po respawn_delay (počas pauzy stojí)
 
 

@@ -23,6 +23,7 @@ var _traveled: float = 0.0
 
 var direction: Vector2 = Vector2.RIGHT
 var shooter: CollisionObject2D = null
+var shot_id: int = 0   ## Riccov výstrel (RunStats.shot) – zásah tela sa zaráta do presnosti; 0 = guľka nepriateľa
 ## Odkiaľ guľka „naozaj“ vyletela (napr. rameno strelca). Prvý lúč ide odtiaľto, nie od ústia hlavne –
 ## inak nepriateľ, ktorý stojí tesne pri hlavni (ústie je už za ním / v ňom), nedostane zásah.
 var origin: Vector2 = Vector2.INF
@@ -57,6 +58,8 @@ func _physics_process(delta: float) -> void:
 	global_position = hit.position
 	var target: Object = hit.collider
 	if target.has_method("take_hit_at") or target.has_method("take_hit"):
+		if shot_id > 0 and target is CharacterBody2D:
+			RunStats.hit(shot_id)
 		if target.has_method("take_hit_at"):
 			target.take_hit_at(damage * _falloff(), direction, hit.position)   # gangster vo veste rozlíši trup a hlavu
 		else:

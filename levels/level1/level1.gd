@@ -284,7 +284,7 @@ func chapter_end() -> void:
 	tw.tween_callback(func():
 		checkpoint = 0
 		Level2.reset()
-		LoadingScreen.go(get_tree(), LEVEL_2, 0.6))
+		ChapterEnd.finish(self, 1, LEVEL_2))   # štatistiky a známka (ui/chapter_end.gd), potom kapitola II
 
 
 func _on_end(body: Node) -> void:

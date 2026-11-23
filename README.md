@@ -10,7 +10,7 @@
 <p align="center">
   <img alt="Godot 4.7" src="https://img.shields.io/badge/Godot-4.7-478CBF?logo=godotengine&logoColor=white">
   <img alt="Status" src="https://img.shields.io/badge/status-chapters%20I%E2%80%93III%20playable%2C%20IV%20in%20progress-c79947">
-  <img alt="Platform" src="https://img.shields.io/badge/platform-PC-555">
+  <img alt="Platform" src="https://img.shields.io/badge/platform-Windows%20%7C%20macOS%20%7C%20Linux-555">
 </p>
 
 ---
@@ -68,7 +68,7 @@ All keys can be changed in **Settings → Controls**.
 
 <p align="center"><img src="docs/media/h_tech.png" alt="Tech" width="100%"></p>
 
-**Godot 4.7**, statically typed GDScript, PC only, pixel art at **640×360**.
+**Godot 4.7**, statically typed GDScript, Windows / macOS / Linux, pixel art at **640×360**.
 Addon: [Phantom Camera](https://github.com/ramokz/phantom-camera) (camera follow and limits). Everything else – enemy AI, dialogues, HUD – is plain GDScript.
 
 **Play:** grab the latest build from [Releases](../../releases), or run it from source:

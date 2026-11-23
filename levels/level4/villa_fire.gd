@@ -216,4 +216,4 @@ func _end_chapter() -> void:
 	tw.tween_property(cont, "modulate:a", 0.0, 0.8)
 	await tw.finished
 	reset()
-	LoadingScreen.go(get_tree(), MAIN_MENU, 0.6)
+	ChapterEnd.finish(self, 4, MAIN_MENU)   # štatistiky a známka (ui/chapter_end.gd), potom menu
