@@ -15,6 +15,7 @@ const ROWS := [
 	[[&"weapon_last"], "posledná zbraň"],
 	[[&"fire_mode"], "režim streľby (AUTO/SEMI, 1 alebo 2 hlavne, akimbo)"],
 	[[&"focus"], "spomalenie – duch Dona"],
+	[[&"flare"], "svetlica (kapitola V – od Bennyho)"],
 	[[&"slide"], "šmyk po bruchu"],
 	[[&"sneak"], "zakrádanie (drž), pri debne = kryt"],
 	[[&"takedown"], "použiť, zneškodniť zozadu, vymeniť zbraň"],

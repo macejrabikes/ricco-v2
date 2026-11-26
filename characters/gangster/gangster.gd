@@ -69,6 +69,7 @@ enum State { PATROL, IDLE, AIM, SHOOT, COOLDOWN, CHASE, WINDUP, PUNCH, RECOVER, 
 @export var passive: bool = false                 ## Ricca si nevšíma (napr. vyhadzovač pred pizzeriou) – kým ho Ricco nezasiahne
 @export var relentless: bool = false              ## stále vie, kde Ricco je, a ide po ňom (poskoci Big Lou na lodi – nedajú sa zaskočiť zozadu)
 @export var whistle: bool = false                 ## policajt: keď Ricca prvý raz zbadá, zapíska a privolá ostatných v okolí (WHISTLE_RANGE)
+@export var arrests: bool = false                 ## policajt v Chicagu (kapitola V): úder Ricca nezraní, ale zatkne – kapitola od začiatku (world/police/arrest.gd)
 
 @export_group("Armor & cold")
 @export var vest: bool = false                    ## nepriestrelná vesta (dobová, plátovaná pod sakom) – do trupu len vest_factor damage, hlava a nohy nie
@@ -128,6 +129,11 @@ const RIGS := {
 	"mike": {"torso": Vector2(11, 26), "hat": Vector2(8, 8)},   # Iron Mike – stavbyvedúci (vesta, kravata, tvrdý klobúk) – characters/iron_mike/
 	"widow": {"torso": Vector2(23, 28), "hat": Vector2(8, 8)},   # Margaret Vito – smútočné šaty po zem (sukňa je v torze), cloche so závojom – characters/margaret/
 	"mancini": {"torso": Vector2(11, 26), "hat": Vector2(8, 8)},   # consigliere Salvatore Mancini – sivý trojdielny oblek, okuliare, fedora (kapitola IV – útes) – _art_src/make_mancini_parts.py
+	"overcoat": {"torso": Vector2(14, 27), "hat": Vector2(13, 10)},   # Manciniho chlapi v Chicagu – dlhý tmavý kabát, biely šál, hnedá fedora (kapitola V) – _art_src/ch5/art_people5.py
+	"trucker": {"torso": Vector2(14, 28), "hat": Vector2(8, 8)},   # šofér pivného konvoja – kožená bunda s kožušinovým golierom, čiapka (kapitola V)
+	"brewer": {"torso": Vector2(14, 28), "hat": Vector2(8, 8)},   # pivovarník s hasičským hákom (hook) – gumená zástera, biela čiapka (kapitola V – pivovar)
+	"mickey": {"torso": Vector2(11, 26), "hat": Vector2(8, 8)},   # Mickey Brennan – zelená vesta, vyhrnuté rukávy, nôž (bat.png), ryšavý (kapitola V – boss) – characters/brennan/
+	"paddy": {"torso": Vector2(14, 27), "hat": Vector2(13, 10)},   # Paddy Brennan – tvídový kabát, ryšavá brada, buřinka, brokovnica (kapitola V – boss)
 }
 ## Pózy dvojdielnych rúk: [nadlaktie predné, predlaktie predné, nadlaktie zadné, predlaktie zadné, náklon px]
 ## uhly sú v kostre otočenej doprava (0 = vpred, PI/2 = dole), predlaktie má globálny uhol
@@ -1078,6 +1084,9 @@ func _punch() -> void:
 	if bat:
 		_bat_smear()
 	if signf(dx) == facing and absf(dx) < punch_range + 8.0 and absf(player.global_position.y - global_position.y) < 40.0:
+		if arrests:
+			Arrest.start(self, player)   # chytí ho za golier – GAME OVER, kapitola od začiatku
+			return
 		Sfx.play(&"punch_hit", global_position)
 		if player.has_method("take_damage"):
 			player.take_damage(melee_damage, global_position + Vector2(0, -30))
@@ -1322,6 +1331,8 @@ func _knock_hat(dir: Vector2) -> void:
 func _die(dir: Vector2, quiet: bool = false) -> void:
 	state = State.DEAD
 	RunStats.kill(quiet)   # štatistika kapitoly (settings/run_stats.gd)
+	if arrests and not quiet:
+		RunStats.cop_killed()   # zastrelený policajt (kapitola V) znižuje známku – omráčený nie
 	if _question_mark:
 		_question_mark.visible = false
 	_notify_allies(quiet)

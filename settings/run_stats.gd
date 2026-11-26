@@ -21,6 +21,7 @@ static var hits: int = 0           ## výstrely, ktoré niekoho trafili
 static var deaths: int = 0
 static var alerts: int = 0         ## koľkokrát si ťa niekto všimol
 static var secrets: int = 0        ## tajomstvá nájdené v tejto kapitole teraz
+static var cops: int = 0           ## zabití policajti (kapitola V – sú podplatení, ale stále sú to policajti: znižuje známku)
 
 static var _last_hit_shot: int = -1
 
@@ -36,6 +37,7 @@ static func reset() -> void:
 	deaths = 0
 	alerts = 0
 	secrets = 0
+	cops = 0
 	_last_hit_shot = -1
 
 
@@ -70,6 +72,10 @@ static func kill(quiet: bool) -> void:
 	kills += 1
 	if quiet:
 		takedowns += 1
+
+
+static func cop_killed() -> void:
+	cops += 1
 
 
 static func died() -> void:

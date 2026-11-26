@@ -1,0 +1,6 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://weapons/flare/flare_projectile.gd" id="1_f"]
+
+[node name="Flare" type="Node2D"]
+script = ExtResource("1_f")

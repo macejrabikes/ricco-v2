@@ -1,7 +1,7 @@
 class_name Objectives
 ## Aktuálny cieľ (vpravo hore v HUD – ui/hud/objective_box.gd) a kam ukazuje šípka „kam ďalej“ (ui/hud/guide_arrow.gd).
 ## Ciele sa nezapisujú v leveloch – vyberajú sa podľa toho, čo už levely ukladajú: checkpoint kapitoly
-## (Level1–4.checkpoint) a pár príznakov (Level2.clue_found, ledger_read, escape_stage…). Platí POSLEDNÉ pravidlo, ktoré sedí.
+## (Level1–5.checkpoint) a pár príznakov (Level2.clue_found, ledger_read, escape_stage…). Platí POSLEDNÉ pravidlo, ktoré sedí.
 ##
 ## Pravidlo: [od_checkpointu, podmienka (Callable alebo null), text, ciele]
 ## Ciele = mená uzlov v scéne, skúšajú sa po poradí, prvý nájdený vyhráva:
@@ -39,6 +39,8 @@ static func _checkpoint(scene: Node) -> int:
 		return Level3.checkpoint
 	if scene is Level4:
 		return Level4.checkpoint
+	if scene is Level5:
+		return Level5.checkpoint
 	return -1
 
 
@@ -95,6 +97,26 @@ static func _rules(scene: Node) -> Array:
 			[8, null, "Reach the mirror hall at the top of the villa", [NEXT]],
 			[11, null, "Face Margaret Vito", []],
 			[12, null, "Get out of the burning villa!", [NEXT]],
+		]
+	if scene is Level5:
+		return [
+			[0, null, "Find Benny on Canal Street", [NEXT]],
+			[3, func(): return not Level5.benny_met, "Find Benny", ["@spot:TALK"]],
+			[3, func(): return Level5.benny_met, "Follow the beer trucks to Lower Wacker", [NEXT]],
+			[6, null, "Follow the beer trucks", [NEXT, "@spot:READ"]],
+			[6, func(): return Level5.waybill_read, "Hop on the last beer truck", ["@spot:HOP ON"]],
+			[8, null, "Cross the river", [NEXT]],
+			[10, null, "Wreck the brewery - burn the malt, burst the kettles", [NEXT]],
+			[10, func(): return Level5.brewery_wrecked, "Search Mancini's office", ["@spot:READ", NEXT]],
+			[12, func(): return Level5.ledgers_known and not Level5.brewery_wrecked, "Finish wrecking the brewery", []],
+			[12, func(): return Level5.ledgers_known and Level5.brewery_wrecked, "Get to the roof", ["ExitRoof"]],
+			[14, null, "Steal the ledgers - over the roofs to the Board of Trade", [NEXT]],
+			[16, null, "Steal the ledgers from Vault 7", [NEXT]],
+			[18, func(): return not Level5.ledgers_taken, "Steal the ledgers", ["LedgerSpot"]],
+			[18, func(): return Level5.ledgers_taken, "Get out through the east window", ["WindowSpot"]],
+			[18, func(): return Level5.out_of_bot, "Find the Brennans at the Castile Ballroom", [NEXT]],
+			[19, null, "Survive the Brennans", []],
+			[20, null, "Catch the train!", ["Monarch"]],
 		]
 	return []
 

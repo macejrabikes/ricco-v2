@@ -36,6 +36,12 @@ const LIST := [
 		"OUR WEDDING", ["JUNE 1910. SHE SAID", "'TILL DEATH DO US PART.'", "I SHOULD HAVE ASKED", "WHOSE DEATH."]],
 	["ch4_home", "res://levels/level4/villa.tscn", Vector2(2460, 326), 4,
 		"HOME", ["IF YOU FOUND THIS, KID,", "YOU'RE IN MY HOUSE.", "LOOK AFTER IT.", "- VITO"]],
+	["ch5_lakeshore", "res://levels/level5/streets.tscn", Vector2(3650, -548), 5,
+		"LAKESHORE, 1919", ["SALVATORE AND ME ON THE", "LAKE. HE SAID CHICAGO", "WOULD BE OURS ONE DAY.", "I SHOULD HAVE LISTENED."]],
+	["ch5_bridge", "res://levels/level5/river.tscn", Vector2(2370, 56), 5,
+		"THE BRIDGE", ["BENNY'S CAB, CLARK ST.", "THE BRIDGE WENT UP.", "WE DIDN'T STOP.", "BEST NIGHT OF MY LIFE."]],
+	["ch5_train", "res://levels/level5/loop.tscn", Vector2(1470, -674), 5,
+		"THE LAST TRAIN", ["ROCK ISLAND LINE, 1909.", "LEFT CHICAGO WITH TEN", "DOLLARS AND A GIRL", "NAMED MARGARET. - V."]],
 ]
 
 
@@ -136,5 +142,5 @@ class PhotoCard extends Control:
 		draw_set_transform(Vector2(size.x - 56, size.y - 34), -0.18)
 		draw_rect(Rect2(Vector2(-34, -12), Vector2(68, 24)), Color(STAMP, 0.75), false, 1.0)
 		draw_string(FONT, Vector2(-30, -2), "VITO FAMILY", HORIZONTAL_ALIGNMENT_LEFT, 60, 8, Color(STAMP, 0.8))
-		draw_string(FONT, Vector2(-30, 8), "ALBUM  %s" % ["", "I", "II", "III", "IV"][clampi(chapter, 0, 4)], HORIZONTAL_ALIGNMENT_LEFT, 60, 8, Color(STAMP, 0.8))
+		draw_string(FONT, Vector2(-30, 8), "ALBUM  %s" % ["", "I", "II", "III", "IV", "V"][clampi(chapter, 0, 5)], HORIZONTAL_ALIGNMENT_LEFT, 60, 8, Color(STAMP, 0.8))
 		draw_set_transform(Vector2.ZERO)

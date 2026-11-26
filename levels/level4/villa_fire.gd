@@ -9,7 +9,7 @@ extends Level4
 ##        podlaha pri služobníctve sa prepadne (collapse_floor.gd) → kuchyňa
 ##   G    kuchyňa → vyrazené zadné dvere → útes za svitania: čierne auto, Mancini a dvaja ochrankári s Thompsonmi.
 ##        Rozhovor (Mancini sa prizná), húkačky hasičov – „Not here. Not today. See you in Chicago.“ Auto odíde.
-##        Ricco a duch pri lavičke nad morom → END OF CHAPTER IV / THE WIDOW → TO BE CONTINUED.
+##        Ricco a duch pri lavičke nad morom → END OF CHAPTER IV / THE WIDOW → NEXT: CHICAGO → kapitola V (levels/level5).
 ## Na začiatku duch ukáže akimbo – druhou rukou drží druhú bočnú zbraň (ricco.gd, kláves B).
 ## Checkpointy 12 strecha, 13 hudobný salón, 14 kuchyňa. Godot docs: classes/class_tween, classes/class_area2d
 
@@ -192,7 +192,7 @@ func _by_the_sea() -> void:
 	_end_chapter()
 
 
-## END OF CHAPTER IV / THE WIDOW, potom TO BE CONTINUED a hlavné menu
+## END OF CHAPTER IV / THE WIDOW, potom NEXT: CHICAGO a kapitola V
 func _end_chapter() -> void:
 	if _leaving:
 		return
@@ -201,7 +201,7 @@ func _end_chapter() -> void:
 	var black := _fade_rect()
 	var title := _title_label("END OF CHAPTER IV", 24, Color8(245, 235, 209), -14)
 	var sub := _title_label("THE WIDOW", 8, Color8(150, 230, 245), 14)
-	var cont := _title_label("TO BE CONTINUED...", 16, Color8(245, 235, 209), 0)
+	var cont := _title_label("NEXT: CHICAGO", 16, Color8(245, 235, 209), 0)
 	for l in [title, sub, cont]:
 		black.add_child(l)
 	var tw := create_tween()
@@ -216,4 +216,5 @@ func _end_chapter() -> void:
 	tw.tween_property(cont, "modulate:a", 0.0, 0.8)
 	await tw.finished
 	reset()
-	ChapterEnd.finish(self, 4, MAIN_MENU)   # štatistiky a známka (ui/chapter_end.gd), potom menu
+	Level5.reset()   # kapitola V od začiatku (Union Station)
+	ChapterEnd.finish(self, 4, Level5.STREETS)   # štatistiky a známka (ui/chapter_end.gd), potom kapitola V – Chicago

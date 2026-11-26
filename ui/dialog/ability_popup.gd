@@ -51,6 +51,18 @@ const ABILITIES := {
 			[[&"weapon_1"], "works only with the sidearm"],
 		],
 	},
+	&"flare": {
+		"tag": "NEW GADGET",
+		"title": "FLARE GUN",
+		"text": "Benny's gift. A burning flare lights up the dark, pulls goons and cops over for a look - and sets fire to whatever it sticks in.",
+		"icon": preload("res://weapons/flare/flare_icon.png"),
+		"color": Color8(232, 96, 64),
+		"demo": false,
+		"rows": [
+			[[&"flare"], "fire a flare where you aim"],
+			[[], "flares are few - the counter is next to the ammo"],
+		],
+	},
 }
 
 var _id: StringName

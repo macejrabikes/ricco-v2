@@ -40,6 +40,7 @@ signal died
 signal shot_fired   ## každý výstrel (zameriavač naň krátko „odskočí“)
 signal fire_mode_changed(alt: bool)   ## B prepol režim streľby (HUD ukáže pečiatku AUTO/SEMI, 1x/2x)
 signal food_changed ## zobral alebo zjedol jedlo (HUD sloty – ui/food_slots.gd)
+signal flares_changed(count: int)   ## svetlice (kapitola V) – HUD ukáže počítadlo (ui/ammo_panel.gd)
 
 @export var max_speed: float = 140.0       ## px/s pri behu
 @export var sneak_speed: float = 58.0      ## px/s pri zakrádaní (C) – pomalšie, prikrčený, gangstri ho tak ľahko nezacítia
@@ -195,6 +196,10 @@ var _takedown_t: float = 0.0  ## s – prebieha úder
 var _slide_t: float = 0.0     ## s – ako dlho už šmyk trvá
 var submerged: bool = false   ## celý pod hladinou – gangstri ho nevidia
 var on_ice: bool = false      ## stojí (alebo sa šmýka) na ľade
+var flares: int = -1          ## svetlice (kapitola V – weapons/flare/flare_projectile.gd): −1 = svetlicu ešte nemá, G ju vystrelí
+var _flare_cd: float = 0.0
+const FLARE_MAX := 6
+const FLARE_SCENE := preload("res://weapons/flare/flare_projectile.tscn")
 var _hook: Node2D             ## hák na mäso, na ktorom visí (world/coldstore/hook_rail.gd)
 var _hook_cooldown: float = 0.0
 var _hook_t: float = 0.0
@@ -658,7 +663,13 @@ func _physics_process(delta: float) -> void:
 
 	var was_air: bool = not is_on_floor()
 	var fall_vy: float = velocity.y
+	# vietor (kapitola V – world/wind/wind_zone.gd): náraz Ricca posúva, vo vzduchu viac, prikrčený na zemi sa zaprie
+	var wind_x: float = WindZone.drift(global_position, is_on_floor(), sneaking or in_cover)
+	var own_vx: float = velocity.x
+	velocity.x += wind_x
 	move_and_slide()
+	if wind_x != 0.0:
+		velocity.x = own_vx if not is_on_wall() else 0.0
 	_update_ice()
 	if was_air and is_on_floor() and fall_vy > 220.0:
 		Sfx.play(&"land", Vector2.INF, -8.0 + minf(fall_vy / 100.0, 6.0))
@@ -974,6 +985,10 @@ func _update_weapons() -> void:
 			_start_reload()  # prázdny zásobník → automaticky prebije
 	if Input.is_action_just_pressed("reload") and not holstered:
 		_start_reload()
+	# Svetlica (kapitola V) – G vystrelí svetlicu smerom k myši
+	_flare_cd -= get_physics_process_delta_time()
+	if Input.is_action_just_pressed(&"flare") and state == State.NORMAL and _flare_cd <= 0.0:
+		_fire_flare()
 	# Hod klobúka – len keď ho má na hlave
 	if Input.is_action_just_pressed("throw_hat") and has_hat and state == State.NORMAL \
 			and not _throwing():
@@ -1051,6 +1066,38 @@ func _shoot() -> void:
 	shot_fired.emit()
 	if weapon.pump_texture:
 		_pump_action()
+
+
+# ---------------------------------------------------------------- svetlica (kapitola V)
+
+## Svetlica letí v oblúku od ruky ducha (alebo od Ricca, keď zbraň schoval), rozsvieti tmu a odláka mafiánov
+func _fire_flare() -> void:
+	if flares <= 0:
+		if flares == 0:
+			Sfx.play(&"dry_fire", global_position, -6.0)
+		return
+	flares -= 1
+	_flare_cd = 0.55
+	flares_changed.emit(flares)
+	var f := FLARE_SCENE.instantiate()
+	var from: Vector2 = muzzle.global_position if weapon and not holstered and aim.visible else global_position + Vector2(facing * 8.0, -26.0)
+	f.direction = aim_dir
+	f.speed = 560.0
+	f.shooter = self
+	f.global_position = from
+	f.origin = global_position + Vector2(0, -24)
+	get_tree().current_scene.add_child(f)
+	Sfx.play(&"pistol_c", Vector2.INF, -3.0, 0.02)
+	Sfx.play(&"fuse", Vector2.INF, -10.0)
+	Burst.spawn(get_tree().current_scene, from, aim_dir, Color(1.0, 0.45, 0.3), 10, 120.0, Vector2(0, 120), 0.3)
+	_cam_kick = -aim_dir * 5.0
+	Gangster.noise(global_position, 150.0)   # rana svetlice je tlmená – počujú ju len blízki
+
+
+## Svetlice zo zeme / od Bennyho – prvá krabička dá aj samotnú svetlicu
+func give_flares(n: int) -> void:
+	flares = mini(maxi(flares, 0) + n, FLARE_MAX)
+	flares_changed.emit(flares)
 
 
 # ---------------------------------------------------------------- schovanie zbrane

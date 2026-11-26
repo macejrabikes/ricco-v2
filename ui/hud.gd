@@ -4,9 +4,9 @@ extends CanvasLayer
 
 
 ## Doplnky HUD (vytvorené v kóde, netreba meniť hud.tscn): varovania pri málo zdraví a nábojoch,
-## aktuálny cieľ + pečiatka CHECKPOINT vpravo hore, šípka „kam ďalej“ (ui/hud/*.gd)
+## aktuálny cieľ + pečiatka CHECKPOINT vpravo hore, šípka „kam ďalej“, počet svetlíc v kapitole V (ui/hud/*.gd)
 func _ready() -> void:
-	for extra: Control in [LowWarnings.new(), ObjectiveBox.new(), GuideArrow.new()]:
+	for extra: Control in [LowWarnings.new(), ObjectiveBox.new(), GuideArrow.new(), FlareCounter.new()]:
 		add_child(extra)
 		move_child(extra, 0)   # pod pause menu a retro filter
 	_start_level.call_deferred()

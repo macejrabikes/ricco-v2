@@ -14,11 +14,12 @@ const DIM := Color8(150, 140, 120)
 const RED := Color8(196, 58, 48)
 const GRADE_COLORS := {"S": Color8(255, 214, 90), "A": Color8(150, 230, 245), "B": Color8(245, 235, 209),
 		"C": Color8(199, 153, 71), "D": Color8(196, 58, 48)}
-const NAMES := ["", "THE DON'S GHOST", "WHARF RATS", "THE BIG APPLE", "THE WIDOW"]
-const ROMAN := ["", "I", "II", "III", "IV"]
+const NAMES := ["", "THE DON'S GHOST", "WHARF RATS", "THE BIG APPLE", "THE WIDOW", "THE WINDY CITY"]
+const ROMAN := ["", "I", "II", "III", "IV", "V"]
 
 ## Bežný čas kapitoly v minútach (plné body do PAR, nula pri dvojnásobku). Odhad – dolaď podľa playtestov.
-const PAR_MIN := {1: 12.0, 2: 25.0, 3: 40.0, 4: 30.0}
+const PAR_MIN := {1: 12.0, 2: 25.0, 3: 40.0, 4: 30.0, 5: 35.0}
+const COP_PENALTY := 5.0   ## bodov za každého zastreleného policajta (kapitola V), najviac 20
 const ROW_TIME := 0.25    ## s medzi riadkami
 const COUNT_TIME := 0.35  ## s – číslo dobehne od nuly
 
@@ -56,6 +57,8 @@ static func score(ch: int) -> Dictionary:
 	pts["time"] = 15.0 * clampf((2.0 * par - RunStats.time) / par, 0.0, 1.0)
 	var total: int = Secrets.total(ch)
 	pts["secrets"] = 20.0 * (float(Secrets.found(ch)) / total if total > 0 else 1.0)
+	if RunStats.cops > 0:
+		pts["cops"] = -minf(20.0, COP_PENALTY * RunStats.cops)
 	var sum: float = 0.0
 	for v in pts.values():
 		sum += v
@@ -89,10 +92,10 @@ func _ready() -> void:
 
 
 func _build() -> void:
-	var title := _label("CHAPTER %s COMPLETE" % ROMAN[clampi(chapter, 0, 4)], 24, CREAM)
+	var title := _label("CHAPTER %s COMPLETE" % ROMAN[clampi(chapter, 0, ROMAN.size() - 1)], 24, CREAM)
 	title.position = Vector2(64, 40)
 	_root.add_child(title)
-	var sub := _label(NAMES[clampi(chapter, 0, 4)], 8, Color8(150, 230, 245))
+	var sub := _label(NAMES[clampi(chapter, 0, NAMES.size() - 1)], 8, Color8(150, 230, 245))
 	sub.position = Vector2(66, 68)
 	_root.add_child(sub)
 	var line := ColorRect.new()
@@ -110,6 +113,8 @@ func _build() -> void:
 		["DEATHS", float(RunStats.deaths), func(v: float) -> String: return str(int(v))],
 		["FAMILY PHOTOS", float(Secrets.found(chapter)), func(v: float) -> String: return "%d / %d" % [int(v), total]],
 	]
+	if chapter == 5 or RunStats.cops > 0:   # Chicago: policajti na Manciniho výplatnej listine – zabiť ich je hanba
+		_rows.insert(2, ["COPS KILLED", float(RunStats.cops), func(v: float) -> String: return str(int(v))])
 	var y: float = 100.0
 	for r in _rows:
 		var l := _label(r[0], 8, DIM)
@@ -131,7 +136,7 @@ func _build() -> void:
 		_root.add_child(dots)
 		l.set_meta(&"dots", dots)
 		v.set_meta(&"name", l)
-		y += 20.0
+		y += 20.0 if _rows.size() <= 7 else 18.0
 	if RunStats.partial:
 		var p := _label("STARTED MID-CHAPTER", 8, Color(DIM, 0.7))
 		p.position = Vector2(66, y + 4)
