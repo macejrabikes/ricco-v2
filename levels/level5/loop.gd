@@ -7,7 +7,7 @@ extends Level5
 ##   C ulica → tanečná sála: maratón (unavené páry tancujú ďalej), boss bratia Brennanovci
 ##     (characters/brennan/brennan_fight.gd – striedanie / zúrivosť / tma s reflektorom)
 ##   D stanica: vlak sa rozbehne, treba dobehnúť Manciniho súkromný vozeň (departing_train.gd); ujde → znova od checkpointu
-##   E finále: Mancini odpojí vozeň, vlak odíde → END OF CHAPTER V → ChapterEnd (známka) → hlavné menu.
+##   E finále: Mancini odpojí vozeň, vlak odíde → END OF CHAPTER V → ChapterEnd (známka) → kapitola VI (levels/level6/rail.tscn).
 ## Checkpointy: 14 strecha, 15 vysoká strecha, 16 kancelárie, 17 galéria siene, 18 trezor, 19 sála, 20 stanica.
 ## Godot docs: classes/class_parallax2d, classes/class_tween, classes/class_canvasmodulate
 
@@ -421,7 +421,7 @@ func _ending() -> void:
 	_end_chapter()
 
 
-## Posledná veta, END OF CHAPTER V / THE WINDY CITY, TO BE CONTINUED, potom štatistiky a menu
+## Posledná veta, END OF CHAPTER V / THE WINDY CITY, TO BE CONTINUED, potom štatistiky a kapitola VI
 func _end_chapter() -> void:
 	var black := _fade_rect()
 	var line := _title_label("THE BOOKS SAY HE ANSWERS TO SOMEONE. WHO?", 8, Color8(200, 244, 250), 0)
@@ -445,4 +445,5 @@ func _end_chapter() -> void:
 	tw.tween_property(cont, "modulate:a", 0.0, 0.8)
 	await tw.finished
 	reset()
-	ChapterEnd.finish(self, 5, MAIN_MENU)   # štatistiky a známka (ui/chapter_end.gd), potom menu
+	Level6.reset()
+	ChapterEnd.finish(self, 5, Level6.RAIL)   # štatistiky a známka (ui/chapter_end.gd), potom kapitola VI – na juh za Mancinim

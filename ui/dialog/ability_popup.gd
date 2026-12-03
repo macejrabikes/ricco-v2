@@ -63,6 +63,18 @@ const ABILITIES := {
 			[[], "flares are few - the counter is next to the ammo"],
 		],
 	},
+	&"dynamite": {
+		"tag": "NEW GADGET",
+		"title": "DYNAMITE",
+		"text": "Rusty's railroad dynamite. Light it, throw it, count to two - it blows jammed doors, crates and anybody standing too close.",
+		"icon": preload("res://weapons/dynamite/dynamite_icon.png"),
+		"color": Color8(214, 70, 52),
+		"demo": false,
+		"rows": [
+			[[&"dynamite"], "throw a lit stick where you aim"],
+			[[], "two-second fuse - don't stand next to it"],
+		],
+	},
 }
 
 var _id: StringName

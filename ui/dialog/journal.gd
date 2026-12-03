@@ -25,6 +25,7 @@ const ENTRIES := {
 	"res://levels/level5/art/river/telegram_big.png": ["TELEGRAM FROM S.M.", "V"],
 	"res://levels/level5/art/loop/ledger1_big.png": ["MANCINI'S BOOKS (1)", "V"],
 	"res://levels/level5/art/loop/ledger2_big.png": ["MANCINI'S BOOKS (2)", "V"],
+	"res://levels/level6/art/rail/hobo_map_big.png": ["HOBO'S MAP", "VI"],
 }
 
 
@@ -48,10 +49,10 @@ static func title(id: String) -> String:
 
 static func chapter(id: String) -> String:
 	if id.begins_with(Secrets.PREFIX):
-		return ["", "I", "II", "III", "IV", "V"][clampi(Secrets.chapter(id.trim_prefix(Secrets.PREFIX)), 0, 5)]
+		return ["", "I", "II", "III", "IV", "V", "VI"][clampi(Secrets.chapter(id.trim_prefix(Secrets.PREFIX)), 0, 6)]
 	if ENTRIES.has(id):
 		return ENTRIES[id][1]
-	const ROMAN := ["I", "II", "III", "IV", "V"]
+	const ROMAN := ["I", "II", "III", "IV", "V", "VI"]
 	for i in ROMAN.size():   # levels/level3/… → III
 		if id.contains("/level%d/" % (i + 1)):
 			return ROMAN[i]

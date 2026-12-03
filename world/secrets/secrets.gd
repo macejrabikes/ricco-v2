@@ -42,6 +42,10 @@ const LIST := [
 		"THE BRIDGE", ["BENNY'S CAB, CLARK ST.", "THE BRIDGE WENT UP.", "WE DIDN'T STOP.", "BEST NIGHT OF MY LIFE."]],
 	["ch5_train", "res://levels/level5/loop.tscn", Vector2(1470, -674), 5,
 		"THE LAST TRAIN", ["ROCK ISLAND LINE, 1909.", "LEFT CHICAGO WITH TEN", "DOLLARS AND A GIRL", "NAMED MARGARET. - V."]],
+	["ch6_water", "res://levels/level6/rail.tscn", Vector2(4300, -484), 6,
+		"WATER STOP, 1909", ["SOMEWHERE IN KANSAS.", "THE TRAIN STOPPED FOR", "WATER. SHE WANTED TO", "GO BACK. I DIDN'T. - V."]],
+	["ch6_rusty", "res://levels/level6/rail.tscn", Vector2(-400, -400), 6,   # visí pod mostom 2 – rail.gd ho prevesí na most
+		"RUSTY, 1916", ["RUSTY DUNN. RODE EVERY", "FREIGHT FROM HERE TO", "FRISCO. NEVER PAID ONCE.", "NEITHER DID I."]],
 ]
 
 
@@ -142,5 +146,5 @@ class PhotoCard extends Control:
 		draw_set_transform(Vector2(size.x - 56, size.y - 34), -0.18)
 		draw_rect(Rect2(Vector2(-34, -12), Vector2(68, 24)), Color(STAMP, 0.75), false, 1.0)
 		draw_string(FONT, Vector2(-30, -2), "VITO FAMILY", HORIZONTAL_ALIGNMENT_LEFT, 60, 8, Color(STAMP, 0.8))
-		draw_string(FONT, Vector2(-30, 8), "ALBUM  %s" % ["", "I", "II", "III", "IV", "V"][clampi(chapter, 0, 5)], HORIZONTAL_ALIGNMENT_LEFT, 60, 8, Color(STAMP, 0.8))
+		draw_string(FONT, Vector2(-30, 8), "ALBUM  %s" % ["", "I", "II", "III", "IV", "V", "VI"][clampi(chapter, 0, 6)], HORIZONTAL_ALIGNMENT_LEFT, 60, 8, Color(STAMP, 0.8))
 		draw_set_transform(Vector2.ZERO)

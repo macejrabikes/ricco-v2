@@ -14,11 +14,11 @@ const DIM := Color8(150, 140, 120)
 const RED := Color8(196, 58, 48)
 const GRADE_COLORS := {"S": Color8(255, 214, 90), "A": Color8(150, 230, 245), "B": Color8(245, 235, 209),
 		"C": Color8(199, 153, 71), "D": Color8(196, 58, 48)}
-const NAMES := ["", "THE DON'S GHOST", "WHARF RATS", "THE BIG APPLE", "THE WIDOW", "THE WINDY CITY"]
-const ROMAN := ["", "I", "II", "III", "IV", "V"]
+const NAMES := ["", "THE DON'S GHOST", "WHARF RATS", "THE BIG APPLE", "THE WIDOW", "THE WINDY CITY", "NEUTRAL GROUND"]
+const ROMAN := ["", "I", "II", "III", "IV", "V", "VI"]
 
 ## Bežný čas kapitoly v minútach (plné body do PAR, nula pri dvojnásobku). Odhad – dolaď podľa playtestov.
-const PAR_MIN := {1: 12.0, 2: 25.0, 3: 40.0, 4: 30.0, 5: 35.0}
+const PAR_MIN := {1: 12.0, 2: 25.0, 3: 40.0, 4: 30.0, 5: 35.0, 6: 43.0}
 const COP_PENALTY := 5.0   ## bodov za každého zastreleného policajta (kapitola V), najviac 20
 const ROW_TIME := 0.25    ## s medzi riadkami
 const COUNT_TIME := 0.35  ## s – číslo dobehne od nuly

@@ -41,6 +41,7 @@ signal shot_fired   ## každý výstrel (zameriavač naň krátko „odskočí�
 signal fire_mode_changed(alt: bool)   ## B prepol režim streľby (HUD ukáže pečiatku AUTO/SEMI, 1x/2x)
 signal food_changed ## zobral alebo zjedol jedlo (HUD sloty – ui/food_slots.gd)
 signal flares_changed(count: int)   ## svetlice (kapitola V) – HUD ukáže počítadlo (ui/ammo_panel.gd)
+signal dynamite_changed(count: int) ## dynamit (kapitola VI) – HUD ukáže počítadlo (ui/hud/dynamite_counter.gd)
 
 @export var max_speed: float = 140.0       ## px/s pri behu
 @export var sneak_speed: float = 58.0      ## px/s pri zakrádaní (C) – pomalšie, prikrčený, gangstri ho tak ľahko nezacítia
@@ -200,6 +201,9 @@ var flares: int = -1          ## svetlice (kapitola V – weapons/flare/flare_pr
 var _flare_cd: float = 0.0
 const FLARE_MAX := 6
 const FLARE_SCENE := preload("res://weapons/flare/flare_projectile.tscn")
+var dynamite: int = -1        ## dynamit (kapitola VI – weapons/dynamite/dynamite_projectile.gd): −1 = ešte ho nemá, T hodí palicu
+var _dynamite_cd: float = 0.0
+const DYNAMITE_MAX := 5
 var _hook: Node2D             ## hák na mäso, na ktorom visí (world/coldstore/hook_rail.gd)
 var _hook_cooldown: float = 0.0
 var _hook_t: float = 0.0
@@ -989,6 +993,10 @@ func _update_weapons() -> void:
 	_flare_cd -= get_physics_process_delta_time()
 	if Input.is_action_just_pressed(&"flare") and state == State.NORMAL and _flare_cd <= 0.0:
 		_fire_flare()
+	# Dynamit (kapitola VI) – T hodí zapálenú palicu oblúkom smerom k myši
+	_dynamite_cd -= get_physics_process_delta_time()
+	if dynamite >= 0 and Input.is_action_just_pressed(&"dynamite") and state == State.NORMAL and _dynamite_cd <= 0.0:
+		_throw_dynamite()
 	# Hod klobúka – len keď ho má na hlave
 	if Input.is_action_just_pressed("throw_hat") and has_hat and state == State.NORMAL \
 			and not _throwing():
@@ -1098,6 +1106,35 @@ func _fire_flare() -> void:
 func give_flares(n: int) -> void:
 	flares = mini(maxi(flares, 0) + n, FLARE_MAX)
 	flares_changed.emit(flares)
+
+
+# ---------------------------------------------------------------- dynamit (kapitola VI)
+
+## Zapálená palica letí oblúkom k myši (sila podľa vzdialenosti myši), o 2 s vybuchne (effects/explosion.gd)
+func _throw_dynamite() -> void:
+	if dynamite <= 0:
+		Sfx.play(&"dry_fire", global_position, -10.0)
+		return
+	dynamite -= 1
+	_dynamite_cd = 0.5
+	dynamite_changed.emit(dynamite)
+	var from: Vector2 = global_position + Vector2(facing * 6.0, -30.0)
+	var to: Vector2 = get_global_mouse_position() - from
+	var power: float = clampf(to.length() * 1.6, 160.0, 430.0)
+	var dir: Vector2 = to.normalized() if to != Vector2.ZERO else Vector2(facing, 0)
+	var d := DynamiteShot.new()
+	d.velocity = dir * power + Vector2(0, -90) + Vector2(velocity.x * 0.5, 0)
+	d.shooter = self
+	get_tree().current_scene.add_child(d)
+	d.global_position = from
+	Sfx.play(&"hat_throw", Vector2.INF, -6.0)
+	Sfx.play(&"fuse", Vector2.INF, -10.0)
+
+
+## Dynamit od tuláka Rustyho / z debny – prvý dá aj samotnú schopnosť
+func give_dynamite(n: int) -> void:
+	dynamite = mini(maxi(dynamite, 0) + n, DYNAMITE_MAX)
+	dynamite_changed.emit(dynamite)
 
 
 # ---------------------------------------------------------------- schovanie zbrane

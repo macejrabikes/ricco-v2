@@ -16,6 +16,7 @@ const ACTIONS := [
 	[&"shoot", "SHOOT", [-MOUSE_BUTTON_LEFT]],
 	[&"throw_hat", "THROW HAT", [-MOUSE_BUTTON_RIGHT, KEY_E]],
 	[&"flare", "FIRE FLARE", [KEY_G, -MOUSE_BUTTON_MIDDLE]],
+	[&"dynamite", "THROW DYNAMITE", [KEY_T]],
 	[&"reload", "RELOAD", [KEY_R]],
 	[&"holster", "HOLSTER / DRAW", [KEY_X]],
 	[&"eat", "EAT (HEAL)", [KEY_V]],

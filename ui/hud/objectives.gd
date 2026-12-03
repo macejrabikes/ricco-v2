@@ -41,6 +41,8 @@ static func _checkpoint(scene: Node) -> int:
 		return Level4.checkpoint
 	if scene is Level5:
 		return Level5.checkpoint
+	if scene is Level6:
+		return Level6.checkpoint
 	return -1
 
 
@@ -117,6 +119,18 @@ static func _rules(scene: Node) -> Array:
 			[18, func(): return Level5.out_of_bot, "Find the Brennans at the Castile Ballroom", [NEXT]],
 			[19, null, "Survive the Brennans", []],
 			[20, null, "Catch the train!", ["Monarch"]],
+		]
+	if scene is Level6:
+		return [
+			[0, null, "Follow the tracks south", [NEXT]],
+			[2, func(): return not Level6.lever_pulled, "Pull the switch lever - stop the next freight", ["@spot:PULL"]],
+			[2, func(): return Level6.lever_pulled, "Climb the water tower and jump on the freight", ["Board"]],
+			[3, null, "Ride the freight south - work your way up to the engine", [NEXT]],
+			[4, func(): return not Level6.rusty_met, "Find out who's riding in the coal car", ["@spot:TALK", NEXT]],
+			[5, func(): return Level6.rusty_met and scene.get(&"door_blown") != true, "Blow the jammed door with dynamite", ["JammedDoor"]],
+			[5, func(): return Level6.rusty_met and scene.get(&"door_blown") == true, "Get to the engine", [NEXT]],
+			[6, null, "Get to the engine", [NEXT]],
+			[7, null, "Pull the brake in the engine cab", ["@spot:BRAKE"]],
 		]
 	return []
 

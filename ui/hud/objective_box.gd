@@ -129,6 +129,7 @@ static func _chapter(scene: Node) -> String:
 	if scene is Level3: return "3"
 	if scene is Level4: return "4"
 	if scene is Level5: return "5"
+	if scene is Level6: return "6"
 	return "?"
 
 

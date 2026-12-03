@@ -16,6 +16,7 @@ const LEVEL_2 := "res://levels/level2/level2.tscn"
 const LEVEL_3 := "res://levels/level3/intro.tscn"
 const LEVEL_4 := "res://levels/level4/pier.tscn"
 const LEVEL_5 := "res://levels/level5/streets.tscn"
+const LEVEL_6 := "res://levels/level6/rail.tscn"
 ## Kapitoly: číslo, názov a prvá scéna (CHAPTERS a CONTINUE)
 const CHAPTERS: Array[Array] = [
 	["CHAPTER I", "THE DON'S GHOST", LEVEL_1],
@@ -23,6 +24,7 @@ const CHAPTERS: Array[Array] = [
 	["CHAPTER III", "THE BIG APPLE", LEVEL_3],
 	["CHAPTER IV", "THE WIDOW", LEVEL_4],
 	["CHAPTER V", "THE WINDY CITY", LEVEL_5],
+	["CHAPTER VI", "NEUTRAL GROUND", LEVEL_6],
 ]
 const SHOOTING_RANGE := "res://levels/range/range.tscn"
 const WINDOW_LIT := preload("res://levels/level1/art/window_lit.png")
@@ -161,6 +163,7 @@ func _start(path: String) -> void:
 	Level3.reset()
 	Level4.reset()
 	Level5.reset()
+	Level6.reset()
 	RunStats.reset()   # nová hra / kapitola – štatistiky od nuly (settings/run_stats.gd)
 	get_viewport().gui_release_focus()
 	LoadingScreen.go(get_tree(), path, 0.4)

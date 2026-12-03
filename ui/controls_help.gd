@@ -16,6 +16,7 @@ const ROWS := [
 	[[&"fire_mode"], "režim streľby (AUTO/SEMI, 1 alebo 2 hlavne, akimbo)"],
 	[[&"focus"], "spomalenie – duch Dona"],
 	[[&"flare"], "svetlica (kapitola V – od Bennyho)"],
+	[[&"dynamite"], "dynamit (kapitola VI – od Rustyho)"],
 	[[&"slide"], "šmyk po bruchu"],
 	[[&"sneak"], "zakrádanie (drž), pri debne = kryt"],
 	[[&"takedown"], "použiť, zneškodniť zozadu, vymeniť zbraň"],
