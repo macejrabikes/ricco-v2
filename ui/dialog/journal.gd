@@ -26,6 +26,10 @@ const ENTRIES := {
 	"res://levels/level5/art/loop/ledger1_big.png": ["MANCINI'S BOOKS (1)", "V"],
 	"res://levels/level5/art/loop/ledger2_big.png": ["MANCINI'S BOOKS (2)", "V"],
 	"res://levels/level6/art/rail/hobo_map_big.png": ["HOBO'S MAP", "VI"],
+	"res://levels/level6/art/springs/wanted_big.png": ["WANTED POSTER", "VI"],
+	"res://levels/level6/art/springs/ticket_big.png": ["BATHHOUSE TICKET", "VI"],
+	"res://levels/level6/art/springs/note_big.png": ["MANCINI'S NOTE", "VI"],
+	"res://levels/level6/art/ozarks/invite_big.png": ["THE INVITATION", "VI"],
 }
 
 

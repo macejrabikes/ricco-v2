@@ -131,6 +131,23 @@ static func _rules(scene: Node) -> Array:
 			[5, func(): return Level6.rusty_met and scene.get(&"door_blown") == true, "Get to the engine", [NEXT]],
 			[6, null, "Get to the engine", [NEXT]],
 			[7, null, "Pull the brake in the engine cab", ["@spot:BRAKE"]],
+			[8, null, "Get through Hot Springs - no shooting in town", [NEXT]],
+			[11, null, "Find a way past the sheriff's roadblock", [NEXT]],
+			[12, null, "Find Mancini in the Sovereign bathhouse", [NEXT]],
+			[14, func(): return not Level6.eavesdropped, "Listen in from the air vent above Cabin 7", ["VentListen"]],
+			[14, func(): return Level6.eavesdropped, "Read Mancini's note, then head up the hill", ["NoteSpot", NEXT]],
+			[15, null, "Sneak into the Ozark Club", [NEXT]],
+			[16, func(): return not Level6.gentry_met, "Find the owner's office upstairs", ["@spot:TALK"]],
+			[16, func(): return Level6.gentry_met, "Take the staff elevator down", ["@spot:RIDE DOWN"]],
+			[17, func(): return not Level6.vault_open, "Blow open Mancini's vault", ["VaultDoor"]],
+			[17, func(): return Level6.vault_open, "Chase Mancini through the mine tunnel", ["ExitTunnel"]],
+			[19, null, "Follow Mancini's trail through the sawmill", [NEXT]],
+			[20, null, "Cross the log pond - or take the crane", [NEXT]],
+			[21, null, "Get to the handcar at the depot", ["@spot:PUMP"]],
+			[22, func(): return scene.get(&"_chase") == true, "Chase Mancini's train down the line", [NEXT]],
+			[23, null, "Take down Deacon Ames on the bridge", ["Deacon"]],
+			[23, func(): return Level6.deacon_phase >= 3, "Blow the two marked piers - bring the bridge down", ["PierA", "PierB"]],
+			[24, null, "Talk to Mancini", ["@spot:TALK"]],
 		]
 	return []
 

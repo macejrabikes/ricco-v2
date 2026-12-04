@@ -130,7 +130,9 @@ const RIGS := {
 	"widow": {"torso": Vector2(23, 28), "hat": Vector2(8, 8)},   # Margaret Vito – smútočné šaty po zem (sukňa je v torze), cloche so závojom – characters/margaret/
 	"mancini": {"torso": Vector2(11, 26), "hat": Vector2(8, 8)},   # consigliere Salvatore Mancini – sivý trojdielny oblek, okuliare, fedora (kapitola IV – útes) – _art_src/make_mancini_parts.py
 	"overcoat": {"torso": Vector2(14, 27), "hat": Vector2(13, 10)},   # Manciniho chlapi v Chicagu – dlhý tmavý kabát, biely šál, hnedá fedora (kapitola V) – _art_src/ch5/art_people5.py
-	"trucker": {"torso": Vector2(14, 28), "hat": Vector2(8, 8)},   # šofér pivného konvoja – kožená bunda s kožušinovým golierom, čiapka (kapitola V)
+	"trucker": {"torso": Vector2(14, 28), "hat": Vector2(8, 8)},
+	"logger": {"torso": Vector2(14, 28), "hat": Vector2(8, 8)},   # Deaconov drevorubač – flanelová košeľa v kocke, traky, vlnená čiapka (kapitola VI – Ozarky) – _art_src/ch6/art_people6.py
+	"deacon": {"torso": Vector2(14, 27), "hat": Vector2(13, 10)},   # Deacon Ames – čierny prachovník, plochý klobúk, sivá brada, Winchester 1894 (kapitola VI – boss) – characters/deacon/   # šofér pivného konvoja – kožená bunda s kožušinovým golierom, čiapka (kapitola V)
 	"brewer": {"torso": Vector2(14, 28), "hat": Vector2(8, 8)},   # pivovarník s hasičským hákom (hook) – gumená zástera, biela čiapka (kapitola V – pivovar)
 	"mickey": {"torso": Vector2(11, 26), "hat": Vector2(8, 8)},   # Mickey Brennan – zelená vesta, vyhrnuté rukávy, nôž (bat.png), ryšavý (kapitola V – boss) – characters/brennan/
 	"paddy": {"torso": Vector2(14, 27), "hat": Vector2(13, 10)},   # Paddy Brennan – tvídový kabát, ryšavá brada, buřinka, brokovnica (kapitola V – boss)

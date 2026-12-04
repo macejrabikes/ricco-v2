@@ -1,0 +1,2307 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://levels/level6/ozarks.gd" id="1_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/sky.png" id="2_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/ridges.png" id="3_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/forest.png" id="4_c5"]
+[ext_resource type="Script" path="res://world/fx/camera_zone.gd" id="5_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/grass.png" id="6_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/dirt.png" id="7_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/hill_portal.png" id="8_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/mine_rails.png" id="9_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/mine_cart.png" id="10_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/pine.png" id="11_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/mill_back.png" id="12_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/mill_post.png" id="13_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/mill_truss.png" id="14_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/roof.png" id="15_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/mill_sign.png" id="16_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/plank_floor.png" id="17_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/sawdust.png" id="18_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/rail/lumber.png" id="19_c5"]
+[ext_resource type="Script" path="res://world/fx/hat_lamp.gd" id="20_c5"]
+[ext_resource type="Texture2D" path="res://levels/level5/art/station/lamp.png" id="21_c5"]
+[ext_resource type="Texture2D" path="res://levels/level1/art/glow.png" id="22_c5"]
+[ext_resource type="Script" path="res://world/stealth/light_zone.gd" id="23_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/catwalk.png" id="24_c5"]
+[ext_resource type="Script" path="res://world/fx/ladder.gd" id="25_c5"]
+[ext_resource type="Resource" path="res://weapons/winchester1894/winchester1894.tres" id="26_c5"]
+[ext_resource type="Resource" path="res://weapons/pistol/pistol.tres" id="27_c5"]
+[ext_resource type="PackedScene" path="res://characters/gangster/gangster_coppola.tscn" id="28_c5"]
+[ext_resource type="PackedScene" path="res://props/food/food_pickup.tscn" id="29_c5"]
+[ext_resource type="Script" path="res://levels/level6/log_belt.gd" id="30_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/belt.png" id="31_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/log_belt.png" id="32_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/saw_base.png" id="33_c5"]
+[ext_resource type="Script" path="res://levels/level6/saw_blade.gd" id="34_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/saw.png" id="35_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/saw_hood.png" id="36_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/lever_box.png" id="37_c5"]
+[ext_resource type="Script" path="res://world/fx/interact_spot.gd" id="38_c5"]
+[ext_resource type="PackedScene" path="res://props/ammo/ammo_pickup.tscn" id="39_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/crane_tower.png" id="40_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/boom.png" id="41_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/crane_hook.png" id="42_c5"]
+[ext_resource type="Script" path="res://world/water/water_zone.gd" id="43_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/water.png" id="44_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/water_top.png" id="45_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/reeds.png" id="46_c5"]
+[ext_resource type="Script" path="res://levels/level6/sinking_log.gd" id="47_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/log_140.png" id="48_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/log_100.png" id="49_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/narrow_rails.png" id="50_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/shed.png" id="51_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/rail/water_tower.png" id="52_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/pine_big.png" id="53_c5"]
+[ext_resource type="Resource" path="res://weapons/springfield/springfield.tres" id="54_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/shay.png" id="55_c5"]
+[ext_resource type="Script" path="res://levels/level6/handcar.gd" id="56_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/handcar.png" id="57_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/stump.png" id="58_c5"]
+[ext_resource type="Script" path="res://levels/level6/log_drop.gd" id="59_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/logcar.png" id="60_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/logcar_empty.png" id="61_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/log_pile.png" id="62_c5"]
+[ext_resource type="Script" path="res://levels/level6/log_chain.gd" id="63_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/trestle.png" id="64_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/tnt_crate.png" id="65_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/rock.png" id="66_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/fog.png" id="67_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/outcrop.png" id="68_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/shadow.png" id="69_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/deck.png" id="70_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/logcar_loose.png" id="71_c5"]
+[ext_resource type="Script" path="res://levels/level6/pier_charge.gd" id="72_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/pier_mark.png" id="73_c5"]
+[ext_resource type="Script" path="res://characters/deacon/deacon.gd" id="74_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/wreck.png" id="75_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/ozarks/mancini_hurt.png" id="76_c5"]
+[ext_resource type="Script" path="res://world/fx/flicker.gd" id="77_c5"]
+[ext_resource type="PackedScene" path="res://characters/ricco/ricco.tscn" id="78_c5"]
+[ext_resource type="PackedScene" path="res://ui/hud.tscn" id="79_c5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(40, 1900)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2"]
+size = Vector2(40, 1900)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3"]
+size = Vector2(8700, 1160)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4"]
+size = Vector2(4900, 1900)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5"]
+size = Vector2(2600, 260)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6"]
+size = Vector2(20, 300)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7"]
+size = Vector2(30, 200)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8"]
+size = Vector2(2120, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_9"]
+size = Vector2(16, 380)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_10"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_11"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_12"]
+size = Vector2(160, 240)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_13"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_14"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_15"]
+size = Vector2(160, 240)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_16"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_17"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_18"]
+size = Vector2(160, 240)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_19"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_20"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_21"]
+size = Vector2(160, 240)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_22"]
+size = Vector2(1720, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_23"]
+size = Vector2(1830, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_24"]
+size = Vector2(50, 50)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_25"]
+size = Vector2(50, 50)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_26"]
+size = Vector2(20, 120)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_27"]
+size = Vector2(1630, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_28"]
+size = Vector2(30, 300)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_29"]
+size = Vector2(1600, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_30"]
+size = Vector2(114, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_31"]
+size = Vector2(94, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_32"]
+size = Vector2(134, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_33"]
+size = Vector2(94, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_34"]
+size = Vector2(114, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_35"]
+size = Vector2(94, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_36"]
+size = Vector2(134, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_37"]
+size = Vector2(94, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_38"]
+size = Vector2(94, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_39"]
+size = Vector2(94, 6)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_40"]
+size = Vector2(20, 140)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_41"]
+size = Vector2(4300, 260)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_42"]
+size = Vector2(30, 300)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_43"]
+size = Vector2(540, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_44"]
+size = Vector2(30, 300)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_45"]
+size = Vector2(96, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_46"]
+size = Vector2(100, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_47"]
+size = Vector2(96, 8)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_48"]
+size = Vector2(30, 300)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_49"]
+size = Vector2(20, 200)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_50"]
+size = Vector2(250, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_51"]
+size = Vector2(200, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_52"]
+size = Vector2(20, 200)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_53"]
+size = Vector2(110, 14)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_54"]
+size = Vector2(50, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_55"]
+size = Vector2(400, 1000)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_56"]
+size = Vector2(1400, 1000)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_57"]
+size = Vector2(3300, 100)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_58"]
+size = Vector2(3300, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_59"]
+size = Vector2(20, 150)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_60"]
+size = Vector2(230, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_61"]
+size = Vector2(40, 42)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_62"]
+size = Vector2(40, 42)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_63"]
+size = Vector2(30, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_64"]
+size = Vector2(50, 40)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_65"]
+size = Vector2(30, 300)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_66"]
+size = Vector2(30, 300)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_67"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_68"]
+size = Vector2(80, 60)
+
+[node name="Ozarks" type="Node2D"]
+script = ExtResource("1_c5")
+
+[node name="Darkness" type="CanvasModulate" parent="."]
+color = Color(0.86, 0.8, 0.9, 1)
+
+[node name="Sky" type="CanvasLayer" parent="."]
+layer = -20
+
+[node name="Gradient" type="TextureRect" parent="Sky"]
+anchors_preset = 15
+anchor_right = 1
+anchor_bottom = 1
+texture = ExtResource("2_c5")
+
+[node name="Ridges" type="Parallax2D" parent="."]
+z_index = -31
+scroll_scale = Vector2(0.08, 0.12)
+repeat_size = Vector2(1280, 0)
+repeat_times = 3
+
+[node name="Sprite" type="Sprite2D" parent="Ridges"]
+position = Vector2(-1280, -230)
+texture = ExtResource("3_c5")
+centered = false
+
+[node name="Forest" type="Parallax2D" parent="."]
+z_index = -30
+scroll_scale = Vector2(0.3, 0.3)
+repeat_size = Vector2(1280, 0)
+repeat_times = 3
+
+[node name="Sprite" type="Sprite2D" parent="Forest"]
+position = Vector2(-1280, -170)
+texture = ExtResource("4_c5")
+centered = false
+
+[node name="WallL" type="StaticBody2D" parent="."]
+position = Vector2(-20, 50)
+
+[node name="Shape" type="CollisionShape2D" parent="WallL"]
+shape = SubResource("RectangleShape2D_1")
+
+[node name="WallR" type="StaticBody2D" parent="."]
+position = Vector2(13620, 50)
+
+[node name="Shape" type="CollisionShape2D" parent="WallR"]
+shape = SubResource("RectangleShape2D_2")
+
+[node name="ZoneWoods" type="Area2D" parent="."]
+position = Vector2(4350, -320)
+script = ExtResource("5_c5")
+limits = Rect2i(0, -760, 8900, 1020)
+
+[node name="Shape" type="CollisionShape2D" parent="ZoneWoods"]
+shape = SubResource("RectangleShape2D_3")
+
+[node name="ZoneGorge" type="Area2D" parent="."]
+position = Vector2(11150, 50)
+script = ExtResource("5_c5")
+limits = Rect2i(8500, -500, 5100, 1500)
+
+[node name="Shape" type="CollisionShape2D" parent="ZoneGorge"]
+shape = SubResource("RectangleShape2D_4")
+
+[node name="Ground1" type="StaticBody2D" parent="."]
+position = Vector2(1300, 130)
+
+[node name="Shape" type="CollisionShape2D" parent="Ground1"]
+shape = SubResource("RectangleShape2D_5")
+
+[node name="Ground1Top" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(0, 0)
+texture = ExtResource("6_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2600, 20)
+
+[node name="Ground1Dirt" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(0, 20)
+texture = ExtResource("7_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2600, 240)
+
+[node name="Portal" type="Sprite2D" parent="."]
+z_index = -8
+position = Vector2(-20, -300)
+texture = ExtResource("8_c5")
+centered = false
+
+[node name="MineRails" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(0, -10)
+texture = ExtResource("9_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 140, 10)
+
+[node name="MineCart" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(10, -48)
+texture = ExtResource("10_c5")
+centered = false
+
+[node name="PineA" type="Sprite2D" parent="."]
+z_index = -12
+position = Vector2(300, -140)
+texture = ExtResource("11_c5")
+centered = false
+
+[node name="PineB" type="Sprite2D" parent="."]
+z_index = -14
+position = Vector2(2670, -140)
+texture = ExtResource("11_c5")
+centered = false
+
+[node name="Checkpoint19" type="Area2D" parent="."]
+position = Vector2(10, -150)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="Checkpoint19"]
+shape = SubResource("RectangleShape2D_6")
+
+[node name="Spawn19" type="Marker2D" parent="."]
+position = Vector2(110, 0)
+
+[node name="PortalBark" type="Area2D" parent="."]
+position = Vector2(275, -100)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="PortalBark"]
+shape = SubResource("RectangleShape2D_7")
+
+[node name="MillBack" type="Sprite2D" parent="."]
+z_index = -20
+texture_repeat = 2
+position = Vector2(400, -470)
+texture = ExtResource("12_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2080, 470)
+
+[node name="MillPost0" type="Sprite2D" parent="."]
+z_index = -18
+texture_repeat = 2
+position = Vector2(392, -470)
+texture = ExtResource("13_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 470)
+
+[node name="MillPost1" type="Sprite2D" parent="."]
+z_index = -18
+texture_repeat = 2
+position = Vector2(652, -470)
+texture = ExtResource("13_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 470)
+
+[node name="MillPost2" type="Sprite2D" parent="."]
+z_index = -18
+texture_repeat = 2
+position = Vector2(912, -470)
+texture = ExtResource("13_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 470)
+
+[node name="MillPost3" type="Sprite2D" parent="."]
+z_index = -18
+texture_repeat = 2
+position = Vector2(1172, -470)
+texture = ExtResource("13_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 470)
+
+[node name="MillPost4" type="Sprite2D" parent="."]
+z_index = -18
+texture_repeat = 2
+position = Vector2(1432, -470)
+texture = ExtResource("13_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 470)
+
+[node name="MillPost5" type="Sprite2D" parent="."]
+z_index = -18
+texture_repeat = 2
+position = Vector2(1692, -470)
+texture = ExtResource("13_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 470)
+
+[node name="MillPost6" type="Sprite2D" parent="."]
+z_index = -18
+texture_repeat = 2
+position = Vector2(1952, -470)
+texture = ExtResource("13_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 470)
+
+[node name="MillPost7" type="Sprite2D" parent="."]
+z_index = -18
+texture_repeat = 2
+position = Vector2(2212, -470)
+texture = ExtResource("13_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 470)
+
+[node name="MillPost8" type="Sprite2D" parent="."]
+z_index = -18
+texture_repeat = 2
+position = Vector2(2472, -470)
+texture = ExtResource("13_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 470)
+
+[node name="MillTruss" type="Sprite2D" parent="."]
+z_index = -17
+texture_repeat = 2
+position = Vector2(400, -480)
+texture = ExtResource("14_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2080, 48)
+
+[node name="MillRoof" type="Sprite2D" parent="."]
+z_index = -3
+texture_repeat = 2
+position = Vector2(380, -504)
+texture = ExtResource("15_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2120, 24)
+
+[node name="MillRoofBody" type="StaticBody2D" parent="."]
+position = Vector2(1440, -492)
+
+[node name="Shape" type="CollisionShape2D" parent="MillRoofBody"]
+shape = SubResource("RectangleShape2D_8")
+
+[node name="MillSign" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(1290, -536)
+texture = ExtResource("16_c5")
+centered = false
+
+[node name="MillFloor" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(400, 0)
+texture = ExtResource("17_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2080, 20)
+
+[node name="MillWallR" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(2472, -470)
+texture = ExtResource("13_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 16, 380)
+
+[node name="MillWallRBody" type="StaticBody2D" parent="."]
+position = Vector2(2480, -280)
+
+[node name="Shape" type="CollisionShape2D" parent="MillWallRBody"]
+shape = SubResource("RectangleShape2D_9")
+
+[node name="Sawdust1" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(440, -22)
+texture = ExtResource("18_c5")
+centered = false
+
+[node name="Lumber1" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(560, -46)
+texture = ExtResource("19_c5")
+centered = false
+
+[node name="Lumber2" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(2330, -46)
+texture = ExtResource("19_c5")
+centered = false
+
+[node name="MillLamp0Cord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(760, -460, 760, -260)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="MillLamp0" type="StaticBody2D" parent="."]
+position = Vector2(760, -260)
+script = ExtResource("20_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="MillLamp0"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_10")
+
+[node name="Lamp" type="Sprite2D" parent="MillLamp0"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("21_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="MillLamp0"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_11")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("22_c5")
+
+[node name="Light" type="Area2D" parent="MillLamp0"]
+position = Vector2(0, 134)
+script = ExtResource("23_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="MillLamp0/Light"]
+shape = SubResource("RectangleShape2D_12")
+
+[node name="MillLamp1Cord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(1300, -460, 1300, -260)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="MillLamp1" type="StaticBody2D" parent="."]
+position = Vector2(1300, -260)
+script = ExtResource("20_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="MillLamp1"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_13")
+
+[node name="Lamp" type="Sprite2D" parent="MillLamp1"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("21_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="MillLamp1"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_14")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("22_c5")
+
+[node name="Light" type="Area2D" parent="MillLamp1"]
+position = Vector2(0, 134)
+script = ExtResource("23_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="MillLamp1/Light"]
+shape = SubResource("RectangleShape2D_15")
+
+[node name="MillLamp2Cord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(1900, -460, 1900, -260)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="MillLamp2" type="StaticBody2D" parent="."]
+position = Vector2(1900, -260)
+script = ExtResource("20_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="MillLamp2"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_16")
+
+[node name="Lamp" type="Sprite2D" parent="MillLamp2"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("21_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="MillLamp2"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_17")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("22_c5")
+
+[node name="Light" type="Area2D" parent="MillLamp2"]
+position = Vector2(0, 134)
+script = ExtResource("23_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="MillLamp2/Light"]
+shape = SubResource("RectangleShape2D_18")
+
+[node name="MillLamp3Cord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(2300, -460, 2300, -260)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="MillLamp3" type="StaticBody2D" parent="."]
+position = Vector2(2300, -260)
+script = ExtResource("20_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="MillLamp3"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_19")
+
+[node name="Lamp" type="Sprite2D" parent="MillLamp3"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("21_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="MillLamp3"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_20")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("22_c5")
+
+[node name="Light" type="Area2D" parent="MillLamp3"]
+position = Vector2(0, 134)
+script = ExtResource("23_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="MillLamp3/Light"]
+shape = SubResource("RectangleShape2D_21")
+
+[node name="Catwalk1Art" type="Sprite2D" parent="."]
+z_index = -3
+texture_repeat = 2
+position = Vector2(700, -224)
+texture = ExtResource("24_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1720, 30)
+
+[node name="Catwalk1" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(700, -200)
+
+[node name="Shape" type="CollisionShape2D" parent="Catwalk1"]
+position = Vector2(860, 2)
+shape = SubResource("RectangleShape2D_22")
+one_way_collision = true
+
+[node name="Catwalk2Art" type="Sprite2D" parent="."]
+z_index = -3
+texture_repeat = 2
+position = Vector2(470, -384)
+texture = ExtResource("24_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1830, 30)
+
+[node name="Catwalk2" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(470, -360)
+
+[node name="Shape" type="CollisionShape2D" parent="Catwalk2"]
+position = Vector2(915, 2)
+shape = SubResource("RectangleShape2D_23")
+one_way_collision = true
+
+[node name="LadderC1" type="Node2D" parent="."]
+position = Vector2(700, -200)
+script = ExtResource("25_c5")
+side = 1
+length = 200
+
+[node name="LadderC2" type="Node2D" parent="."]
+position = Vector2(470, -360)
+script = ExtResource("25_c5")
+side = 1
+length = 360
+
+[node name="LadderC3" type="Node2D" parent="."]
+position = Vector2(2300, -360)
+script = ExtResource("25_c5")
+side = -1
+length = 160
+
+[node name="LadderC4" type="Node2D" parent="."]
+position = Vector2(2420, -200)
+script = ExtResource("25_c5")
+side = -1
+length = 200
+
+[node name="MillSniper" parent="." instance=ExtResource("28_c5")]
+position = Vector2(2100, -200)
+respawn_time = 0
+kind = "logger"
+weapon = ExtResource("26_c5")
+pellets = 1
+spread_deg = 1.5
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(1.4, 2)
+sight_range = 420
+bullet_speed = 520
+aim_time = 0.9
+max_health = 4
+stationary = true
+start_facing = -1
+look_back = Vector2(7, 11)
+
+[node name="MillUpper" parent="." instance=ExtResource("28_c5")]
+position = Vector2(1100, -360)
+respawn_time = 0
+kind = "logger"
+weapon = ExtResource("27_c5")
+pellets = 1
+spread_deg = 3
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(0.9, 1.4)
+sight_range = 280
+patrol_span = 180
+walk_speed = 24
+
+[node name="MillFood" parent="." instance=ExtResource("29_c5")]
+position = Vector2(1950, -372)
+
+[node name="Belt1" type="Node2D" parent="."]
+position = Vector2(900, 0)
+script = ExtResource("30_c5")
+speed = 80
+length = 600
+
+[node name="Art" type="Sprite2D" parent="Belt1"]
+texture_repeat = 2
+position = Vector2(0, -2)
+texture = ExtResource("31_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 600, 10)
+
+[node name="Log0" type="Sprite2D" parent="Belt1"]
+z_index = -1
+position = Vector2(100, -22)
+texture = ExtResource("32_c5")
+centered = false
+
+[node name="Log1" type="Sprite2D" parent="Belt1"]
+z_index = -1
+position = Vector2(380, -22)
+texture = ExtResource("32_c5")
+centered = false
+
+[node name="Saw1Base" type="Sprite2D" parent="."]
+z_index = 1
+position = Vector2(1490, -4)
+texture = ExtResource("33_c5")
+centered = false
+
+[node name="Saw1" type="Node2D" parent="."]
+position = Vector2(1530, -2)
+script = ExtResource("34_c5")
+radius = 24
+
+[node name="Blade" type="Sprite2D" parent="Saw1"]
+z_index = -1
+position = Vector2(-30, -30)
+texture = ExtResource("35_c5")
+centered = false
+
+[node name="Saw1Hood" type="Sprite2D" parent="."]
+z_index = 2
+position = Vector2(1494, -60)
+texture = ExtResource("36_c5")
+centered = false
+
+[node name="Belt2" type="Node2D" parent="."]
+position = Vector2(1800, 0)
+script = ExtResource("30_c5")
+speed = -90
+length = 580
+
+[node name="Art" type="Sprite2D" parent="Belt2"]
+texture_repeat = 2
+position = Vector2(0, -2)
+texture = ExtResource("31_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 580, 10)
+
+[node name="Log0" type="Sprite2D" parent="Belt2"]
+z_index = -1
+position = Vector2(120, -22)
+texture = ExtResource("32_c5")
+centered = false
+
+[node name="Log1" type="Sprite2D" parent="Belt2"]
+z_index = -1
+position = Vector2(420, -22)
+texture = ExtResource("32_c5")
+centered = false
+
+[node name="Saw2Base" type="Sprite2D" parent="."]
+z_index = 1
+position = Vector2(1730, -4)
+texture = ExtResource("33_c5")
+centered = false
+
+[node name="Saw2" type="Node2D" parent="."]
+position = Vector2(1770, -2)
+script = ExtResource("34_c5")
+radius = 24
+
+[node name="Blade" type="Sprite2D" parent="Saw2"]
+z_index = -1
+position = Vector2(-30, -30)
+texture = ExtResource("35_c5")
+centered = false
+
+[node name="Saw2Hood" type="Sprite2D" parent="."]
+z_index = 2
+position = Vector2(1734, -60)
+texture = ExtResource("36_c5")
+centered = false
+
+[node name="Lever1" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(830, -40)
+texture = ExtResource("37_c5")
+centered = false
+hframes = 2
+
+[node name="LeverSpot1" type="Area2D" parent="."]
+position = Vector2(840, -25)
+script = ExtResource("38_c5")
+verb = "STOP"
+once = true
+hint_offset = Vector2(0, -40)
+
+[node name="Shape" type="CollisionShape2D" parent="LeverSpot1"]
+shape = SubResource("RectangleShape2D_24")
+
+[node name="Lever2" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(2400, -40)
+texture = ExtResource("37_c5")
+centered = false
+hframes = 2
+
+[node name="LeverSpot2" type="Area2D" parent="."]
+position = Vector2(2410, -25)
+script = ExtResource("38_c5")
+verb = "STOP"
+once = true
+hint_offset = Vector2(0, -40)
+
+[node name="Shape" type="CollisionShape2D" parent="LeverSpot2"]
+shape = SubResource("RectangleShape2D_25")
+
+[node name="MillGuard1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(700, 0)
+respawn_time = 0
+kind = "logger"
+weapon = null
+run_speed = 90
+patrol_span = 120
+walk_speed = 26
+
+[node name="MillGuard2" parent="." instance=ExtResource("28_c5")]
+position = Vector2(1660, 0)
+respawn_time = 0
+kind = "logger"
+weapon = ExtResource("27_c5")
+pellets = 1
+spread_deg = 3
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(0.9, 1.4)
+sight_range = 280
+stationary = true
+start_facing = -1
+look_back = Vector2(4, 7)
+
+[node name="SawBark" type="Area2D" parent="."]
+position = Vector2(870, -60)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="SawBark"]
+shape = SubResource("RectangleShape2D_26")
+
+[node name="MillAmmo" parent="." instance=ExtResource("39_c5")]
+position = Vector2(1680, -12)
+
+[node name="CraneTower" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(2520, -260)
+texture = ExtResource("40_c5")
+centered = false
+
+[node name="CraneLadder" type="Node2D" parent="."]
+position = Vector2(2550, -262)
+script = ExtResource("25_c5")
+side = 1
+length = 262
+
+[node name="Boom" type="Sprite2D" parent="."]
+z_index = -5
+texture_repeat = 2
+position = Vector2(2520, -262)
+texture = ExtResource("41_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1660, 18)
+
+[node name="BoomTop" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(2550, -262)
+
+[node name="Shape" type="CollisionShape2D" parent="BoomTop"]
+position = Vector2(815, 2)
+shape = SubResource("RectangleShape2D_27")
+one_way_collision = true
+
+[node name="CraneHook" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(3460, -244)
+texture = ExtResource("42_c5")
+centered = false
+
+[node name="Checkpoint20" type="Area2D" parent="."]
+position = Vector2(2575, -150)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="Checkpoint20"]
+shape = SubResource("RectangleShape2D_28")
+
+[node name="Spawn20" type="Marker2D" parent="."]
+position = Vector2(2540, 0)
+
+[node name="Pond" type="Node2D" parent="." groups=["water"]]
+script = ExtResource("43_c5")
+rects = Array[Rect2]([Rect2(2600, 40, 1600, 180)])
+open_top = Array[bool]([true])
+
+[node name="PondDeep" type="Sprite2D" parent="."]
+z_index = 6
+texture_repeat = 2
+position = Vector2(2600, 44)
+texture = ExtResource("44_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1600, 176)
+
+[node name="PondTop" type="Sprite2D" parent="."]
+z_index = 6
+texture_repeat = 2
+position = Vector2(2600, 38)
+texture = ExtResource("45_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1600, 6)
+
+[node name="PondBed" type="StaticBody2D" parent="."]
+position = Vector2(3400, 240)
+
+[node name="Shape" type="CollisionShape2D" parent="PondBed"]
+shape = SubResource("RectangleShape2D_29")
+
+[node name="PondBedArt" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(2600, 220)
+texture = ExtResource("7_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1600, 40)
+
+[node name="PondBack" type="Sprite2D" parent="."]
+z_index = -20
+texture_repeat = 2
+modulate = Color(0.55, 0.6, 0.62, 1)
+position = Vector2(2600, 20)
+texture = ExtResource("7_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1600, 200)
+
+[node name="ReedsL" type="Sprite2D" parent="."]
+z_index = 7
+texture_repeat = 2
+position = Vector2(2600, 10)
+texture = ExtResource("46_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 128, 34)
+
+[node name="ReedsR" type="Sprite2D" parent="."]
+z_index = 7
+texture_repeat = 2
+position = Vector2(4080, 10)
+texture = ExtResource("46_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 120, 34)
+
+[node name="PondLog0" type="AnimatableBody2D" parent="."]
+position = Vector2(2650, 34)
+script = ExtResource("47_c5")
+width = 120
+drift = 12
+period = 4
+phase = 0
+sink_after = 1.8
+
+[node name="Shape" type="CollisionShape2D" parent="PondLog0"]
+position = Vector2(60, 3)
+shape = SubResource("RectangleShape2D_30")
+one_way_collision = true
+
+[node name="Art" type="Sprite2D" parent="PondLog0"]
+z_index = 7
+position = Vector2(0, -2)
+scale = Vector2(0.8571, 1)
+texture = ExtResource("48_c5")
+centered = false
+hframes = 2
+
+[node name="PondLog1" type="AnimatableBody2D" parent="."]
+position = Vector2(2815, 34)
+script = ExtResource("47_c5")
+width = 100
+drift = 12
+period = 4.4
+phase = 0.3
+sink_after = 1.3
+
+[node name="Shape" type="CollisionShape2D" parent="PondLog1"]
+position = Vector2(50, 3)
+shape = SubResource("RectangleShape2D_31")
+one_way_collision = true
+
+[node name="Art" type="Sprite2D" parent="PondLog1"]
+z_index = 7
+position = Vector2(0, -2)
+scale = Vector2(1, 1)
+texture = ExtResource("49_c5")
+centered = false
+hframes = 2
+
+[node name="PondLog2" type="AnimatableBody2D" parent="."]
+position = Vector2(2960, 34)
+script = ExtResource("47_c5")
+width = 140
+drift = 12
+period = 4.8
+phase = 0.6
+sink_after = 1.3
+
+[node name="Shape" type="CollisionShape2D" parent="PondLog2"]
+position = Vector2(70, 3)
+shape = SubResource("RectangleShape2D_32")
+one_way_collision = true
+
+[node name="Art" type="Sprite2D" parent="PondLog2"]
+z_index = 7
+position = Vector2(0, -2)
+scale = Vector2(1, 1)
+texture = ExtResource("48_c5")
+centered = false
+hframes = 2
+
+[node name="PondLog3" type="AnimatableBody2D" parent="."]
+position = Vector2(3145, 34)
+script = ExtResource("47_c5")
+width = 100
+drift = 12
+period = 5.2
+phase = 0.1
+sink_after = 1.8
+
+[node name="Shape" type="CollisionShape2D" parent="PondLog3"]
+position = Vector2(50, 3)
+shape = SubResource("RectangleShape2D_33")
+one_way_collision = true
+
+[node name="Art" type="Sprite2D" parent="PondLog3"]
+z_index = 7
+position = Vector2(0, -2)
+scale = Vector2(1, 1)
+texture = ExtResource("49_c5")
+centered = false
+hframes = 2
+
+[node name="PondLog4" type="AnimatableBody2D" parent="."]
+position = Vector2(3290, 34)
+script = ExtResource("47_c5")
+width = 120
+drift = 12
+period = 5.6
+phase = 0.8
+sink_after = 1.3
+
+[node name="Shape" type="CollisionShape2D" parent="PondLog4"]
+position = Vector2(60, 3)
+shape = SubResource("RectangleShape2D_34")
+one_way_collision = true
+
+[node name="Art" type="Sprite2D" parent="PondLog4"]
+z_index = 7
+position = Vector2(0, -2)
+scale = Vector2(0.8571, 1)
+texture = ExtResource("48_c5")
+centered = false
+hframes = 2
+
+[node name="PondLog5" type="AnimatableBody2D" parent="."]
+position = Vector2(3455, 34)
+script = ExtResource("47_c5")
+width = 100
+drift = 12
+period = 6
+phase = 0.4
+sink_after = 1.3
+
+[node name="Shape" type="CollisionShape2D" parent="PondLog5"]
+position = Vector2(50, 3)
+shape = SubResource("RectangleShape2D_35")
+one_way_collision = true
+
+[node name="Art" type="Sprite2D" parent="PondLog5"]
+z_index = 7
+position = Vector2(0, -2)
+scale = Vector2(1, 1)
+texture = ExtResource("49_c5")
+centered = false
+hframes = 2
+
+[node name="PondLog6" type="AnimatableBody2D" parent="."]
+position = Vector2(3600, 34)
+script = ExtResource("47_c5")
+width = 140
+drift = 12
+period = 6.4
+phase = 0.2
+sink_after = 1.8
+
+[node name="Shape" type="CollisionShape2D" parent="PondLog6"]
+position = Vector2(70, 3)
+shape = SubResource("RectangleShape2D_36")
+one_way_collision = true
+
+[node name="Art" type="Sprite2D" parent="PondLog6"]
+z_index = 7
+position = Vector2(0, -2)
+scale = Vector2(1, 1)
+texture = ExtResource("48_c5")
+centered = false
+hframes = 2
+
+[node name="PondLog7" type="AnimatableBody2D" parent="."]
+position = Vector2(3785, 34)
+script = ExtResource("47_c5")
+width = 100
+drift = 12
+period = 6.8
+phase = 0.7
+sink_after = 1.3
+
+[node name="Shape" type="CollisionShape2D" parent="PondLog7"]
+position = Vector2(50, 3)
+shape = SubResource("RectangleShape2D_37")
+one_way_collision = true
+
+[node name="Art" type="Sprite2D" parent="PondLog7"]
+z_index = 7
+position = Vector2(0, -2)
+scale = Vector2(1, 1)
+texture = ExtResource("49_c5")
+centered = false
+hframes = 2
+
+[node name="PondLog8" type="AnimatableBody2D" parent="."]
+position = Vector2(3930, 34)
+script = ExtResource("47_c5")
+width = 100
+drift = 12
+period = 7.2
+phase = 0.5
+sink_after = 1.3
+
+[node name="Shape" type="CollisionShape2D" parent="PondLog8"]
+position = Vector2(50, 3)
+shape = SubResource("RectangleShape2D_38")
+one_way_collision = true
+
+[node name="Art" type="Sprite2D" parent="PondLog8"]
+z_index = 7
+position = Vector2(0, -2)
+scale = Vector2(1, 1)
+texture = ExtResource("49_c5")
+centered = false
+hframes = 2
+
+[node name="PondLog9" type="AnimatableBody2D" parent="."]
+position = Vector2(4075, 34)
+script = ExtResource("47_c5")
+width = 100
+drift = 12
+period = 7.6
+phase = 0.9
+sink_after = 1.8
+
+[node name="Shape" type="CollisionShape2D" parent="PondLog9"]
+position = Vector2(50, 3)
+shape = SubResource("RectangleShape2D_39")
+one_way_collision = true
+
+[node name="Art" type="Sprite2D" parent="PondLog9"]
+z_index = 7
+position = Vector2(0, -2)
+scale = Vector2(1, 1)
+texture = ExtResource("49_c5")
+centered = false
+hframes = 2
+
+[node name="PondBark" type="Area2D" parent="."]
+position = Vector2(2620, -70)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="PondBark"]
+shape = SubResource("RectangleShape2D_40")
+
+[node name="PondFood" parent="." instance=ExtResource("29_c5")]
+position = Vector2(3800, -274)
+
+[node name="Ground2" type="StaticBody2D" parent="."]
+position = Vector2(6350, 130)
+
+[node name="Shape" type="CollisionShape2D" parent="Ground2"]
+shape = SubResource("RectangleShape2D_41")
+
+[node name="Ground2Top" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(4200, 0)
+texture = ExtResource("6_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 4300, 20)
+
+[node name="Ground2Dirt" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(4200, 20)
+texture = ExtResource("7_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 4300, 240)
+
+[node name="Rails" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(4200, -10)
+texture = ExtResource("50_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 4300, 12)
+
+[node name="Checkpoint21" type="Area2D" parent="."]
+position = Vector2(4225, -150)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="Checkpoint21"]
+shape = SubResource("RectangleShape2D_42")
+
+[node name="Spawn21" type="Marker2D" parent="."]
+position = Vector2(4260, 0)
+
+[node name="Shed" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(4300, -240)
+texture = ExtResource("51_c5")
+centered = false
+
+[node name="ShedRoof" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(4310, -196)
+
+[node name="Shape" type="CollisionShape2D" parent="ShedRoof"]
+position = Vector2(270, 2)
+shape = SubResource("RectangleShape2D_43")
+one_way_collision = true
+
+[node name="ShedLadder" type="Node2D" parent="."]
+position = Vector2(4850, -196)
+script = ExtResource("25_c5")
+side = -1
+length = 196
+
+[node name="WaterTower" type="Sprite2D" parent="."]
+z_index = -12
+position = Vector2(5150, -476)
+texture = ExtResource("52_c5")
+centered = false
+
+[node name="DepotPine0" type="Sprite2D" parent="."]
+z_index = -14
+position = Vector2(4205, -200)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="DepotPine1" type="Sprite2D" parent="."]
+z_index = -14
+position = Vector2(5855, -200)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="DepotPine2" type="Sprite2D" parent="."]
+z_index = -14
+position = Vector2(6555, -200)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="DepotPine3" type="Sprite2D" parent="."]
+z_index = -14
+position = Vector2(7355, -200)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="DepotPine4" type="Sprite2D" parent="."]
+z_index = -14
+position = Vector2(8055, -200)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="DepotSniper" parent="." instance=ExtResource("28_c5")]
+position = Vector2(4560, -196)
+respawn_time = 0
+kind = "logger"
+weapon = ExtResource("54_c5")
+pellets = 1
+spread_deg = 0.5
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(2.2, 3)
+sight_range = 640
+stationary = true
+aim_time = 1.4
+aim_turn_speed = 90
+bullet_speed = 560
+bullet_damage = 2
+drops_weapon = false
+max_health = 3
+start_facing = -1
+look_back = Vector2(8, 12)
+
+[node name="Depot1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(4700, 0)
+respawn_time = 0
+kind = "logger"
+weapon = ExtResource("26_c5")
+pellets = 1
+spread_deg = 1.5
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(1.4, 2)
+sight_range = 360
+bullet_speed = 520
+aim_time = 0.9
+max_health = 4
+patrol_span = 120
+walk_speed = 24
+
+[node name="Depot2" parent="." instance=ExtResource("28_c5")]
+position = Vector2(5250, 0)
+respawn_time = 0
+kind = "logger"
+weapon = ExtResource("27_c5")
+pellets = 1
+spread_deg = 3
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(0.9, 1.4)
+sight_range = 280
+stationary = true
+start_facing = -1
+
+[node name="DepotAmmo" parent="." instance=ExtResource("39_c5")]
+position = Vector2(4420, -12)
+
+[node name="Shay" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(4980, -148)
+texture = ExtResource("55_c5")
+centered = false
+
+[node name="Mancini" parent="." instance=ExtResource("28_c5")]
+position = Vector2(4940, 0)
+respawn_time = 0
+kind = "mancini"
+weapon = null
+run_speed = 90
+passive = true
+stationary = true
+start_facing = -1
+max_health = 99
+
+[node name="DepotScene" type="Area2D" parent="."]
+position = Vector2(4315, -150)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="DepotScene"]
+shape = SubResource("RectangleShape2D_44")
+
+[node name="Handcar" type="AnimatableBody2D" parent="."]
+position = Vector2(5450, -20)
+script = ExtResource("56_c5")
+enemy = false
+stop_x = 8640
+speed = 115
+
+[node name="Shape" type="CollisionShape2D" parent="Handcar"]
+position = Vector2(50, 4)
+shape = SubResource("RectangleShape2D_45")
+one_way_collision = true
+
+[node name="Art" type="Sprite2D" parent="Handcar"]
+z_index = -1
+position = Vector2(0, -26)
+texture = ExtResource("57_c5")
+centered = false
+hframes = 2
+offset = Vector2(0, 0)
+
+[node name="PumpSpot" type="Area2D" parent="."]
+position = Vector2(5500, -40)
+script = ExtResource("38_c5")
+verb = "PUMP"
+once = true
+hint_offset = Vector2(0, -40)
+
+[node name="Shape" type="CollisionShape2D" parent="PumpSpot"]
+shape = SubResource("RectangleShape2D_46")
+
+[node name="EnemyCar" type="AnimatableBody2D" parent="."]
+position = Vector2(4950, -20)
+script = ExtResource("56_c5")
+enemy = true
+lead_path = NodePath("../Handcar")
+gap = 190
+speed = 200
+crew = Array[NodePath]([NodePath("../Chaser1"), NodePath("../Chaser2")])
+
+[node name="Shape" type="CollisionShape2D" parent="EnemyCar"]
+position = Vector2(50, 4)
+shape = SubResource("RectangleShape2D_47")
+one_way_collision = true
+
+[node name="Art" type="Sprite2D" parent="EnemyCar"]
+z_index = -1
+position = Vector2(0, -26)
+texture = ExtResource("57_c5")
+centered = false
+hframes = 2
+offset = Vector2(0, 0)
+
+[node name="Chaser1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(4980, -20)
+respawn_time = 0
+kind = "logger"
+weapon = ExtResource("27_c5")
+pellets = 1
+spread_deg = 3
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(0.9, 1.4)
+sight_range = 420
+stationary = true
+start_facing = 1
+relentless = true
+max_health = 4
+
+[node name="Chaser2" parent="." instance=ExtResource("28_c5")]
+position = Vector2(5025, -20)
+respawn_time = 0
+kind = "logger"
+weapon = ExtResource("26_c5")
+pellets = 1
+spread_deg = 1.5
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(1.4, 2)
+sight_range = 420
+bullet_speed = 520
+aim_time = 0.9
+max_health = 4
+stationary = true
+start_facing = 1
+relentless = true
+
+[node name="Checkpoint22" type="Area2D" parent="."]
+position = Vector2(5395, -150)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="Checkpoint22"]
+shape = SubResource("RectangleShape2D_48")
+
+[node name="Spawn22" type="Marker2D" parent="."]
+position = Vector2(5500, -20)
+
+[node name="ChasePine0" type="Sprite2D" parent="."]
+z_index = -13
+position = Vector2(5670, -140)
+texture = ExtResource("11_c5")
+centered = false
+
+[node name="ChasePine1" type="Sprite2D" parent="."]
+z_index = -14
+position = Vector2(6072, -200)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="ChasePine2" type="Sprite2D" parent="."]
+z_index = -13
+position = Vector2(6489, -200)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="ChasePine3" type="Sprite2D" parent="."]
+z_index = -14
+position = Vector2(6831, -140)
+texture = ExtResource("11_c5")
+centered = false
+
+[node name="ChasePine4" type="Sprite2D" parent="."]
+z_index = -13
+position = Vector2(7233, -200)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="ChasePine5" type="Sprite2D" parent="."]
+z_index = -14
+position = Vector2(7560, -200)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="ChasePine6" type="Sprite2D" parent="."]
+z_index = -13
+position = Vector2(7992, -140)
+texture = ExtResource("11_c5")
+centered = false
+
+[node name="ChasePine7" type="Sprite2D" parent="."]
+z_index = -14
+position = Vector2(8394, -200)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="Stump0" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(6150, -16)
+texture = ExtResource("58_c5")
+centered = false
+
+[node name="Stump1" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(6900, -16)
+texture = ExtResource("58_c5")
+centered = false
+
+[node name="Stump2" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(7900, -16)
+texture = ExtResource("58_c5")
+centered = false
+
+[node name="Track1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(6500, 0)
+respawn_time = 0
+kind = "logger"
+weapon = ExtResource("26_c5")
+pellets = 1
+spread_deg = 1.5
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(1.4, 2)
+sight_range = 360
+bullet_speed = 520
+aim_time = 0.9
+max_health = 4
+stationary = true
+start_facing = -1
+
+[node name="Track2" parent="." instance=ExtResource("28_c5")]
+position = Vector2(7650, 0)
+respawn_time = 0
+kind = "logger"
+weapon = ExtResource("27_c5")
+pellets = 1
+spread_deg = 3
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(0.9, 1.4)
+sight_range = 280
+stationary = true
+start_facing = -1
+look_back = Vector2(3, 5)
+
+[node name="ChaseBark" type="Area2D" parent="."]
+position = Vector2(6010, -100)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="ChaseBark"]
+shape = SubResource("RectangleShape2D_49")
+
+[node name="LogDrop" type="Node2D" parent="."]
+position = Vector2(7000, -150)
+script = ExtResource("59_c5")
+drop_to = Vector2(30, 94)
+pile_width = 200
+
+[node name="Loaded" type="Sprite2D" parent="LogDrop"]
+z_index = -6
+position = Vector2(0, 0)
+texture = ExtResource("60_c5")
+centered = false
+
+[node name="Empty" type="Sprite2D" parent="LogDrop"]
+z_index = -6
+position = Vector2(0, 0)
+texture = ExtResource("61_c5")
+centered = false
+visible = false
+
+[node name="Logs" type="Sprite2D" parent="LogDrop"]
+z_index = -1
+position = Vector2(25, 22)
+texture = ExtResource("62_c5")
+centered = false
+visible = false
+rotation = -0.15
+
+[node name="Chain" type="StaticBody2D" parent="LogDrop"]
+position = Vector2(140, 12)
+collision_layer = 32
+collision_mask = 0
+script = ExtResource("63_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="LogDrop/Chain"]
+shape = SubResource("RectangleShape2D_50")
+
+[node name="PileBody" type="StaticBody2D" parent="LogDrop"]
+position = Vector2(130, 130)
+collision_layer = 0
+
+[node name="Shape" type="CollisionShape2D" parent="LogDrop/PileBody"]
+shape = SubResource("RectangleShape2D_51")
+
+[node name="Rollway" type="Sprite2D" parent="."]
+z_index = -8
+texture_repeat = 2
+position = Vector2(7010, -50)
+texture = ExtResource("64_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 250, 50)
+
+[node name="LogBark" type="Area2D" parent="."]
+position = Vector2(6810, -100)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="LogBark"]
+shape = SubResource("RectangleShape2D_52")
+
+[node name="TrackBlock" type="Sprite2D" parent="."]
+z_index = 1
+position = Vector2(8760, -20)
+texture = ExtResource("32_c5")
+centered = false
+
+[node name="TrackBlockBody" type="StaticBody2D" parent="."]
+position = Vector2(8815, -7)
+
+[node name="Shape" type="CollisionShape2D" parent="TrackBlockBody"]
+shape = SubResource("RectangleShape2D_53")
+
+[node name="ChaseFood" parent="." instance=ExtResource("29_c5")]
+position = Vector2(8300, -12)
+
+[node name="TntSpot" type="Area2D" parent="."]
+position = Vector2(8485, -20)
+script = ExtResource("38_c5")
+verb = "TAKE"
+once = false
+hint_offset = Vector2(0, -40)
+
+[node name="Shape" type="CollisionShape2D" parent="TntSpot"]
+shape = SubResource("RectangleShape2D_54")
+
+[node name="TntCrate" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(8463, -30)
+texture = ExtResource("65_c5")
+centered = false
+
+[node name="CliffL" type="StaticBody2D" parent="."]
+position = Vector2(8700, 500)
+
+[node name="Shape" type="CollisionShape2D" parent="CliffL"]
+shape = SubResource("RectangleShape2D_55")
+
+[node name="CliffLTop" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(8500, 0)
+texture = ExtResource("6_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 400, 20)
+
+[node name="CliffLRock" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(8500, 20)
+texture = ExtResource("66_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 400, 980)
+
+[node name="CliffR" type="StaticBody2D" parent="."]
+position = Vector2(12900, 500)
+
+[node name="Shape" type="CollisionShape2D" parent="CliffR"]
+shape = SubResource("RectangleShape2D_56")
+
+[node name="CliffRTop" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(12200, 0)
+texture = ExtResource("6_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1400, 20)
+
+[node name="CliffRRock" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(12200, 20)
+texture = ExtResource("66_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1400, 980)
+
+[node name="CliffPine0" type="Sprite2D" parent="."]
+z_index = -11
+position = Vector2(8515, -200)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="CliffPine1" type="Sprite2D" parent="."]
+z_index = -11
+position = Vector2(8735, -200)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="CliffPine2" type="Sprite2D" parent="."]
+z_index = -11
+position = Vector2(12355, -200)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="CliffPine3" type="Sprite2D" parent="."]
+z_index = -11
+position = Vector2(12755, -200)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="CliffPine4" type="Sprite2D" parent="."]
+z_index = -11
+position = Vector2(13155, -200)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="GorgeBack" type="Sprite2D" parent="."]
+z_index = -26
+texture_repeat = 2
+modulate = Color(0.5, 0.52, 0.62, 1)
+position = Vector2(8900, 0)
+texture = ExtResource("66_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3300, 1000)
+
+[node name="GorgeFloor" type="StaticBody2D" parent="."]
+position = Vector2(10550, 950)
+
+[node name="Shape" type="CollisionShape2D" parent="GorgeFloor"]
+shape = SubResource("RectangleShape2D_57")
+
+[node name="GorgeFloorArt" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(8900, 900)
+texture = ExtResource("66_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3300, 100)
+
+[node name="River" type="Sprite2D" parent="."]
+z_index = 3
+texture_repeat = 2
+modulate = Color(1, 1, 1, 0.85)
+position = Vector2(8900, 874)
+texture = ExtResource("44_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3300, 30)
+
+[node name="RiverTop" type="Sprite2D" parent="."]
+z_index = 3
+texture_repeat = 2
+position = Vector2(8900, 872)
+texture = ExtResource("45_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3300, 6)
+
+[node name="GorgeFog0" type="Sprite2D" parent="."]
+z_index = -9
+modulate = Color(1, 1, 1, 0.5)
+position = Vector2(8800, 560)
+scale = Vector2(4, 2)
+texture = ExtResource("67_c5")
+centered = false
+
+[node name="GorgeFog1" type="Sprite2D" parent="."]
+z_index = -9
+modulate = Color(1, 1, 1, 0.5)
+position = Vector2(9500, 680)
+scale = Vector2(4, 2)
+texture = ExtResource("67_c5")
+centered = false
+
+[node name="GorgeFog2" type="Sprite2D" parent="."]
+z_index = -9
+modulate = Color(1, 1, 1, 0.5)
+position = Vector2(10200, 560)
+scale = Vector2(4, 2)
+texture = ExtResource("67_c5")
+centered = false
+
+[node name="GorgeFog3" type="Sprite2D" parent="."]
+z_index = -9
+modulate = Color(1, 1, 1, 0.5)
+position = Vector2(10900, 680)
+scale = Vector2(4, 2)
+texture = ExtResource("67_c5")
+centered = false
+
+[node name="GorgeFog4" type="Sprite2D" parent="."]
+z_index = -9
+modulate = Color(1, 1, 1, 0.5)
+position = Vector2(11600, 560)
+scale = Vector2(4, 2)
+texture = ExtResource("67_c5")
+centered = false
+
+[node name="Outcrop" type="Sprite2D" parent="."]
+z_index = -7
+position = Vector2(10560, 650)
+texture = ExtResource("68_c5")
+centered = false
+
+[node name="Shooter" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(10620, 582)
+texture = ExtResource("69_c5")
+centered = false
+visible = false
+
+[node name="Deck" type="StaticBody2D" parent="."]
+position = Vector2(10550, 8)
+
+[node name="Shape" type="CollisionShape2D" parent="Deck"]
+shape = SubResource("RectangleShape2D_58")
+
+[node name="DeckArt" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(8900, -2)
+texture = ExtResource("70_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1000, 18)
+
+[node name="DeckArt2" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(11120, -2)
+texture = ExtResource("70_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1080, 18)
+
+[node name="TrestleA" type="Sprite2D" parent="."]
+z_index = -6
+texture_repeat = 2
+position = Vector2(8900, 16)
+texture = ExtResource("64_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1000, 884)
+
+[node name="TrestleC" type="Sprite2D" parent="."]
+z_index = -6
+texture_repeat = 2
+position = Vector2(11120, 16)
+texture = ExtResource("64_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1080, 884)
+
+[node name="DeckFall" type="Node2D" parent="."]
+position = Vector2(9900, 0)
+
+[node name="Art" type="Sprite2D" parent="DeckFall"]
+z_index = -1
+texture_repeat = 2
+position = Vector2(0, -2)
+texture = ExtResource("70_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1220, 18)
+
+[node name="Trestle" type="Sprite2D" parent="DeckFall"]
+z_index = -6
+texture_repeat = 2
+position = Vector2(0, 16)
+texture = ExtResource("64_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1220, 884)
+
+[node name="LogCar" type="Sprite2D" parent="DeckFall"]
+z_index = -3
+position = Vector2(600, -100)
+texture = ExtResource("71_c5")
+centered = false
+
+[node name="Shay" type="Sprite2D" parent="DeckFall"]
+z_index = -3
+position = Vector2(890, -148)
+texture = ExtResource("55_c5")
+centered = false
+
+[node name="TrainWall" type="StaticBody2D" parent="."]
+position = Vector2(11040, -75)
+
+[node name="Shape" type="CollisionShape2D" parent="TrainWall"]
+shape = SubResource("RectangleShape2D_59")
+
+[node name="LogCarTop" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(10520, -84)
+
+[node name="Shape" type="CollisionShape2D" parent="LogCarTop"]
+position = Vector2(115, 2)
+shape = SubResource("RectangleShape2D_60")
+one_way_collision = true
+
+[node name="PierA" type="Node2D" parent="."]
+position = Vector2(10000, 0)
+script = ExtResource("72_c5")
+
+[node name="Mark" type="Sprite2D" parent="PierA"]
+z_index = -5
+position = Vector2(-17, 18)
+texture = ExtResource("73_c5")
+centered = false
+
+[node name="PierB" type="Node2D" parent="."]
+position = Vector2(10300, 0)
+script = ExtResource("72_c5")
+
+[node name="Mark" type="Sprite2D" parent="PierB"]
+z_index = -5
+position = Vector2(-17, 18)
+texture = ExtResource("73_c5")
+centered = false
+
+[node name="CoverAArt" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(9700, -46)
+texture = ExtResource("19_c5")
+centered = false
+
+[node name="CoverA" type="StaticBody2D" parent="."]
+position = Vector2(9760, -21)
+collision_layer = 32
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape2D" parent="CoverA"]
+shape = SubResource("RectangleShape2D_61")
+
+[node name="CoverBArt" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(9920, -46)
+texture = ExtResource("19_c5")
+centered = false
+
+[node name="CoverB" type="StaticBody2D" parent="."]
+position = Vector2(9980, -21)
+collision_layer = 32
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape2D" parent="CoverB"]
+shape = SubResource("RectangleShape2D_62")
+
+[node name="CoverDArt" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(10080, -56)
+texture = ExtResource("62_c5")
+centered = false
+
+[node name="CoverD" type="StaticBody2D" parent="."]
+position = Vector2(10165, -20)
+collision_layer = 32
+collision_mask = 0
+
+[node name="Shape" type="CollisionShape2D" parent="CoverD"]
+shape = SubResource("RectangleShape2D_63")
+
+[node name="BridgeFood" parent="." instance=ExtResource("29_c5")]
+position = Vector2(9250, -12)
+kind = &"medkit"
+
+[node name="BridgeAmmo" parent="." instance=ExtResource("39_c5")]
+position = Vector2(9660, -12)
+
+[node name="TntSpot2" type="Area2D" parent="."]
+position = Vector2(9445, -20)
+script = ExtResource("38_c5")
+verb = "TAKE"
+once = false
+hint_offset = Vector2(0, -40)
+
+[node name="Shape" type="CollisionShape2D" parent="TntSpot2"]
+shape = SubResource("RectangleShape2D_64")
+
+[node name="TntCrate2" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(9423, -30)
+texture = ExtResource("65_c5")
+centered = false
+
+[node name="Checkpoint23" type="Area2D" parent="."]
+position = Vector2(8895, -150)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="Checkpoint23"]
+shape = SubResource("RectangleShape2D_65")
+
+[node name="Spawn23" type="Marker2D" parent="."]
+position = Vector2(8920, 0)
+
+[node name="BossStart" type="Area2D" parent="."]
+position = Vector2(9615, -150)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="BossStart"]
+shape = SubResource("RectangleShape2D_66")
+
+[node name="Deacon" parent="." instance=ExtResource("28_c5")]
+script = ExtResource("74_c5")
+position = Vector2(10200, 0)
+respawn_time = 0
+kind = "deacon"
+weapon = ExtResource("26_c5")
+pellets = 1
+spread_deg = 1.2
+bullet_lifetime = 1.6
+preferred_range = 0
+cooldown = Vector2(2, 2.4)
+sight_range = 620
+max_health = 28
+bullet_speed = 560
+burst_count = 3
+burst_interval = 0.75
+aim_time = 0.8
+start_facing = -1
+stationary = true
+passive = true
+drops_weapon = false
+headshot_factor = 1.6
+trip_time = 0.7
+
+[node name="Fog" type="Node2D" parent="."]
+modulate = Color(1, 1, 1, 0)
+
+[node name="Puff0" type="Sprite2D" parent="Fog"]
+z_index = 20
+position = Vector2(9072, -150)
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("67_c5")
+centered = false
+
+[node name="Puff1" type="Sprite2D" parent="Fog"]
+z_index = 20
+position = Vector2(9292, -128)
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("67_c5")
+centered = false
+
+[node name="Puff2" type="Sprite2D" parent="Fog"]
+z_index = 20
+position = Vector2(9512, -106)
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("67_c5")
+centered = false
+
+[node name="Puff3" type="Sprite2D" parent="Fog"]
+z_index = 20
+position = Vector2(9732, -150)
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("67_c5")
+centered = false
+
+[node name="Puff4" type="Sprite2D" parent="Fog"]
+z_index = 20
+position = Vector2(9952, -128)
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("67_c5")
+centered = false
+
+[node name="Puff5" type="Sprite2D" parent="Fog"]
+z_index = 20
+position = Vector2(10172, -106)
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("67_c5")
+centered = false
+
+[node name="Puff6" type="Sprite2D" parent="Fog"]
+z_index = 20
+position = Vector2(10392, -150)
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("67_c5")
+centered = false
+
+[node name="Puff7" type="Sprite2D" parent="Fog"]
+z_index = 20
+position = Vector2(10612, -128)
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("67_c5")
+centered = false
+
+[node name="Puff8" type="Sprite2D" parent="Fog"]
+z_index = 20
+position = Vector2(10832, -106)
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("67_c5")
+centered = false
+
+[node name="Gorge" type="Node2D" parent="."]
+visible = false
+
+[node name="Wreck" type="Sprite2D" parent="Gorge"]
+z_index = -3
+position = Vector2(9900, 750)
+texture = ExtResource("75_c5")
+centered = false
+
+[node name="ManciniHurt" type="Sprite2D" parent="Gorge"]
+z_index = -1
+position = Vector2(10420, 844)
+texture = ExtResource("76_c5")
+centered = false
+hframes = 2
+
+[node name="WreckGlow" type="Sprite2D" parent="Gorge"]
+modulate = Color(1, 0.55, 0.25, 0.5)
+z_index = 4
+material = SubResource("CanvasItemMaterial_67")
+position = Vector2(10150, 840)
+scale = Vector2(3, 3)
+texture = ExtResource("22_c5")
+script = ExtResource("77_c5")
+
+[node name="ManciniSpot" type="Area2D" parent="."]
+position = Vector2(10420, 870)
+script = ExtResource("38_c5")
+verb = "TALK"
+once = true
+hint_offset = Vector2(0, -60)
+
+[node name="Shape" type="CollisionShape2D" parent="ManciniSpot"]
+shape = SubResource("RectangleShape2D_68")
+
+[node name="Spawn24" type="Marker2D" parent="."]
+position = Vector2(10000, 900)
+
+[node name="Ricco" parent="." instance=ExtResource("78_c5")]
+position = Vector2(110, 0)
+
+[node name="HUD" parent="." instance=ExtResource("79_c5")]
+position = Vector2(0, 0)

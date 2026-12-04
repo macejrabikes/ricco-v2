@@ -5,8 +5,10 @@ extends Node2D
 ## (statické checkpointy, výbava, svetlice, dynamit, hlášky ducha), každá z troch scén z neho dedí:
 ##   rail.tscn (rail.gd)        – prérie a výhybňa → nákladný vlak (mosty, tunel, tulák Rusty, dynamit) → brzda
 ##                                (checkpointy 0–7)
-##   springs.tscn               – Hot Springs: kúpele, Bathhouse Row, herne (checkpointy 8–16) – zatiaľ nie je
-##   (scéna C)                  – Ozark Club a hora (checkpointy 17–24) – zatiaľ nie je
+##   springs.tscn (springs.gd)  – Hot Springs: Central Avenue (neutral ground – nestrieľa sa), potok pod ulicou,
+##                                kúpele Sovereign, Ozark Club, počítacia miestnosť, trezor, banský tunel (checkpointy 8–18)
+##   ozarks.tscn (ozarks.gd)    – Ozarky: píla, jazierko s guľatinou, depo, naháňačka na drezine, most nad roklinou
+##                                (boss Deacon Ames – characters/deacon/), roklina a koniec kapitoly (checkpointy 19–24)
 ## Nové veci kapitoly: idúci vlak (pozadie a koľaj ubiehajú, vozne stoja), mosty a tunel oproti vlaku
 ## (levels/level6/sweeper.gd), dynamit (weapons/dynamite/dynamite_projectile.gd – kláves T, dá ho Rusty).
 ## Scény píše Claude priamo ako .tscn (_art_src/ch6/build_*.py, obrázky _art_src/ch6/art_*.py – mimo repa).
@@ -14,7 +16,8 @@ extends Node2D
 
 const MAIN_MENU := "res://ui/main_menu/main_menu.tscn"
 const RAIL := "res://levels/level6/rail.tscn"         ## scéna A: prérie, vlak (checkpointy 0–7)
-const SPRINGS := "res://levels/level6/springs.tscn"   ## scéna B: Hot Springs (checkpointy 8–16)
+const SPRINGS := "res://levels/level6/springs.tscn"   ## scéna B: Hot Springs (checkpointy 8–18)
+const OZARKS := "res://levels/level6/ozarks.tscn"     ## scéna C: Ozarky (checkpointy 19–24)
 const LoadingScreen := preload("res://ui/loading/loading_screen.gd")
 const PISTOL := preload("res://weapons/pistol/pistol.tres")          ## Colt 1911
 const WINCHESTER := preload("res://weapons/winchester/winchester.tres")   ## Winchester 1897
@@ -36,6 +39,11 @@ static var flares: int = FLARES_START               ## svetlice, ktoré Ricco ne
 static var dynamite: int = 0                        ## dynamit, ktorý Ricco nesie do ďalšej časti
 static var tommy_ammo: Array = [TOMMY_START_AMMO, 0]
 static var carried: Array[WeaponData] = []          ## výbava pri vstupe do scény; prázdne = začiatočná
+static var arrived: bool = false                    ## Riccove myšlienky po príchode do Hot Springs už zazneli
+static var eavesdropped: bool = false               ## Ricco vo vetracom kanáli počul Manciniho a posla (súkromná kabína 7)
+static var gentry_met: bool = false                 ## pán Gentry dovolil streľbu pod herňou a pustil Ricca výťahom dolu
+static var vault_open: bool = false                 ## trezor pod Ozark Clubom vyrazený dynamitom (prázdny)
+static var deacon_phase: int = 0                    ## fáza boja s Deaconom Amesom na moste (po smrti pokračuje v nej)
 
 var player: Node2D
 var pcam: PhantomCamera2D
@@ -55,11 +63,18 @@ static func reset() -> void:
 	dynamite = 0
 	tommy_ammo = [TOMMY_START_AMMO, 0]
 	carried.clear()
+	arrived = false
+	eavesdropped = false
+	gentry_met = false
+	vault_open = false
+	deacon_phase = 0
 	Food.reset()
 
 
 ## Scéna podľa checkpointu (po smrti sa pokračuje tam)
 static func part_for(cp: int) -> String:
+	if cp >= 19 and ResourceLoader.exists(OZARKS):
+		return OZARKS
 	if cp >= 8 and ResourceLoader.exists(SPRINGS):
 		return SPRINGS
 	return RAIL

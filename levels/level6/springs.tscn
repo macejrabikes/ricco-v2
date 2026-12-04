@@ -1,0 +1,4590 @@
+[gd_scene format=3]
+
+[ext_resource type="Script" path="res://levels/level6/springs.gd" id="1_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/sky.png" id="2_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/hills.png" id="3_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/town_far.png" id="4_c5"]
+[ext_resource type="Script" path="res://world/fx/camera_zone.gd" id="5_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/street.png" id="6_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/earth.png" id="7_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/creek_wall.png" id="8_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/creek_water.png" id="9_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/manhole.png" id="10_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/depot.png" id="11_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/rail/boxcar.png" id="12_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/rail/boxcar_beer.png" id="13_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/rail/tank.png" id="14_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/rail/rails.png" id="15_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/canopy.png" id="16_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/post.png" id="17_c5"]
+[ext_resource type="Script" path="res://world/fx/ladder.gd" id="18_c5"]
+[ext_resource type="Script" path="res://world/fx/hat_lamp.gd" id="19_c5"]
+[ext_resource type="Texture2D" path="res://levels/level5/art/station/lamp.png" id="20_c5"]
+[ext_resource type="Texture2D" path="res://levels/level1/art/glow.png" id="21_c5"]
+[ext_resource type="Script" path="res://world/stealth/light_zone.gd" id="22_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/wanted_small.png" id="23_c5"]
+[ext_resource type="Script" path="res://world/fx/interact_spot.gd" id="24_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/town_sign.png" id="25_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/townsman2.png" id="26_c5"]
+[ext_resource type="Script" path="res://world/npc/guest.gd" id="27_c5"]
+[ext_resource type="PackedScene" path="res://characters/gangster/gangster_coppola.tscn" id="28_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/lamp_post.png" id="29_c5"]
+[ext_resource type="Script" path="res://world/fx/flicker.gd" id="30_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/bldg_grill.png" id="31_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/bldg_barber.png" id="32_c5"]
+[ext_resource type="Script" path="res://levels/level5/frame_anim.gd" id="33_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/sleeper.png" id="34_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/townsman1.png" id="35_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/townsman3.png" id="36_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/bldg_hotel.png" id="37_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/roof_tank.png" id="38_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/bldg_four.png" id="39_c5"]
+[ext_resource type="PackedScene" path="res://props/food/food_pickup.tscn" id="40_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/station_low.png" id="41_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/station_up_in.png" id="42_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/station_up_ext.png" id="43_c5"]
+[ext_resource type="Script" path="res://levels/level6/car_cutaway.gd" id="44_c5"]
+[ext_resource type="PackedScene" path="res://props/ammo/ammo_pickup.tscn" id="45_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/fountain.png" id="46_c5"]
+[ext_resource type="Script" path="res://levels/level6/steam_cloud.gd" id="47_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/barricade.png" id="48_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/sheriff_car.png" id="49_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/row_far.png" id="50_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/magnolia.png" id="51_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/grate_light.png" id="52_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/vent_grate.png" id="53_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/bath_facade.png" id="54_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/slab.png" id="55_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/parapet.png" id="56_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/cellar_brick.png" id="57_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/bath_tile.png" id="58_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/bath_wood.png" id="59_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/spring_cave.png" id="60_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/boiler.png" id="61_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/laundry_lift.png" id="62_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/pool.png" id="63_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/bather.png" id="64_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/attendant.png" id="65_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/bather_robe.png" id="66_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/bench.png" id="67_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/chandelier.png" id="68_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/palm.png" id="69_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/cabin_doors.png" id="70_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/lockers.png" id="71_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/paper.png" id="72_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/lift_rope.png" id="73_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/vent.png" id="74_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/private_room.png" id="75_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/dome.png" id="76_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/hillside.png" id="77_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/pine.png" id="78_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/club_floor.png" id="79_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/damask.png" id="80_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/green_wall.png" id="81_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/stove.png" id="82_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/cook.png" id="83_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/roulette.png" id="84_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/card_table.png" id="85_c5"]
+[ext_resource type="Texture2D" path="res://levels/level3/art/club/q_tux.png" id="86_c5"]
+[ext_resource type="Texture2D" path="res://levels/level3/art/club/q_flapper.png" id="87_c5"]
+[ext_resource type="Texture2D" path="res://levels/level3/art/club/q_fur.png" id="88_c5"]
+[ext_resource type="Texture2D" path="res://levels/level3/art/club/s_tux.png" id="89_c5"]
+[ext_resource type="Texture2D" path="res://levels/level3/art/club/s_lady.png" id="90_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/bar_back.png" id="91_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/bar_counter.png" id="92_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/bookshelf.png" id="93_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/desk.png" id="94_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/desk_lamp.png" id="95_c5"]
+[ext_resource type="Texture2D" path="res://world/npc/art/gentry.png" id="96_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/staff_lift.png" id="97_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/concrete.png" id="98_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/money_table.png" id="99_c5"]
+[ext_resource type="Script" path="res://world/ship/ship_crate.gd" id="100_c5"]
+[ext_resource type="Texture2D" path="res://levels/level2/art/docks/crate.png" id="101_c5"]
+[ext_resource type="Resource" path="res://weapons/pistol/pistol.tres" id="102_c5"]
+[ext_resource type="PackedScene" path="res://characters/gangster/gangster_tommy.tscn" id="103_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/tnt_crate.png" id="104_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/vault_inside.png" id="105_c5"]
+[ext_resource type="Script" path="res://levels/level6/jammed_door.gd" id="106_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/vault_door.png" id="107_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/money_bag.png" id="108_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/mine_wall.png" id="109_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/mine_rails.png" id="110_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/timber.png" id="111_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/mine_cart_full.png" id="112_c5"]
+[ext_resource type="Texture2D" path="res://levels/level6/art/springs/mine_cart.png" id="113_c5"]
+[ext_resource type="PackedScene" path="res://characters/ricco/ricco.tscn" id="114_c5"]
+[ext_resource type="PackedScene" path="res://ui/hud.tscn" id="115_c5"]
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_1"]
+size = Vector2(40, 1760)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_2"]
+size = Vector2(40, 1760)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_3"]
+size = Vector2(7560, 1260)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_4"]
+size = Vector2(4200, 1500)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_5"]
+size = Vector2(6640, 1760)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_6"]
+size = Vector2(4960, 260)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_7"]
+size = Vector2(2560, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_8"]
+size = Vector2(6800, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_9"]
+size = Vector2(1080, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_10"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_11"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_12"]
+size = Vector2(170, 200)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_13"]
+size = Vector2(50, 90)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_14"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_15"]
+size = Vector2(110, 120)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_16"]
+size = Vector2(600, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_17"]
+size = Vector2(540, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_18"]
+size = Vector2(540, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_19"]
+size = Vector2(545, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_20"]
+size = Vector2(505, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_21"]
+size = Vector2(30, 200)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_22"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_23"]
+size = Vector2(110, 120)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_24"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_25"]
+size = Vector2(110, 120)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_26"]
+size = Vector2(40, 700)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_27"]
+size = Vector2(550, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_28"]
+size = Vector2(490, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_29"]
+size = Vector2(490, 4)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_30"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_31"]
+size = Vector2(500, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_32"]
+size = Vector2(440, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_33"]
+size = Vector2(40, 700)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_34"]
+size = Vector2(626, 196)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_35"]
+size = Vector2(650, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_36"]
+size = Vector2(650, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_37"]
+size = Vector2(12, 140)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_38"]
+size = Vector2(12, 140)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_39"]
+size = Vector2(50, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_40"]
+size = Vector2(50, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_41"]
+size = Vector2(200, 120)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_42"]
+blend_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_43"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_44"]
+size = Vector2(110, 120)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_45"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_46"]
+size = Vector2(110, 120)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_47"]
+size = Vector2(30, 700)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_48"]
+size = Vector2(40, 400)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_49"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_50"]
+size = Vector2(150, 120)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_51"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_52"]
+size = Vector2(110, 120)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_53"]
+size = Vector2(20, 300)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_54"]
+size = Vector2(30, 300)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_55"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_56"]
+size = Vector2(160, 120)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_57"]
+size = Vector2(20, 1000)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_58"]
+size = Vector2(30, 300)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_59"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_60"]
+size = Vector2(110, 120)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_61"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_62"]
+size = Vector2(110, 120)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_63"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_64"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_65"]
+size = Vector2(180, 160)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_66"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_67"]
+size = Vector2(44, 180)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_68"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_69"]
+size = Vector2(44, 180)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_70"]
+size = Vector2(200, 1000)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_71"]
+size = Vector2(20, 1140)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_72"]
+size = Vector2(180, 1200)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_73"]
+size = Vector2(770, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_74"]
+size = Vector2(3180, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_75"]
+size = Vector2(2070, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_76"]
+size = Vector2(1880, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_77"]
+size = Vector2(70, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_78"]
+size = Vector2(3880, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_79"]
+size = Vector2(3940, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_80"]
+size = Vector2(220, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_81"]
+size = Vector2(40, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_82"]
+size = Vector2(40, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_83"]
+size = Vector2(40, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_84"]
+size = Vector2(40, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_85"]
+size = Vector2(40, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_86"]
+size = Vector2(40, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_87"]
+size = Vector2(40, 180)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_88"]
+size = Vector2(620, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_89"]
+size = Vector2(30, 180)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_90"]
+blend_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_91"]
+blend_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_92"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_93"]
+size = Vector2(30, 180)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_94"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_95"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_96"]
+size = Vector2(170, 160)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_97"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_98"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_99"]
+size = Vector2(170, 160)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_100"]
+size = Vector2(80, 70)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_101"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_102"]
+size = Vector2(140, 260)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_103"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_104"]
+size = Vector2(140, 260)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_105"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_106"]
+size = Vector2(140, 260)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_107"]
+size = Vector2(40, 280)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_108"]
+size = Vector2(30, 280)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_109"]
+size = Vector2(300, 120)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_110"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_111"]
+size = Vector2(60, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_112"]
+size = Vector2(40, 280)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_113"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_114"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_115"]
+size = Vector2(160, 240)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_116"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_117"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_118"]
+size = Vector2(160, 240)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_119"]
+size = Vector2(80, 70)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_120"]
+size = Vector2(700, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_121"]
+size = Vector2(60, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_122"]
+size = Vector2(540, 10)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_123"]
+size = Vector2(40, 44)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_124"]
+size = Vector2(12, 230)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_125"]
+size = Vector2(460, 220)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_126"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_127"]
+size = Vector2(70, 70)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_128"]
+size = Vector2(80, 4)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_129"]
+size = Vector2(30, 240)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_130"]
+size = Vector2(900, 660)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_131"]
+size = Vector2(40, 240)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_132"]
+size = Vector2(30, 300)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_133"]
+size = Vector2(20, 620)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_134"]
+size = Vector2(20, 700)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_135"]
+size = Vector2(3720, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_136"]
+size = Vector2(4700, 24)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_137"]
+size = Vector2(1830, 250)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_138"]
+size = Vector2(1260, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_139"]
+size = Vector2(2380, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_140"]
+size = Vector2(1130, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_141"]
+size = Vector2(220, 120)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_142"]
+blend_mode = 1
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_143"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_144"]
+size = Vector2(140, 220)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_145"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_146"]
+size = Vector2(140, 220)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_147"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_148"]
+size = Vector2(140, 220)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_149"]
+size = Vector2(30, 240)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_150"]
+size = Vector2(40, 200)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_151"]
+size = Vector2(320, 120)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_152"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_153"]
+size = Vector2(180, 110)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_154"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_155"]
+size = Vector2(80, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_156"]
+size = Vector2(70, 60)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_157"]
+size = Vector2(2600, 16)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_158"]
+size = Vector2(20, 540)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_159"]
+size = Vector2(2080, 246)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_160"]
+size = Vector2(60, 230)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_161"]
+size = Vector2(30, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_162"]
+size = Vector2(30, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_163"]
+size = Vector2(30, 20)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_164"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_165"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_166"]
+size = Vector2(200, 150)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_167"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_168"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_169"]
+size = Vector2(200, 150)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_170"]
+size = Vector2(60, 50)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_171"]
+size = Vector2(20, 230)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_172"]
+size = Vector2(110, 160)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_173"]
+size = Vector2(4800, 160)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_174"]
+size = Vector2(600, 650)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_175"]
+size = Vector2(20, 270)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_176"]
+size = Vector2(830, 270)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_177"]
+size = Vector2(24, 140)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_178"]
+size = Vector2(24, 110)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_179"]
+size = Vector2(40, 240)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_180"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_181"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_182"]
+size = Vector2(180, 160)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_183"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_184"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_185"]
+size = Vector2(180, 160)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_186"]
+size = Vector2(20, 240)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_187"]
+size = Vector2(4950, 140)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_188"]
+size = Vector2(20, 100)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_189"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_190"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_191"]
+size = Vector2(170, 90)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_192"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_193"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_194"]
+size = Vector2(170, 90)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_195"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_196"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_197"]
+size = Vector2(170, 90)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_198"]
+size = Vector2(16, 16)
+
+[sub_resource type="CanvasItemMaterial" id="CanvasItemMaterial_199"]
+blend_mode = 1
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_200"]
+size = Vector2(170, 90)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_201"]
+size = Vector2(72, 28)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_202"]
+size = Vector2(72, 28)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_203"]
+size = Vector2(72, 28)
+
+[sub_resource type="RectangleShape2D" id="RectangleShape2D_204"]
+size = Vector2(60, 100)
+
+[node name="Springs" type="Node2D"]
+script = ExtResource("1_c5")
+
+[node name="Darkness" type="CanvasModulate" parent="."]
+color = Color(0.62, 0.62, 0.8, 1)
+
+[node name="Sky" type="CanvasLayer" parent="."]
+layer = -20
+
+[node name="Gradient" type="TextureRect" parent="Sky"]
+anchors_preset = 15
+anchor_right = 1
+anchor_bottom = 1
+texture = ExtResource("2_c5")
+
+[node name="Hills" type="Parallax2D" parent="."]
+z_index = -31
+scroll_scale = Vector2(0.1, 0.15)
+repeat_size = Vector2(1280, 0)
+repeat_times = 3
+
+[node name="Sprite" type="Sprite2D" parent="Hills"]
+position = Vector2(-1280, -200)
+texture = ExtResource("3_c5")
+centered = false
+
+[node name="Town" type="Parallax2D" parent="."]
+z_index = -30
+scroll_scale = Vector2(0.35, 0.3)
+repeat_size = Vector2(1280, 0)
+repeat_times = 3
+
+[node name="Sprite" type="Sprite2D" parent="Town"]
+position = Vector2(-1280, -150)
+texture = ExtResource("4_c5")
+centered = false
+
+[node name="WallL" type="StaticBody2D" parent="."]
+position = Vector2(-20, -620)
+
+[node name="Shape" type="CollisionShape2D" parent="WallL"]
+shape = SubResource("RectangleShape2D_1")
+
+[node name="WallR" type="StaticBody2D" parent="."]
+position = Vector2(18420, -620)
+
+[node name="Shape" type="CollisionShape2D" parent="WallR"]
+shape = SubResource("RectangleShape2D_2")
+
+[node name="ZoneStreet" type="Area2D" parent="."]
+position = Vector2(3780, -370)
+script = ExtResource("5_c5")
+limits = Rect2i(0, -900, 7560, 1160)
+
+[node name="Shape" type="CollisionShape2D" parent="ZoneStreet"]
+shape = SubResource("RectangleShape2D_3")
+
+[node name="ZoneBath" type="Area2D" parent="."]
+position = Vector2(9660, -490)
+script = ExtResource("5_c5")
+limits = Rect2i(7540, -1240, 4240, 1500)
+
+[node name="Shape" type="CollisionShape2D" parent="ZoneBath"]
+shape = SubResource("RectangleShape2D_4")
+
+[node name="ZoneClub" type="Area2D" parent="."]
+position = Vector2(15080, -620)
+script = ExtResource("5_c5")
+limits = Rect2i(11760, -1500, 6640, 1760)
+
+[node name="Shape" type="CollisionShape2D" parent="ZoneClub"]
+shape = SubResource("RectangleShape2D_5")
+
+[node name="Ground" type="StaticBody2D" parent="."]
+position = Vector2(2480, 130)
+
+[node name="Shape" type="CollisionShape2D" parent="Ground"]
+shape = SubResource("RectangleShape2D_6")
+
+[node name="Road" type="StaticBody2D" parent="."]
+position = Vector2(6280, 10)
+
+[node name="Shape" type="CollisionShape2D" parent="Road"]
+shape = SubResource("RectangleShape2D_7")
+
+[node name="StreetArt1" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(0, 0)
+texture = ExtResource("6_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 4960, 20)
+
+[node name="StreetArt2" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(5000, 0)
+texture = ExtResource("6_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2560, 20)
+
+[node name="EarthArt" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(0, 20)
+texture = ExtResource("7_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 4960, 240)
+
+[node name="CreekFloor" type="StaticBody2D" parent="."]
+position = Vector2(8360, 230)
+
+[node name="Shape" type="CollisionShape2D" parent="CreekFloor"]
+shape = SubResource("RectangleShape2D_8")
+
+[node name="CreekWall" type="Sprite2D" parent="."]
+z_index = -20
+texture_repeat = 2
+position = Vector2(4960, 20)
+texture = ExtResource("8_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2800, 180)
+
+[node name="CreekWater" type="Sprite2D" parent="."]
+z_index = 4
+texture_repeat = 2
+modulate = Color(1, 1, 1, 0.8)
+position = Vector2(4960, 176)
+texture = ExtResource("9_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2800, 30)
+
+[node name="CreekBed" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(4960, 200)
+texture = ExtResource("7_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 6800, 60)
+
+[node name="Manhole" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(5004, -6)
+texture = ExtResource("10_c5")
+centered = false
+
+[node name="Depot" type="Sprite2D" parent="."]
+z_index = -12
+position = Vector2(60, -250)
+texture = ExtResource("11_c5")
+centered = false
+
+[node name="Freight1" type="Sprite2D" parent="."]
+z_index = -8
+position = Vector2(-40, -100)
+texture = ExtResource("12_c5")
+centered = false
+
+[node name="Freight2" type="Sprite2D" parent="."]
+z_index = -8
+position = Vector2(320, -100)
+texture = ExtResource("13_c5")
+centered = false
+
+[node name="Freight3" type="Sprite2D" parent="."]
+z_index = -8
+position = Vector2(680, -85)
+texture = ExtResource("14_c5")
+centered = false
+
+[node name="FreightRails" type="Sprite2D" parent="."]
+z_index = -7
+texture_repeat = 2
+position = Vector2(0, -6)
+texture = ExtResource("15_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1100, 20)
+
+[node name="Canopy" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(60, -262)
+texture = ExtResource("16_c5")
+centered = false
+
+[node name="CanopyTop" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(60, -258)
+
+[node name="Shape" type="CollisionShape2D" parent="CanopyTop"]
+position = Vector2(540, 2)
+shape = SubResource("RectangleShape2D_9")
+one_way_collision = true
+
+[node name="Post0" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(71, -236)
+texture = ExtResource("17_c5")
+centered = false
+
+[node name="Post1" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(595, -236)
+texture = ExtResource("17_c5")
+centered = false
+
+[node name="Post2" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(1125, -236)
+texture = ExtResource("17_c5")
+centered = false
+
+[node name="CanopyLadder" type="Node2D" parent="."]
+position = Vector2(1140, -258)
+script = ExtResource("18_c5")
+side = -1
+length = 258
+
+[node name="DepotLampCord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(600, -236, 600, -200)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="DepotLamp" type="StaticBody2D" parent="."]
+position = Vector2(600, -200)
+script = ExtResource("19_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="DepotLamp"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_10")
+
+[node name="Lamp" type="Sprite2D" parent="DepotLamp"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("20_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="DepotLamp"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_11")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("21_c5")
+
+[node name="Light" type="Area2D" parent="DepotLamp"]
+position = Vector2(0, 114)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="DepotLamp/Light"]
+shape = SubResource("RectangleShape2D_12")
+
+[node name="Wanted" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(560, -84)
+texture = ExtResource("23_c5")
+centered = false
+
+[node name="WantedSpot" type="Area2D" parent="."]
+position = Vector2(573, -45)
+script = ExtResource("24_c5")
+verb = "READ"
+once = true
+hint_offset = Vector2(0, -60)
+
+[node name="Shape" type="CollisionShape2D" parent="WantedSpot"]
+shape = SubResource("RectangleShape2D_13")
+
+[node name="TownSign" type="Sprite2D" parent="."]
+z_index = -5
+position = Vector2(860, -70)
+texture = ExtResource("25_c5")
+centered = false
+
+[node name="Porter" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(806, -76)
+texture = ExtResource("26_c5")
+centered = false
+hframes = 4
+flip_h = true
+script = ExtResource("27_c5")
+witness = false
+fps = 3
+
+[node name="Spawn8" type="Marker2D" parent="."]
+position = Vector2(150, 0)
+
+[node name="DepotDeputy" parent="." instance=ExtResource("28_c5")]
+position = Vector2(1300, 0)
+kind = "cop"
+weapon = null
+arrests = true
+whistle = true
+run_speed = 92
+walk_speed = 26
+needs_light = true
+respawn_time = 0
+sight_range = 260
+max_health = 3
+patrol_span = 140
+
+[node name="Lamp1" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(1165, -132)
+texture = ExtResource("29_c5")
+centered = false
+
+[node name="Lamp1Glow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.82, 0.5, 0.6)
+z_index = 3
+material = SubResource("CanvasItemMaterial_14")
+position = Vector2(1180, -116)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("21_c5")
+script = ExtResource("30_c5")
+
+[node name="Lamp1Light" type="Area2D" parent="."]
+position = Vector2(1180, -60)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="Lamp1Light"]
+shape = SubResource("RectangleShape2D_15")
+
+[node name="Grill" type="Sprite2D" parent="."]
+z_index = -11
+position = Vector2(1250, -560)
+texture = ExtResource("31_c5")
+centered = false
+
+[node name="GrillRoof" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(1250, -560)
+
+[node name="Shape" type="CollisionShape2D" parent="GrillRoof"]
+position = Vector2(300, 2)
+shape = SubResource("RectangleShape2D_16")
+one_way_collision = true
+
+[node name="GrillBalcony1" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(1280, -380)
+
+[node name="Shape" type="CollisionShape2D" parent="GrillBalcony1"]
+position = Vector2(270, 2)
+shape = SubResource("RectangleShape2D_17")
+one_way_collision = true
+
+[node name="GrillBalcony2" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(1280, -190)
+
+[node name="Shape" type="CollisionShape2D" parent="GrillBalcony2"]
+position = Vector2(270, 2)
+shape = SubResource("RectangleShape2D_18")
+one_way_collision = true
+
+[node name="GrillLadder" type="Node2D" parent="."]
+position = Vector2(1240, -560)
+script = ExtResource("18_c5")
+side = 1
+length = 560
+
+[node name="Lookout1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(1600, -560)
+respawn_time = 0
+kind = "overcoat"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = false
+look_back = Vector2(5, 9)
+patrol_span = 140
+sight_range = 240
+
+[node name="Barber" type="Sprite2D" parent="."]
+z_index = -11
+position = Vector2(1900, -380)
+texture = ExtResource("32_c5")
+centered = false
+
+[node name="BarberRoof" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(1900, -380)
+
+[node name="Shape" type="CollisionShape2D" parent="BarberRoof"]
+position = Vector2(272.5, 2)
+shape = SubResource("RectangleShape2D_19")
+one_way_collision = true
+
+[node name="BarberBalcony" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(1920, -190)
+
+[node name="Shape" type="CollisionShape2D" parent="BarberBalcony"]
+position = Vector2(252.5, 2)
+shape = SubResource("RectangleShape2D_20")
+one_way_collision = true
+
+[node name="BarberLadder" type="Node2D" parent="."]
+position = Vector2(1895, -380)
+script = ExtResource("18_c5")
+side = 1
+length = 380
+
+[node name="Sleeper" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(2014, -62)
+texture = ExtResource("34_c5")
+centered = false
+hframes = 2
+script = ExtResource("33_c5")
+fps = 0.8
+
+[node name="BarberBark" type="Area2D" parent="."]
+position = Vector2(1975, -100)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="BarberBark"]
+shape = SubResource("RectangleShape2D_21")
+
+[node name="StreetDeputy1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(2100, 0)
+kind = "cop"
+weapon = null
+arrests = true
+whistle = true
+run_speed = 92
+walk_speed = 24
+needs_light = true
+respawn_time = 0
+sight_range = 260
+max_health = 3
+patrol_span = 260
+
+[node name="Lamp2" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(1685, -132)
+texture = ExtResource("29_c5")
+centered = false
+
+[node name="Lamp2Glow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.82, 0.5, 0.6)
+z_index = 3
+material = SubResource("CanvasItemMaterial_22")
+position = Vector2(1700, -116)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("21_c5")
+script = ExtResource("30_c5")
+
+[node name="Lamp2Light" type="Area2D" parent="."]
+position = Vector2(1700, -60)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="Lamp2Light"]
+shape = SubResource("RectangleShape2D_23")
+
+[node name="Lamp3" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(2685, -132)
+texture = ExtResource("29_c5")
+centered = false
+
+[node name="Lamp3Glow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.82, 0.5, 0.6)
+z_index = 3
+material = SubResource("CanvasItemMaterial_24")
+position = Vector2(2700, -116)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("21_c5")
+script = ExtResource("30_c5")
+
+[node name="Lamp3Light" type="Area2D" parent="."]
+position = Vector2(2700, -60)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="Lamp3Light"]
+shape = SubResource("RectangleShape2D_25")
+
+[node name="Townsman1" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(2226, -76)
+texture = ExtResource("35_c5")
+centered = false
+hframes = 4
+script = ExtResource("27_c5")
+witness = false
+fps = 3
+
+[node name="Townsman3" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(1546, -76)
+texture = ExtResource("36_c5")
+centered = false
+hframes = 4
+flip_h = true
+script = ExtResource("27_c5")
+witness = false
+fps = 3
+
+[node name="Checkpoint9" type="Area2D" parent="."]
+position = Vector2(1900, -350)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="Checkpoint9"]
+shape = SubResource("RectangleShape2D_26")
+
+[node name="Spawn9" type="Marker2D" parent="."]
+position = Vector2(1960, -380)
+
+[node name="Hotel" type="Sprite2D" parent="."]
+z_index = -11
+position = Vector2(2450, -620)
+texture = ExtResource("37_c5")
+centered = false
+
+[node name="HotelRoof" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(2450, -620)
+
+[node name="Shape" type="CollisionShape2D" parent="HotelRoof"]
+position = Vector2(275, 2)
+shape = SubResource("RectangleShape2D_27")
+one_way_collision = true
+
+[node name="HotelBalcony1" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(2480, -420)
+
+[node name="Shape" type="CollisionShape2D" parent="HotelBalcony1"]
+position = Vector2(245, 2)
+shape = SubResource("RectangleShape2D_28")
+one_way_collision = true
+
+[node name="HotelBalcony2" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(2480, -210)
+
+[node name="Shape" type="CollisionShape2D" parent="HotelBalcony2"]
+position = Vector2(245, 2)
+shape = SubResource("RectangleShape2D_29")
+one_way_collision = true
+
+[node name="HotelLadder" type="Node2D" parent="."]
+position = Vector2(2450, -620)
+script = ExtResource("18_c5")
+side = 1
+length = 240
+
+[node name="RoofTank" type="Sprite2D" parent="."]
+z_index = -9
+position = Vector2(2850, -730)
+texture = ExtResource("38_c5")
+centered = false
+
+[node name="HotelSignGlow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.8, 0.4, 0.5)
+z_index = -10
+material = SubResource("CanvasItemMaterial_30")
+position = Vector2(2981, -440)
+scale = Vector2(2.6, 2.6)
+texture = ExtResource("21_c5")
+script = ExtResource("30_c5")
+
+[node name="Lookout2" parent="." instance=ExtResource("28_c5")]
+position = Vector2(2760, -620)
+respawn_time = 0
+kind = "overcoat"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = false
+look_back = Vector2(4, 7)
+patrol_span = 120
+sight_range = 240
+
+[node name="StreetDeputy2" parent="." instance=ExtResource("28_c5")]
+position = Vector2(3100, 0)
+kind = "cop"
+weapon = null
+arrests = true
+whistle = true
+run_speed = 92
+walk_speed = 24
+needs_light = true
+respawn_time = 0
+sight_range = 260
+max_health = 3
+patrol_span = 200
+
+[node name="Drugs" type="Sprite2D" parent="."]
+z_index = -11
+position = Vector2(3050, -300)
+texture = ExtResource("39_c5")
+centered = false
+
+[node name="DrugsRoof" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(3050, -300)
+
+[node name="Shape" type="CollisionShape2D" parent="DrugsRoof"]
+position = Vector2(250, 2)
+shape = SubResource("RectangleShape2D_31")
+one_way_collision = true
+
+[node name="DrugsBalcony" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(3070, -150)
+
+[node name="Shape" type="CollisionShape2D" parent="DrugsBalcony"]
+position = Vector2(220, 2)
+shape = SubResource("RectangleShape2D_32")
+one_way_collision = true
+
+[node name="DrugsPipe" type="Node2D" parent="."]
+position = Vector2(3550, -300)
+script = ExtResource("18_c5")
+side = -1
+length = 300
+
+[node name="Lookout3" parent="." instance=ExtResource("28_c5")]
+position = Vector2(3280, -300)
+respawn_time = 0
+kind = "overcoat"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = false
+look_back = Vector2(5, 9)
+patrol_span = 90
+sight_range = 220
+
+[node name="Townsman2" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(3386, -76)
+texture = ExtResource("26_c5")
+centered = false
+hframes = 4
+script = ExtResource("27_c5")
+witness = false
+fps = 3
+
+[node name="DrugsFood" parent="." instance=ExtResource("40_c5")]
+position = Vector2(3200, -160)
+
+[node name="Checkpoint10" type="Area2D" parent="."]
+position = Vector2(3510, -350)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="Checkpoint10"]
+shape = SubResource("RectangleShape2D_33")
+
+[node name="Spawn10" type="Marker2D" parent="."]
+position = Vector2(3500, -300)
+
+[node name="StationLow" type="Sprite2D" parent="."]
+z_index = -11
+position = Vector2(3650, -200)
+texture = ExtResource("41_c5")
+centered = false
+
+[node name="StationIn" type="Sprite2D" parent="."]
+z_index = -12
+position = Vector2(3650, -410)
+texture = ExtResource("42_c5")
+centered = false
+
+[node name="StationExt" type="Sprite2D" parent="."]
+z_index = 3
+position = Vector2(3650, -410)
+texture = ExtResource("43_c5")
+centered = false
+
+[node name="StationInside" type="Area2D" parent="."]
+position = Vector2(3975, -302)
+script = ExtResource("44_c5")
+target = NodePath("../StationExt")
+
+[node name="Shape" type="CollisionShape2D" parent="StationInside"]
+shape = SubResource("RectangleShape2D_34")
+
+[node name="StationFloor" type="StaticBody2D" parent="."]
+position = Vector2(3975, -195)
+
+[node name="Shape" type="CollisionShape2D" parent="StationFloor"]
+shape = SubResource("RectangleShape2D_35")
+
+[node name="StationRoof" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(3650, -410)
+
+[node name="Shape" type="CollisionShape2D" parent="StationRoof"]
+position = Vector2(325, 2)
+shape = SubResource("RectangleShape2D_36")
+one_way_collision = true
+
+[node name="StationWallL" type="StaticBody2D" parent="."]
+position = Vector2(3656, -330)
+
+[node name="Shape" type="CollisionShape2D" parent="StationWallL"]
+shape = SubResource("RectangleShape2D_37")
+
+[node name="StationWallR" type="StaticBody2D" parent="."]
+position = Vector2(4294, -330)
+
+[node name="Shape" type="CollisionShape2D" parent="StationWallR"]
+shape = SubResource("RectangleShape2D_38")
+
+[node name="StationLedgeL" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(3600, -200)
+
+[node name="Shape" type="CollisionShape2D" parent="StationLedgeL"]
+position = Vector2(25, 2)
+shape = SubResource("RectangleShape2D_39")
+one_way_collision = true
+
+[node name="StationLedgeR" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(4300, -200)
+
+[node name="Shape" type="CollisionShape2D" parent="StationLedgeR"]
+position = Vector2(25, 2)
+shape = SubResource("RectangleShape2D_40")
+one_way_collision = true
+
+[node name="DeskDeputy" parent="." instance=ExtResource("28_c5")]
+position = Vector2(3960, -200)
+kind = "cop"
+weapon = null
+arrests = true
+whistle = true
+run_speed = 92
+walk_speed = 22
+needs_light = true
+respawn_time = 0
+sight_range = 260
+max_health = 3
+patrol_span = 130
+
+[node name="StationLampLight" type="Area2D" parent="."]
+position = Vector2(3960, -260)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="StationLampLight"]
+shape = SubResource("RectangleShape2D_41")
+
+[node name="StationLampGlow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.85, 0.5, 0.5)
+z_index = -11
+material = SubResource("CanvasItemMaterial_42")
+position = Vector2(3960, -330)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("21_c5")
+
+[node name="DoorDeputy1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(3780, 0)
+kind = "cop"
+weapon = null
+arrests = true
+whistle = true
+run_speed = 92
+walk_speed = 30
+needs_light = false
+respawn_time = 0
+sight_range = 260
+max_health = 3
+stationary = true
+start_facing = -1
+
+[node name="DoorDeputy2" parent="." instance=ExtResource("28_c5")]
+position = Vector2(4200, 0)
+kind = "cop"
+weapon = null
+arrests = true
+whistle = true
+run_speed = 92
+walk_speed = 30
+needs_light = false
+respawn_time = 0
+sight_range = 260
+max_health = 3
+stationary = true
+start_facing = -1
+look_back = Vector2(7, 11)
+
+[node name="Lamp4" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(3705, -132)
+texture = ExtResource("29_c5")
+centered = false
+
+[node name="Lamp4Glow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.82, 0.5, 0.6)
+z_index = 3
+material = SubResource("CanvasItemMaterial_43")
+position = Vector2(3720, -116)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("21_c5")
+script = ExtResource("30_c5")
+
+[node name="Lamp4Light" type="Area2D" parent="."]
+position = Vector2(3720, -60)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="Lamp4Light"]
+shape = SubResource("RectangleShape2D_44")
+
+[node name="Lamp5" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(4135, -132)
+texture = ExtResource("29_c5")
+centered = false
+
+[node name="Lamp5Glow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.82, 0.5, 0.6)
+z_index = 3
+material = SubResource("CanvasItemMaterial_45")
+position = Vector2(4150, -116)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("21_c5")
+script = ExtResource("30_c5")
+
+[node name="Lamp5Light" type="Area2D" parent="."]
+position = Vector2(4150, -60)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="Lamp5Light"]
+shape = SubResource("RectangleShape2D_46")
+
+[node name="StationBark" type="Area2D" parent="."]
+position = Vector2(3435, -350)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="StationBark"]
+shape = SubResource("RectangleShape2D_47")
+
+[node name="StationAmmo" parent="." instance=ExtResource("45_c5")]
+position = Vector2(4240, -212)
+
+[node name="Checkpoint11" type="Area2D" parent="."]
+position = Vector2(4420, -200)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="Checkpoint11"]
+shape = SubResource("RectangleShape2D_48")
+
+[node name="Spawn11" type="Marker2D" parent="."]
+position = Vector2(4420, 0)
+
+[node name="Fountain" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(4535, -96)
+texture = ExtResource("46_c5")
+centered = false
+
+[node name="FountainSteam" type="Node2D" parent="."]
+position = Vector2(4600, 0)
+script = ExtResource("47_c5")
+size = Vector2(190, 120)
+start_delay = 0
+calm_time = Vector2(2.5, 3.5)
+thick_time = 3.6
+
+[node name="FountainDeputy" parent="." instance=ExtResource("28_c5")]
+position = Vector2(4720, 0)
+kind = "cop"
+weapon = null
+arrests = true
+whistle = true
+run_speed = 92
+walk_speed = 28
+needs_light = true
+respawn_time = 0
+sight_range = 260
+max_health = 3
+patrol_span = 190
+look_back = Vector2(4, 7)
+
+[node name="Lamp6" type="Sprite2D" parent="."]
+z_index = -5
+position = Vector2(4585, -132)
+texture = ExtResource("29_c5")
+centered = false
+
+[node name="Lamp6Glow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.82, 0.5, 0.6)
+z_index = 3
+material = SubResource("CanvasItemMaterial_49")
+position = Vector2(4600, -116)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("21_c5")
+script = ExtResource("30_c5")
+
+[node name="Lamp6Light" type="Area2D" parent="."]
+position = Vector2(4600, -60)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="Lamp6Light"]
+shape = SubResource("RectangleShape2D_50")
+
+[node name="Lamp7" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(4805, -132)
+texture = ExtResource("29_c5")
+centered = false
+
+[node name="Lamp7Glow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.82, 0.5, 0.6)
+z_index = 3
+material = SubResource("CanvasItemMaterial_51")
+position = Vector2(4820, -116)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("21_c5")
+script = ExtResource("30_c5")
+
+[node name="Lamp7Light" type="Area2D" parent="."]
+position = Vector2(4820, -60)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="Lamp7Light"]
+shape = SubResource("RectangleShape2D_52")
+
+[node name="FountainBark" type="Area2D" parent="."]
+position = Vector2(4390, -150)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="FountainBark"]
+shape = SubResource("RectangleShape2D_53")
+
+[node name="CreekBark" type="Area2D" parent="."]
+position = Vector2(4895, -150)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="CreekBark"]
+shape = SubResource("RectangleShape2D_54")
+
+[node name="Barricade" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(5420, -80)
+texture = ExtResource("48_c5")
+centered = false
+
+[node name="SheriffCar" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(5640, -74)
+texture = ExtResource("49_c5")
+centered = false
+
+[node name="BlockDeputy1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(5400, 0)
+kind = "cop"
+weapon = null
+arrests = true
+whistle = true
+run_speed = 92
+walk_speed = 30
+needs_light = false
+respawn_time = 0
+sight_range = 300
+max_health = 3
+stationary = true
+start_facing = -1
+
+[node name="BlockDeputy2" parent="." instance=ExtResource("28_c5")]
+position = Vector2(5560, 0)
+kind = "cop"
+weapon = null
+arrests = true
+whistle = true
+run_speed = 92
+walk_speed = 30
+needs_light = false
+respawn_time = 0
+sight_range = 300
+max_health = 3
+stationary = true
+start_facing = -1
+look_back = Vector2(6, 9)
+
+[node name="Lamp8" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(5465, -132)
+texture = ExtResource("29_c5")
+centered = false
+
+[node name="Lamp8Glow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.82, 0.5, 0.6)
+z_index = 3
+material = SubResource("CanvasItemMaterial_55")
+position = Vector2(5480, -116)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("21_c5")
+script = ExtResource("30_c5")
+
+[node name="Lamp8Light" type="Area2D" parent="."]
+position = Vector2(5480, -60)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="Lamp8Light"]
+shape = SubResource("RectangleShape2D_56")
+
+[node name="BlockWall" type="StaticBody2D" parent="."]
+position = Vector2(5810, -500)
+
+[node name="Shape" type="CollisionShape2D" parent="BlockWall"]
+shape = SubResource("RectangleShape2D_57")
+
+[node name="BlockBark" type="Area2D" parent="."]
+position = Vector2(5215, -150)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="BlockBark"]
+shape = SubResource("RectangleShape2D_58")
+
+[node name="RowFar" type="Sprite2D" parent="."]
+z_index = -12
+position = Vector2(5800, -420)
+texture = ExtResource("50_c5")
+centered = false
+
+[node name="Magnolia0" type="Sprite2D" parent="."]
+z_index = -9
+position = Vector2(5955, -150)
+texture = ExtResource("51_c5")
+centered = false
+
+[node name="Magnolia1" type="Sprite2D" parent="."]
+z_index = -9
+position = Vector2(6515, -150)
+texture = ExtResource("51_c5")
+centered = false
+
+[node name="Magnolia2" type="Sprite2D" parent="."]
+z_index = -9
+position = Vector2(7115, -150)
+texture = ExtResource("51_c5")
+centered = false
+
+[node name="Lamp9" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(6285, -132)
+texture = ExtResource("29_c5")
+centered = false
+
+[node name="Lamp9Glow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.82, 0.5, 0.6)
+z_index = 3
+material = SubResource("CanvasItemMaterial_59")
+position = Vector2(6300, -116)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("21_c5")
+script = ExtResource("30_c5")
+
+[node name="Lamp9Light" type="Area2D" parent="."]
+position = Vector2(6300, -60)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="Lamp9Light"]
+shape = SubResource("RectangleShape2D_60")
+
+[node name="Lamp10" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(6935, -132)
+texture = ExtResource("29_c5")
+centered = false
+
+[node name="Lamp10Glow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.82, 0.5, 0.6)
+z_index = 3
+material = SubResource("CanvasItemMaterial_61")
+position = Vector2(6950, -116)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("21_c5")
+script = ExtResource("30_c5")
+
+[node name="Lamp10Light" type="Area2D" parent="."]
+position = Vector2(6950, -60)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="Lamp10Light"]
+shape = SubResource("RectangleShape2D_62")
+
+[node name="ManholeLadder" type="Node2D" parent="."]
+position = Vector2(4960, 0)
+script = ExtResource("18_c5")
+side = -1
+length = 200
+
+[node name="CreekLanternCord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(5760, 20, 5760, 40)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="CreekLantern" type="StaticBody2D" parent="."]
+position = Vector2(5760, 40)
+script = ExtResource("19_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="CreekLantern"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_63")
+
+[node name="Lamp" type="Sprite2D" parent="CreekLantern"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("20_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="CreekLantern"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_64")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("21_c5")
+
+[node name="Light" type="Area2D" parent="CreekLantern"]
+position = Vector2(0, 94)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="CreekLantern/Light"]
+shape = SubResource("RectangleShape2D_65")
+
+[node name="CreekGoon1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(5700, 200)
+respawn_time = 0
+kind = "overcoat"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = true
+look_back = Vector2(5, 9)
+patrol_span = 160
+walk_speed = 26
+
+[node name="GrateLight0" type="Sprite2D" parent="."]
+z_index = 5
+material = SubResource("CanvasItemMaterial_66")
+position = Vector2(6070, 20)
+texture = ExtResource("52_c5")
+centered = false
+
+[node name="GrateZone0" type="Area2D" parent="."]
+position = Vector2(6100, 110)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="GrateZone0"]
+shape = SubResource("RectangleShape2D_67")
+
+[node name="Grate0" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(6068, -4)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="GrateLight1" type="Sprite2D" parent="."]
+z_index = 5
+material = SubResource("CanvasItemMaterial_68")
+position = Vector2(6670, 20)
+texture = ExtResource("52_c5")
+centered = false
+
+[node name="GrateZone1" type="Area2D" parent="."]
+position = Vector2(6700, 110)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="GrateZone1"]
+shape = SubResource("RectangleShape2D_69")
+
+[node name="Grate1" type="Sprite2D" parent="."]
+z_index = -1
+position = Vector2(6668, -4)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="CreekSteam" type="Node2D" parent="."]
+position = Vector2(6400, 200)
+script = ExtResource("47_c5")
+size = Vector2(160, 130)
+start_delay = 0
+calm_time = Vector2(2, 3)
+thick_time = 3.8
+
+[node name="CreekGoon2" parent="." instance=ExtResource("28_c5")]
+position = Vector2(6900, 200)
+respawn_time = 0
+kind = "overcoat"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = true
+look_back = Vector2(5, 9)
+patrol_span = 170
+flashlight = true
+walk_speed = 24
+
+[node name="CreekFood" parent="." instance=ExtResource("40_c5")]
+position = Vector2(7200, 190)
+
+[node name="BathFacade" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(7560, -1000)
+texture = ExtResource("54_c5")
+centered = false
+
+[node name="BathFront" type="StaticBody2D" parent="."]
+position = Vector2(7660, -500)
+
+[node name="Shape" type="CollisionShape2D" parent="BathFront"]
+shape = SubResource("RectangleShape2D_70")
+
+[node name="BathWallR" type="StaticBody2D" parent="."]
+position = Vector2(11760, -370)
+
+[node name="Shape" type="CollisionShape2D" parent="BathWallR"]
+shape = SubResource("RectangleShape2D_71")
+
+[node name="BathFill" type="StaticBody2D" parent="."]
+position = Vector2(11860, -340)
+
+[node name="Shape" type="CollisionShape2D" parent="BathFill"]
+shape = SubResource("RectangleShape2D_72")
+
+[node name="BathFillArt" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(11770, -944)
+texture = ExtResource("7_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 180, 1204)
+
+[node name="FloorG0" type="StaticBody2D" parent="."]
+position = Vector2(8145, -32)
+
+[node name="Shape" type="CollisionShape2D" parent="FloorG0"]
+shape = SubResource("RectangleShape2D_73")
+
+[node name="FloorGArt0" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(7760, -40)
+texture = ExtResource("55_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 770, 16)
+
+[node name="FloorG1" type="StaticBody2D" parent="."]
+position = Vector2(10160, -32)
+
+[node name="Shape" type="CollisionShape2D" parent="FloorG1"]
+shape = SubResource("RectangleShape2D_74")
+
+[node name="FloorGArt1" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(8570, -40)
+texture = ExtResource("55_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3180, 16)
+
+[node name="Floor20" type="StaticBody2D" parent="."]
+position = Vector2(8795, -352)
+
+[node name="Shape" type="CollisionShape2D" parent="Floor20"]
+shape = SubResource("RectangleShape2D_75")
+
+[node name="Floor2Art0" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(7760, -360)
+texture = ExtResource("55_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2070, 16)
+
+[node name="Floor21" type="StaticBody2D" parent="."]
+position = Vector2(10810, -352)
+
+[node name="Shape" type="CollisionShape2D" parent="Floor21"]
+shape = SubResource("RectangleShape2D_76")
+
+[node name="Floor2Art1" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(9870, -360)
+texture = ExtResource("55_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1880, 16)
+
+[node name="Floor30" type="StaticBody2D" parent="."]
+position = Vector2(7795, -652)
+
+[node name="Shape" type="CollisionShape2D" parent="Floor30"]
+shape = SubResource("RectangleShape2D_77")
+
+[node name="Floor3Art0" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(7760, -660)
+texture = ExtResource("55_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 70, 16)
+
+[node name="Floor31" type="StaticBody2D" parent="."]
+position = Vector2(9810, -652)
+
+[node name="Shape" type="CollisionShape2D" parent="Floor31"]
+shape = SubResource("RectangleShape2D_78")
+
+[node name="Floor3Art1" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(7870, -660)
+texture = ExtResource("55_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3880, 16)
+
+[node name="Roof0" type="StaticBody2D" parent="."]
+position = Vector2(9730, -952)
+
+[node name="Shape" type="CollisionShape2D" parent="Roof0"]
+shape = SubResource("RectangleShape2D_79")
+
+[node name="RoofArt0" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(7760, -960)
+texture = ExtResource("55_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3940, 16)
+
+[node name="Roof1" type="StaticBody2D" parent="."]
+position = Vector2(11850, -952)
+
+[node name="Shape" type="CollisionShape2D" parent="Roof1"]
+shape = SubResource("RectangleShape2D_80")
+
+[node name="RoofArt1" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(11740, -960)
+texture = ExtResource("55_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 220, 16)
+
+[node name="HoleCover0" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(8530, -40)
+
+[node name="Shape" type="CollisionShape2D" parent="HoleCover0"]
+position = Vector2(20, 2)
+shape = SubResource("RectangleShape2D_81")
+one_way_collision = true
+
+[node name="HoleCoverArt0" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+modulate = Color(0.8, 0.76, 0.7, 1)
+position = Vector2(8530, -40)
+texture = ExtResource("55_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 6)
+
+[node name="HoleCover1" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(9830, -360)
+
+[node name="Shape" type="CollisionShape2D" parent="HoleCover1"]
+position = Vector2(20, 2)
+shape = SubResource("RectangleShape2D_82")
+one_way_collision = true
+
+[node name="HoleCoverArt1" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+modulate = Color(0.8, 0.76, 0.7, 1)
+position = Vector2(9830, -360)
+texture = ExtResource("55_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 6)
+
+[node name="HoleCover2" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(7830, -660)
+
+[node name="Shape" type="CollisionShape2D" parent="HoleCover2"]
+position = Vector2(20, 2)
+shape = SubResource("RectangleShape2D_83")
+one_way_collision = true
+
+[node name="HoleCoverArt2" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+modulate = Color(0.8, 0.76, 0.7, 1)
+position = Vector2(7830, -660)
+texture = ExtResource("55_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 6)
+
+[node name="HoleCover3" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(11700, -960)
+
+[node name="Shape" type="CollisionShape2D" parent="HoleCover3"]
+position = Vector2(20, 2)
+shape = SubResource("RectangleShape2D_84")
+one_way_collision = true
+
+[node name="HoleCoverArt3" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+modulate = Color(0.8, 0.76, 0.7, 1)
+position = Vector2(11700, -960)
+texture = ExtResource("55_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 6)
+
+[node name="HoleCover4" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(14130, -940)
+
+[node name="Shape" type="CollisionShape2D" parent="HoleCover4"]
+position = Vector2(20, 2)
+shape = SubResource("RectangleShape2D_85")
+one_way_collision = true
+
+[node name="HoleCoverArt4" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+modulate = Color(0.8, 0.76, 0.7, 1)
+position = Vector2(14130, -940)
+texture = ExtResource("55_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 6)
+
+[node name="HoleCover5" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(13560, -140)
+
+[node name="Shape" type="CollisionShape2D" parent="HoleCover5"]
+position = Vector2(20, 2)
+shape = SubResource("RectangleShape2D_86")
+one_way_collision = true
+
+[node name="HoleCoverArt5" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+modulate = Color(0.8, 0.76, 0.7, 1)
+position = Vector2(13560, -140)
+texture = ExtResource("55_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 40, 6)
+
+[node name="Parapet" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(7760, -980)
+texture = ExtResource("56_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 4200, 20)
+
+[node name="CellarWall" type="Sprite2D" parent="."]
+z_index = -20
+texture_repeat = 2
+position = Vector2(7760, -24)
+texture = ExtResource("57_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3990, 224)
+
+[node name="HallWall" type="Sprite2D" parent="."]
+z_index = -20
+texture_repeat = 2
+position = Vector2(7760, -344)
+texture = ExtResource("58_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3990, 304)
+
+[node name="CabinWall" type="Sprite2D" parent="."]
+z_index = -20
+texture_repeat = 2
+modulate = Color(0.9, 0.92, 0.88, 1)
+position = Vector2(7760, -644)
+texture = ExtResource("58_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3990, 284)
+
+[node name="UpperWall" type="Sprite2D" parent="."]
+z_index = -20
+texture_repeat = 2
+position = Vector2(7760, -944)
+texture = ExtResource("59_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2790, 284)
+
+[node name="Checkpoint12" type="Area2D" parent="."]
+position = Vector2(7800, 110)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="Checkpoint12"]
+shape = SubResource("RectangleShape2D_87")
+
+[node name="Spawn12" type="Marker2D" parent="."]
+position = Vector2(7830, 200)
+
+[node name="SpringCave" type="Sprite2D" parent="."]
+z_index = -18
+position = Vector2(7760, -60)
+texture = ExtResource("60_c5")
+centered = false
+
+[node name="HotSpring" type="Area2D" parent="."]
+position = Vector2(8090, 170)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="HotSpring"]
+shape = SubResource("RectangleShape2D_88")
+
+[node name="SpringBark" type="Area2D" parent="."]
+position = Vector2(7915, 110)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="SpringBark"]
+shape = SubResource("RectangleShape2D_89")
+
+[node name="CellarLadder" type="Node2D" parent="."]
+position = Vector2(8530, -40)
+script = ExtResource("18_c5")
+side = -1
+length = 240
+
+[node name="Boiler0" type="Sprite2D" parent="."]
+z_index = -8
+position = Vector2(9185, 40)
+texture = ExtResource("61_c5")
+centered = false
+
+[node name="BoilerGlow0" type="Sprite2D" parent="."]
+modulate = Color(1, 0.5, 0.2, 0.5)
+z_index = -7
+material = SubResource("CanvasItemMaterial_90")
+position = Vector2(9250, 170)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("21_c5")
+script = ExtResource("30_c5")
+
+[node name="BoilerSteam0" type="Node2D" parent="."]
+position = Vector2(9340, 200)
+script = ExtResource("47_c5")
+size = Vector2(150, 140)
+start_delay = 0
+
+[node name="Boiler1" type="Sprite2D" parent="."]
+z_index = -8
+position = Vector2(9785, 40)
+texture = ExtResource("61_c5")
+centered = false
+
+[node name="BoilerGlow1" type="Sprite2D" parent="."]
+modulate = Color(1, 0.5, 0.2, 0.5)
+z_index = -7
+material = SubResource("CanvasItemMaterial_91")
+position = Vector2(9850, 170)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("21_c5")
+script = ExtResource("30_c5")
+
+[node name="BoilerSteam1" type="Node2D" parent="."]
+position = Vector2(9940, 200)
+script = ExtResource("47_c5")
+size = Vector2(150, 140)
+start_delay = 1.4
+
+[node name="Boiler2" type="Sprite2D" parent="."]
+z_index = -8
+position = Vector2(10385, 40)
+texture = ExtResource("61_c5")
+centered = false
+
+[node name="BoilerGlow2" type="Sprite2D" parent="."]
+modulate = Color(1, 0.5, 0.2, 0.5)
+z_index = -7
+material = SubResource("CanvasItemMaterial_92")
+position = Vector2(10450, 170)
+scale = Vector2(1.2, 1.2)
+texture = ExtResource("21_c5")
+script = ExtResource("30_c5")
+
+[node name="BoilerSteam2" type="Node2D" parent="."]
+position = Vector2(10540, 200)
+script = ExtResource("47_c5")
+size = Vector2(150, 140)
+start_delay = 2.8
+
+[node name="BoilerBark" type="Area2D" parent="."]
+position = Vector2(9095, 110)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="BoilerBark"]
+shape = SubResource("RectangleShape2D_93")
+
+[node name="CellarLamp1Cord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(9550, -24, 9550, 40)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="CellarLamp1" type="StaticBody2D" parent="."]
+position = Vector2(9550, 40)
+script = ExtResource("19_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="CellarLamp1"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_94")
+
+[node name="Lamp" type="Sprite2D" parent="CellarLamp1"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("20_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="CellarLamp1"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_95")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("21_c5")
+
+[node name="Light" type="Area2D" parent="CellarLamp1"]
+position = Vector2(0, 94)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="CellarLamp1/Light"]
+shape = SubResource("RectangleShape2D_96")
+
+[node name="CellarLamp2Cord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(10950, -24, 10950, 40)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="CellarLamp2" type="StaticBody2D" parent="."]
+position = Vector2(10950, 40)
+script = ExtResource("19_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="CellarLamp2"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_97")
+
+[node name="Lamp" type="Sprite2D" parent="CellarLamp2"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("20_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="CellarLamp2"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_98")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("21_c5")
+
+[node name="Light" type="Area2D" parent="CellarLamp2"]
+position = Vector2(0, 94)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="CellarLamp2/Light"]
+shape = SubResource("RectangleShape2D_99")
+
+[node name="CellarGoon1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(9600, 200)
+respawn_time = 0
+kind = "overcoat"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = true
+look_back = Vector2(5, 9)
+patrol_span = 200
+walk_speed = 26
+
+[node name="CellarGoon2" parent="." instance=ExtResource("28_c5")]
+position = Vector2(11000, 200)
+respawn_time = 0
+kind = "overcoat"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = true
+look_back = Vector2(4, 7)
+stationary = true
+start_facing = -1
+
+[node name="LiftBottom" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(9015, 104)
+texture = ExtResource("62_c5")
+centered = false
+
+[node name="LiftSpotDown" type="Area2D" parent="."]
+position = Vector2(9050, 165)
+script = ExtResource("24_c5")
+verb = "RIDE UP"
+once = false
+hint_offset = Vector2(0, -60)
+
+[node name="Shape" type="CollisionShape2D" parent="LiftSpotDown"]
+shape = SubResource("RectangleShape2D_100")
+
+[node name="CellarFood" parent="." instance=ExtResource("40_c5")]
+position = Vector2(11500, 190)
+
+[node name="Pool0" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(7950, -84)
+texture = ExtResource("63_c5")
+centered = false
+
+[node name="Pool1" type="Sprite2D" parent="."]
+z_index = -2
+position = Vector2(8650, -84)
+texture = ExtResource("63_c5")
+centered = false
+
+[node name="Bather1" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(8036, -116)
+texture = ExtResource("64_c5")
+centered = false
+hframes = 4
+script = ExtResource("27_c5")
+witness = false
+fps = 1.5
+
+[node name="Bather2" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(8226, -116)
+texture = ExtResource("64_c5")
+centered = false
+hframes = 4
+flip_h = true
+script = ExtResource("27_c5")
+witness = false
+fps = 2
+
+[node name="Bather3" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(8786, -116)
+texture = ExtResource("64_c5")
+centered = false
+hframes = 4
+script = ExtResource("27_c5")
+witness = false
+fps = 1.8
+
+[node name="Attendant1" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(9336, -116)
+texture = ExtResource("65_c5")
+centered = false
+hframes = 4
+flip_h = true
+script = ExtResource("27_c5")
+witness = false
+fps = 3
+
+[node name="Robe1" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(10286, -116)
+texture = ExtResource("66_c5")
+centered = false
+hframes = 4
+script = ExtResource("27_c5")
+witness = false
+fps = 3
+
+[node name="Bench1" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(9600, -70)
+texture = ExtResource("67_c5")
+centered = false
+
+[node name="Bench2" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(10700, -70)
+texture = ExtResource("67_c5")
+centered = false
+
+[node name="Chand0" type="Sprite2D" parent="."]
+z_index = -5
+position = Vector2(8608, -344)
+texture = ExtResource("68_c5")
+centered = false
+
+[node name="ChandGlow0" type="Sprite2D" parent="."]
+modulate = Color(1, 0.85, 0.55, 0.55)
+z_index = 3
+material = SubResource("CanvasItemMaterial_101")
+position = Vector2(8640, -312)
+scale = Vector2(2, 2)
+texture = ExtResource("21_c5")
+
+[node name="ChandLight0" type="Area2D" parent="."]
+position = Vector2(8640, -170)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="ChandLight0"]
+shape = SubResource("RectangleShape2D_102")
+
+[node name="Chand1" type="Sprite2D" parent="."]
+z_index = -5
+position = Vector2(10018, -344)
+texture = ExtResource("68_c5")
+centered = false
+
+[node name="ChandGlow1" type="Sprite2D" parent="."]
+modulate = Color(1, 0.85, 0.55, 0.55)
+z_index = 3
+material = SubResource("CanvasItemMaterial_103")
+position = Vector2(10050, -312)
+scale = Vector2(2, 2)
+texture = ExtResource("21_c5")
+
+[node name="ChandLight1" type="Area2D" parent="."]
+position = Vector2(10050, -170)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="ChandLight1"]
+shape = SubResource("RectangleShape2D_104")
+
+[node name="Chand2" type="Sprite2D" parent="."]
+z_index = -5
+position = Vector2(11268, -344)
+texture = ExtResource("68_c5")
+centered = false
+
+[node name="ChandGlow2" type="Sprite2D" parent="."]
+modulate = Color(1, 0.85, 0.55, 0.55)
+z_index = 3
+material = SubResource("CanvasItemMaterial_105")
+position = Vector2(11300, -312)
+scale = Vector2(2, 2)
+texture = ExtResource("21_c5")
+
+[node name="ChandLight2" type="Area2D" parent="."]
+position = Vector2(11300, -170)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="ChandLight2"]
+shape = SubResource("RectangleShape2D_106")
+
+[node name="Palm1" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(9500, -120)
+texture = ExtResource("69_c5")
+centered = false
+
+[node name="Palm2" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(11600, -120)
+texture = ExtResource("69_c5")
+centered = false
+
+[node name="HallGuard1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(8900, -40)
+respawn_time = 0
+kind = "overcoat"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = true
+look_back = Vector2(5, 8)
+stationary = true
+start_facing = 1
+
+[node name="HallGuard2" parent="." instance=ExtResource("28_c5")]
+position = Vector2(10500, -40)
+respawn_time = 0
+kind = "overcoat"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = true
+look_back = Vector2(5, 9)
+patrol_span = 220
+walk_speed = 24
+
+[node name="HallLadder" type="Node2D" parent="."]
+position = Vector2(9830, -360)
+script = ExtResource("18_c5")
+side = -1
+length = 320
+
+[node name="Checkpoint13" type="Area2D" parent="."]
+position = Vector2(9900, -500)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="Checkpoint13"]
+shape = SubResource("RectangleShape2D_107")
+
+[node name="Spawn13" type="Marker2D" parent="."]
+position = Vector2(9920, -360)
+
+[node name="Cabins" type="Sprite2D" parent="."]
+z_index = -15
+texture_repeat = 2
+position = Vector2(7780, -460)
+texture = ExtResource("70_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2040, 100)
+
+[node name="CabinSteam0" type="Node2D" parent="."]
+position = Vector2(8050, -360)
+script = ExtResource("47_c5")
+size = Vector2(140, 120)
+start_delay = 0
+calm_time = Vector2(2.2, 3.2)
+
+[node name="CabinSteam1" type="Node2D" parent="."]
+position = Vector2(8450, -360)
+script = ExtResource("47_c5")
+size = Vector2(140, 120)
+start_delay = 1.1
+calm_time = Vector2(2.2, 3.2)
+
+[node name="CabinSteam2" type="Node2D" parent="."]
+position = Vector2(8850, -360)
+script = ExtResource("47_c5")
+size = Vector2(140, 120)
+start_delay = 2.2
+calm_time = Vector2(2.2, 3.2)
+
+[node name="CabinSteam3" type="Node2D" parent="."]
+position = Vector2(9300, -360)
+script = ExtResource("47_c5")
+size = Vector2(140, 120)
+start_delay = 0.6
+calm_time = Vector2(2.2, 3.2)
+
+[node name="CabinBark" type="Area2D" parent="."]
+position = Vector2(9715, -500)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="CabinBark"]
+shape = SubResource("RectangleShape2D_108")
+
+[node name="CabinGoon1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(8700, -360)
+respawn_time = 0
+kind = "overcoat"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = true
+look_back = Vector2(5, 9)
+patrol_span = 260
+walk_speed = 24
+
+[node name="CabinGoon2" parent="." instance=ExtResource("28_c5")]
+position = Vector2(10900, -360)
+respawn_time = 0
+kind = "overcoat"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = true
+look_back = Vector2(5, 9)
+stationary = true
+start_facing = -1
+
+[node name="Robe2" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(10186, -436)
+texture = ExtResource("66_c5")
+centered = false
+hframes = 4
+flip_h = true
+script = ExtResource("27_c5")
+witness = false
+fps = 3
+
+[node name="LockerLight" type="Area2D" parent="."]
+position = Vector2(11290, -420)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="LockerLight"]
+shape = SubResource("RectangleShape2D_109")
+
+[node name="LockerGlow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_110")
+position = Vector2(11300, -470)
+scale = Vector2(1.6, 1.6)
+texture = ExtResource("21_c5")
+
+[node name="Lockers" type="Sprite2D" parent="."]
+z_index = -14
+position = Vector2(11200, -460)
+texture = ExtResource("71_c5")
+centered = false
+
+[node name="Ticket" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(11420, -374)
+texture = ExtResource("72_c5")
+centered = false
+
+[node name="TicketSpot" type="Area2D" parent="."]
+position = Vector2(11430, -390)
+script = ExtResource("24_c5")
+verb = "READ"
+once = true
+hint_offset = Vector2(0, -40)
+
+[node name="Shape" type="CollisionShape2D" parent="TicketSpot"]
+shape = SubResource("RectangleShape2D_111")
+
+[node name="CabinLadder" type="Node2D" parent="."]
+position = Vector2(7830, -660)
+script = ExtResource("18_c5")
+side = -1
+length = 300
+
+[node name="Checkpoint14" type="Area2D" parent="."]
+position = Vector2(8020, -800)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="Checkpoint14"]
+shape = SubResource("RectangleShape2D_112")
+
+[node name="Spawn14" type="Marker2D" parent="."]
+position = Vector2(8020, -660)
+
+[node name="UpperLamp0Cord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(8300, -944, 8300, -900)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="UpperLamp0" type="StaticBody2D" parent="."]
+position = Vector2(8300, -900)
+script = ExtResource("19_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="UpperLamp0"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_113")
+
+[node name="Lamp" type="Sprite2D" parent="UpperLamp0"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("20_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="UpperLamp0"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_114")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("21_c5")
+
+[node name="Light" type="Area2D" parent="UpperLamp0"]
+position = Vector2(0, 134)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="UpperLamp0/Light"]
+shape = SubResource("RectangleShape2D_115")
+
+[node name="UpperLamp1Cord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(9600, -944, 9600, -900)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="UpperLamp1" type="StaticBody2D" parent="."]
+position = Vector2(9600, -900)
+script = ExtResource("19_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="UpperLamp1"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_116")
+
+[node name="Lamp" type="Sprite2D" parent="UpperLamp1"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("20_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="UpperLamp1"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_117")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("21_c5")
+
+[node name="Light" type="Area2D" parent="UpperLamp1"]
+position = Vector2(0, 134)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="UpperLamp1/Light"]
+shape = SubResource("RectangleShape2D_118")
+
+[node name="UpperGoon1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(8500, -660)
+respawn_time = 0
+kind = "overcoat"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = true
+look_back = Vector2(5, 9)
+patrol_span = 180
+walk_speed = 24
+
+[node name="UpperGoon2" parent="." instance=ExtResource("28_c5")]
+position = Vector2(9650, -660)
+respawn_time = 0
+kind = "overcoat"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = true
+look_back = Vector2(4, 7)
+stationary = true
+start_facing = 1
+
+[node name="Palm3" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(10200, -740)
+texture = ExtResource("69_c5")
+centered = false
+
+[node name="LiftTop" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(9015, -756)
+texture = ExtResource("62_c5")
+centered = false
+
+[node name="LiftRope" type="Sprite2D" parent="."]
+z_index = -7
+texture_repeat = 2
+position = Vector2(9046, -944)
+texture = ExtResource("73_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 8, 188)
+
+[node name="LiftSpotUp" type="Area2D" parent="."]
+position = Vector2(9050, -695)
+script = ExtResource("24_c5")
+verb = "RIDE DOWN"
+once = false
+hint_offset = Vector2(0, -60)
+
+[node name="Shape" type="CollisionShape2D" parent="LiftSpotUp"]
+shape = SubResource("RectangleShape2D_119")
+
+[node name="Duct" type="Sprite2D" parent="."]
+z_index = -4
+texture_repeat = 2
+position = Vector2(10400, -944)
+texture = ExtResource("74_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1350, 44)
+
+[node name="DuctFloorA" type="StaticBody2D" parent="."]
+position = Vector2(10750, -895)
+
+[node name="Shape" type="CollisionShape2D" parent="DuctFloorA"]
+shape = SubResource("RectangleShape2D_120")
+
+[node name="VentGrate" type="StaticBody2D" parent="."]
+position = Vector2(11130, -895)
+
+[node name="Shape" type="CollisionShape2D" parent="VentGrate"]
+shape = SubResource("RectangleShape2D_121")
+
+[node name="VentGrateArt" type="Sprite2D" parent="."]
+z_index = 3
+position = Vector2(11098, -902)
+texture = ExtResource("53_c5")
+centered = false
+
+[node name="DuctFloorB" type="StaticBody2D" parent="."]
+position = Vector2(11430, -895)
+
+[node name="Shape" type="CollisionShape2D" parent="DuctFloorB"]
+shape = SubResource("RectangleShape2D_122")
+
+[node name="VentLadder" type="Node2D" parent="."]
+position = Vector2(10400, -900)
+script = ExtResource("18_c5")
+side = 1
+length = 240
+
+[node name="VentListen" type="Area2D" parent="."]
+position = Vector2(10980, -922)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="VentListen"]
+shape = SubResource("RectangleShape2D_123")
+
+[node name="PrivateRoom" type="Sprite2D" parent="."]
+z_index = -19
+position = Vector2(10550, -960)
+texture = ExtResource("75_c5")
+centered = false
+
+[node name="CabinWallL" type="StaticBody2D" parent="."]
+position = Vector2(10556, -775)
+
+[node name="Shape" type="CollisionShape2D" parent="CabinWallL"]
+shape = SubResource("RectangleShape2D_124")
+
+[node name="Mancini" parent="." instance=ExtResource("28_c5")]
+position = Vector2(11000, -660)
+respawn_time = 0
+kind = "mancini"
+weapon = null
+run_speed = 90
+passive = true
+stationary = true
+start_facing = 1
+needs_light = true
+
+[node name="Messenger" parent="." instance=ExtResource("28_c5")]
+position = Vector2(11250, -660)
+respawn_time = 0
+kind = "tux"
+weapon = null
+run_speed = 90
+passive = true
+stationary = true
+start_facing = -1
+needs_light = true
+modulate = Color(0.12, 0.12, 0.16, 1)
+
+[node name="CabinLight" type="Area2D" parent="."]
+position = Vector2(11130, -770)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="CabinLight"]
+shape = SubResource("RectangleShape2D_125")
+
+[node name="CabinGlow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.8, 0.5, 0.5)
+z_index = -18
+material = SubResource("CanvasItemMaterial_126")
+position = Vector2(11120, -860)
+scale = Vector2(2.2, 2.2)
+texture = ExtResource("21_c5")
+
+[node name="Note" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(11222, -718)
+texture = ExtResource("72_c5")
+centered = false
+
+[node name="NoteSpot" type="Area2D" parent="."]
+position = Vector2(11225, -695)
+script = ExtResource("24_c5")
+verb = "READ"
+once = true
+hint_offset = Vector2(0, -40)
+
+[node name="Shape" type="CollisionShape2D" parent="NoteSpot"]
+shape = SubResource("RectangleShape2D_127")
+
+[node name="CabinExitLadder" type="Node2D" parent="."]
+position = Vector2(11740, -960)
+script = ExtResource("18_c5")
+side = 1
+length = 300
+
+[node name="Dome" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(8950, -1170)
+texture = ExtResource("76_c5")
+centered = false
+
+[node name="DomeLadder" type="Node2D" parent="."]
+position = Vector2(9530, -1168)
+script = ExtResource("18_c5")
+side = 1
+length = 208
+
+[node name="DomeTop" type="StaticBody2D" parent="." groups=["platform"]]
+position = Vector2(9530, -1168)
+
+[node name="Shape" type="CollisionShape2D" parent="DomeTop"]
+position = Vector2(40, 2)
+shape = SubResource("RectangleShape2D_128")
+one_way_collision = true
+
+[node name="RoofGuard" parent="." instance=ExtResource("28_c5")]
+position = Vector2(10900, -960)
+respawn_time = 0
+kind = "overcoat"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = true
+look_back = Vector2(5, 9)
+patrol_span = 180
+flashlight = true
+walk_speed = 24
+
+[node name="RoofBark" type="Area2D" parent="."]
+position = Vector2(11515, -1080)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="RoofBark"]
+shape = SubResource("RectangleShape2D_129")
+
+[node name="Hillside" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(11950, -990)
+texture = ExtResource("77_c5")
+centered = false
+
+[node name="Slope" type="StaticBody2D" parent="."]
+
+[node name="Shape" type="CollisionPolygon2D" parent="Slope"]
+polygon = PackedVector2Array(11950, -960, 12450, -960, 12850, -660, 12850, -400, 11950, -400)
+
+[node name="SlopeFill" type="Sprite2D" parent="."]
+z_index = -7
+texture_repeat = 2
+position = Vector2(11950, -470)
+texture = ExtResource("7_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 900, 730)
+
+[node name="SlopeBase" type="StaticBody2D" parent="."]
+position = Vector2(12400, -70)
+
+[node name="Shape" type="CollisionShape2D" parent="SlopeBase"]
+shape = SubResource("RectangleShape2D_130")
+
+[node name="Pine0" type="Sprite2D" parent="."]
+z_index = -9
+position = Vector2(12050, -1100)
+texture = ExtResource("78_c5")
+centered = false
+
+[node name="Pine1" type="Sprite2D" parent="."]
+z_index = -9
+position = Vector2(12270, -1100)
+texture = ExtResource("78_c5")
+centered = false
+
+[node name="Pine2" type="Sprite2D" parent="."]
+z_index = -9
+position = Vector2(12590, -973)
+texture = ExtResource("78_c5")
+centered = false
+
+[node name="Checkpoint15" type="Area2D" parent="."]
+position = Vector2(12020, -1080)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="Checkpoint15"]
+shape = SubResource("RectangleShape2D_131")
+
+[node name="Spawn15" type="Marker2D" parent="."]
+position = Vector2(12020, -960)
+
+[node name="ClubBark" type="Area2D" parent="."]
+position = Vector2(12475, -1050)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="ClubBark"]
+shape = SubResource("RectangleShape2D_132")
+
+[node name="ClubWallL" type="StaticBody2D" parent="."]
+position = Vector2(12860, -1050)
+
+[node name="Shape" type="CollisionShape2D" parent="ClubWallL"]
+shape = SubResource("RectangleShape2D_133")
+
+[node name="ClubWallR" type="StaticBody2D" parent="."]
+position = Vector2(16560, -1010)
+
+[node name="Shape" type="CollisionShape2D" parent="ClubWallR"]
+shape = SubResource("RectangleShape2D_134")
+
+[node name="ClubCeiling" type="StaticBody2D" parent="."]
+position = Vector2(14710, -1370)
+
+[node name="Shape" type="CollisionShape2D" parent="ClubCeiling"]
+shape = SubResource("RectangleShape2D_135")
+
+[node name="HallFloor" type="StaticBody2D" parent="."]
+position = Vector2(15200, -648)
+
+[node name="Shape" type="CollisionShape2D" parent="HallFloor"]
+shape = SubResource("RectangleShape2D_136")
+
+[node name="HallFloorArt" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(12850, -660)
+texture = ExtResource("79_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3720, 20)
+
+[node name="OutsideGround" type="StaticBody2D" parent="."]
+position = Vector2(17485, -535)
+
+[node name="Shape" type="CollisionShape2D" parent="OutsideGround"]
+shape = SubResource("RectangleShape2D_137")
+
+[node name="OutsideArt" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(16570, -660)
+texture = ExtResource("6_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1830, 20)
+
+[node name="OutsideFill" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(16570, -640)
+texture = ExtResource("7_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1830, 230)
+
+[node name="ClubHallWall" type="Sprite2D" parent="."]
+z_index = -20
+texture_repeat = 2
+position = Vector2(12870, -924)
+texture = ExtResource("80_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3680, 264)
+
+[node name="ClubGalleryWall" type="Sprite2D" parent="."]
+z_index = -20
+texture_repeat = 2
+position = Vector2(12870, -1144)
+texture = ExtResource("59_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3680, 204)
+
+[node name="ClubTopWall" type="Sprite2D" parent="."]
+z_index = -20
+texture_repeat = 2
+position = Vector2(12870, -1360)
+texture = ExtResource("81_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 3680, 200)
+
+[node name="ClubOuter" type="Sprite2D" parent="."]
+z_index = -5
+texture_repeat = 2
+position = Vector2(12850, -1380)
+texture = ExtResource("57_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 20, 720)
+
+[node name="GalleryFloor0" type="StaticBody2D" parent="."]
+position = Vector2(13500, -932)
+
+[node name="Shape" type="CollisionShape2D" parent="GalleryFloor0"]
+shape = SubResource("RectangleShape2D_138")
+
+[node name="GalleryFloorArt0" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(12870, -940)
+texture = ExtResource("79_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1260, 16)
+
+[node name="GalleryFloor1" type="StaticBody2D" parent="."]
+position = Vector2(15360, -932)
+
+[node name="Shape" type="CollisionShape2D" parent="GalleryFloor1"]
+shape = SubResource("RectangleShape2D_139")
+
+[node name="GalleryFloorArt1" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(14170, -940)
+texture = ExtResource("79_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2380, 16)
+
+[node name="OfficeFloor" type="StaticBody2D" parent="."]
+position = Vector2(15985, -1152)
+
+[node name="Shape" type="CollisionShape2D" parent="OfficeFloor"]
+shape = SubResource("RectangleShape2D_140")
+
+[node name="OfficeFloorArt" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(15420, -1160)
+texture = ExtResource("79_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 1130, 16)
+
+[node name="Stove" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(12930, -724)
+texture = ExtResource("82_c5")
+centered = false
+
+[node name="Cook" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(13046, -736)
+texture = ExtResource("83_c5")
+centered = false
+hframes = 4
+flip_h = true
+script = ExtResource("27_c5")
+witness = false
+fps = 3
+
+[node name="KitchenLight" type="Area2D" parent="."]
+position = Vector2(12990, -720)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="KitchenLight"]
+shape = SubResource("RectangleShape2D_141")
+
+[node name="KitchenGlow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.8, 0.5, 0.5)
+z_index = 3
+material = SubResource("CanvasItemMaterial_142")
+position = Vector2(12990, -760)
+scale = Vector2(1.4, 1.4)
+texture = ExtResource("21_c5")
+
+[node name="Roulette0" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(13240, -714)
+texture = ExtResource("84_c5")
+centered = false
+
+[node name="Roulette1" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(13590, -714)
+texture = ExtResource("84_c5")
+centered = false
+
+[node name="CardTable0" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(14395, -706)
+texture = ExtResource("85_c5")
+centered = false
+
+[node name="CardTable1" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(14745, -706)
+texture = ExtResource("85_c5")
+centered = false
+
+[node name="CardTable2" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(15145, -706)
+texture = ExtResource("85_c5")
+centered = false
+
+[node name="ClubChand0" type="Sprite2D" parent="."]
+z_index = -5
+position = Vector2(13418, -924)
+texture = ExtResource("68_c5")
+centered = false
+
+[node name="ClubChandGlow0" type="Sprite2D" parent="."]
+modulate = Color(1, 0.85, 0.55, 0.55)
+z_index = 3
+material = SubResource("CanvasItemMaterial_143")
+position = Vector2(13450, -892)
+scale = Vector2(2, 2)
+texture = ExtResource("21_c5")
+
+[node name="ClubChandLight0" type="Area2D" parent="."]
+position = Vector2(13450, -770)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="ClubChandLight0"]
+shape = SubResource("RectangleShape2D_144")
+
+[node name="ClubChand1" type="Sprite2D" parent="."]
+z_index = -5
+position = Vector2(14568, -924)
+texture = ExtResource("68_c5")
+centered = false
+
+[node name="ClubChandGlow1" type="Sprite2D" parent="."]
+modulate = Color(1, 0.85, 0.55, 0.55)
+z_index = 3
+material = SubResource("CanvasItemMaterial_145")
+position = Vector2(14600, -892)
+scale = Vector2(2, 2)
+texture = ExtResource("21_c5")
+
+[node name="ClubChandLight1" type="Area2D" parent="."]
+position = Vector2(14600, -770)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="ClubChandLight1"]
+shape = SubResource("RectangleShape2D_146")
+
+[node name="ClubChand2" type="Sprite2D" parent="."]
+z_index = -5
+position = Vector2(15768, -924)
+texture = ExtResource("68_c5")
+centered = false
+
+[node name="ClubChandGlow2" type="Sprite2D" parent="."]
+modulate = Color(1, 0.85, 0.55, 0.55)
+z_index = 3
+material = SubResource("CanvasItemMaterial_147")
+position = Vector2(15800, -892)
+scale = Vector2(2, 2)
+texture = ExtResource("21_c5")
+
+[node name="ClubChandLight2" type="Area2D" parent="."]
+position = Vector2(15800, -770)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="ClubChandLight2"]
+shape = SubResource("RectangleShape2D_148")
+
+[node name="Gambler1" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(13240, -660)
+texture = ExtResource("86_c5")
+centered = false
+offset = Vector2(-20, -80)
+hframes = 4
+script = ExtResource("27_c5")
+witness = false
+
+[node name="Gambler2" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(13380, -660)
+texture = ExtResource("87_c5")
+centered = false
+offset = Vector2(-20, -80)
+flip_h = true
+hframes = 4
+script = ExtResource("27_c5")
+witness = false
+
+[node name="Gambler3" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(13700, -660)
+texture = ExtResource("88_c5")
+centered = false
+offset = Vector2(-20, -80)
+flip_h = true
+hframes = 4
+script = ExtResource("27_c5")
+witness = false
+
+[node name="Gambler4" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(14400, -660)
+texture = ExtResource("89_c5")
+centered = false
+offset = Vector2(-20, -64)
+hframes = 4
+script = ExtResource("27_c5")
+witness = false
+
+[node name="Gambler5" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(14860, -660)
+texture = ExtResource("90_c5")
+centered = false
+offset = Vector2(-20, -64)
+flip_h = true
+hframes = 4
+script = ExtResource("27_c5")
+witness = false
+
+[node name="Gambler6" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(15250, -660)
+texture = ExtResource("87_c5")
+centered = false
+offset = Vector2(-20, -80)
+hframes = 4
+script = ExtResource("27_c5")
+witness = false
+
+[node name="Family1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(13900, -660)
+respawn_time = 0
+kind = "tux"
+weapon = null
+run_speed = 90
+passive = true
+stationary = true
+start_facing = -1
+
+[node name="Family2" parent="." instance=ExtResource("28_c5")]
+position = Vector2(15420, -660)
+respawn_time = 0
+kind = "overcoat"
+weapon = null
+run_speed = 90
+passive = true
+stationary = true
+start_facing = 1
+
+[node name="HallGoon1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(14250, -660)
+respawn_time = 0
+kind = "tux"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = true
+look_back = Vector2(5, 9)
+patrol_span = 160
+walk_speed = 24
+
+[node name="HallGoon2" parent="." instance=ExtResource("28_c5")]
+position = Vector2(16000, -660)
+respawn_time = 0
+kind = "tux"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = true
+look_back = Vector2(4, 7)
+stationary = true
+start_facing = -1
+
+[node name="HallBark" type="Area2D" parent="."]
+position = Vector2(13215, -780)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="HallBark"]
+shape = SubResource("RectangleShape2D_149")
+
+[node name="GalleryLadder" type="Node2D" parent="."]
+position = Vector2(14130, -940)
+script = ExtResource("18_c5")
+side = -1
+length = 280
+
+[node name="Checkpoint16" type="Area2D" parent="."]
+position = Vector2(14200, -1040)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="Checkpoint16"]
+shape = SubResource("RectangleShape2D_150")
+
+[node name="Spawn16" type="Marker2D" parent="."]
+position = Vector2(14210, -940)
+
+[node name="BarBack" type="Sprite2D" parent="."]
+z_index = -14
+position = Vector2(14700, -1064)
+texture = ExtResource("91_c5")
+centered = false
+
+[node name="BarCounter" type="Sprite2D" parent="."]
+z_index = -4
+position = Vector2(14700, -1000)
+texture = ExtResource("92_c5")
+centered = false
+
+[node name="BarLight" type="Area2D" parent="."]
+position = Vector2(14860, -1000)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="BarLight"]
+shape = SubResource("RectangleShape2D_151")
+
+[node name="BarGlow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.8, 0.5, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_152")
+position = Vector2(14860, -1040)
+scale = Vector2(2.2, 2.2)
+texture = ExtResource("21_c5")
+
+[node name="HighRoller1" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(14500, -940)
+texture = ExtResource("90_c5")
+centered = false
+offset = Vector2(-20, -64)
+hframes = 4
+script = ExtResource("27_c5")
+witness = false
+
+[node name="HighRoller2" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(15300, -940)
+texture = ExtResource("89_c5")
+centered = false
+offset = Vector2(-20, -64)
+flip_h = true
+hframes = 4
+script = ExtResource("27_c5")
+witness = false
+
+[node name="GalleryGoon" parent="." instance=ExtResource("28_c5")]
+position = Vector2(15200, -940)
+respawn_time = 0
+kind = "tux"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = true
+look_back = Vector2(3, 6)
+patrol_span = 150
+walk_speed = 22
+
+[node name="OfficeLadder" type="Node2D" parent="."]
+position = Vector2(15420, -1160)
+script = ExtResource("18_c5")
+side = 1
+length = 220
+
+[node name="Bookshelf" type="Sprite2D" parent="."]
+z_index = -14
+position = Vector2(16280, -1310)
+texture = ExtResource("93_c5")
+centered = false
+
+[node name="Desk" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(15900, -1210)
+texture = ExtResource("94_c5")
+centered = false
+
+[node name="DeskLamp" type="Sprite2D" parent="."]
+z_index = -5
+position = Vector2(15920, -1234)
+texture = ExtResource("95_c5")
+centered = false
+
+[node name="OfficeLight" type="Area2D" parent="."]
+position = Vector2(15970, -1215)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="OfficeLight"]
+shape = SubResource("RectangleShape2D_153")
+
+[node name="OfficeGlow" type="Sprite2D" parent="."]
+modulate = Color(1, 0.85, 0.5, 0.5)
+z_index = 3
+material = SubResource("CanvasItemMaterial_154")
+position = Vector2(15930, -1226)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("21_c5")
+
+[node name="Gentry" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(16086, -1236)
+texture = ExtResource("96_c5")
+centered = false
+hframes = 4
+flip_h = true
+script = ExtResource("27_c5")
+witness = false
+fps = 1.6
+
+[node name="GentrySpot" type="Area2D" parent="."]
+position = Vector2(16100, -1190)
+script = ExtResource("24_c5")
+verb = "TALK"
+once = true
+hint_offset = Vector2(0, -60)
+
+[node name="Shape" type="CollisionShape2D" parent="GentrySpot"]
+shape = SubResource("RectangleShape2D_155")
+
+[node name="OfficeGoon" parent="." instance=ExtResource("28_c5")]
+position = Vector2(15700, -1160)
+respawn_time = 0
+kind = "tux"
+weapon = null
+run_speed = 90
+whistle = true
+needs_light = true
+look_back = Vector2(5, 9)
+patrol_span = 90
+walk_speed = 22
+
+[node name="StaffLiftTop" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(16470, -1256)
+texture = ExtResource("97_c5")
+centered = false
+
+[node name="StaffSpot" type="Area2D" parent="."]
+position = Vector2(16495, -1190)
+script = ExtResource("24_c5")
+verb = "RIDE DOWN"
+once = true
+hint_offset = Vector2(0, -60)
+
+[node name="Shape" type="CollisionShape2D" parent="StaffSpot"]
+shape = SubResource("RectangleShape2D_156")
+
+[node name="CountFloor" type="StaticBody2D" parent="."]
+position = Vector2(16250, -402)
+
+[node name="Shape" type="CollisionShape2D" parent="CountFloor"]
+shape = SubResource("RectangleShape2D_157")
+
+[node name="CountFloorArt" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+modulate = Color(0.7, 0.7, 0.72, 1)
+position = Vector2(14950, -410)
+texture = ExtResource("55_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2600, 16)
+
+[node name="CountWall" type="Sprite2D" parent="."]
+z_index = -20
+texture_repeat = 2
+position = Vector2(14950, -636)
+texture = ExtResource("98_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2600, 226)
+
+[node name="CountWallR" type="StaticBody2D" parent="."]
+position = Vector2(17560, -390)
+
+[node name="Shape" type="CollisionShape2D" parent="CountWallR"]
+shape = SubResource("RectangleShape2D_158")
+
+[node name="VaultBlock" type="StaticBody2D" parent="."]
+position = Vector2(13890, -513)
+
+[node name="Shape" type="CollisionShape2D" parent="VaultBlock"]
+shape = SubResource("RectangleShape2D_159")
+
+[node name="VaultBlockArt" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(12850, -636)
+texture = ExtResource("7_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 2080, 246)
+
+[node name="StaffLiftBottom" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(16470, -506)
+texture = ExtResource("97_c5")
+centered = false
+
+[node name="Checkpoint17" type="Area2D" parent="."]
+position = Vector2(16430, -525)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="Checkpoint17"]
+shape = SubResource("RectangleShape2D_160")
+
+[node name="Spawn17" type="Marker2D" parent="."]
+position = Vector2(16500, -410)
+
+[node name="MoneyTable0" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(15225, -460)
+texture = ExtResource("99_c5")
+centered = false
+
+[node name="Cover0" type="StaticBody2D" parent="." groups=["ship_cover"]]
+position = Vector2(15300, -420)
+script = ExtResource("100_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="Cover0"]
+shape = SubResource("RectangleShape2D_161")
+
+[node name="Sprite" type="Sprite2D" parent="Cover0"]
+z_index = -1
+position = Vector2(-15, -10)
+texture = ExtResource("101_c5")
+centered = false
+
+[node name="MoneyTable1" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(15875, -460)
+texture = ExtResource("99_c5")
+centered = false
+
+[node name="Cover1" type="StaticBody2D" parent="." groups=["ship_cover"]]
+position = Vector2(15950, -420)
+script = ExtResource("100_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="Cover1"]
+shape = SubResource("RectangleShape2D_162")
+
+[node name="Sprite" type="Sprite2D" parent="Cover1"]
+z_index = -1
+position = Vector2(-15, -10)
+texture = ExtResource("101_c5")
+centered = false
+
+[node name="MoneyTable2" type="Sprite2D" parent="."]
+z_index = -6
+position = Vector2(16825, -460)
+texture = ExtResource("99_c5")
+centered = false
+
+[node name="Cover2" type="StaticBody2D" parent="." groups=["ship_cover"]]
+position = Vector2(16900, -420)
+script = ExtResource("100_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="Cover2"]
+shape = SubResource("RectangleShape2D_163")
+
+[node name="Sprite" type="Sprite2D" parent="Cover2"]
+z_index = -1
+position = Vector2(-15, -10)
+texture = ExtResource("101_c5")
+centered = false
+
+[node name="CountLamp1Cord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(15500, -636, 15500, -560)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="CountLamp1" type="StaticBody2D" parent="."]
+position = Vector2(15500, -560)
+script = ExtResource("19_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="CountLamp1"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_164")
+
+[node name="Lamp" type="Sprite2D" parent="CountLamp1"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("20_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="CountLamp1"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_165")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("21_c5")
+
+[node name="Light" type="Area2D" parent="CountLamp1"]
+position = Vector2(0, 89)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="CountLamp1/Light"]
+shape = SubResource("RectangleShape2D_166")
+
+[node name="CountLamp2Cord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(16700, -636, 16700, -560)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="CountLamp2" type="StaticBody2D" parent="."]
+position = Vector2(16700, -560)
+script = ExtResource("19_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="CountLamp2"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_167")
+
+[node name="Lamp" type="Sprite2D" parent="CountLamp2"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("20_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="CountLamp2"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_168")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("21_c5")
+
+[node name="Light" type="Area2D" parent="CountLamp2"]
+position = Vector2(0, 89)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="CountLamp2/Light"]
+shape = SubResource("RectangleShape2D_169")
+
+[node name="Count1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(15250, -410)
+respawn_time = 0
+kind = "overcoat"
+weapon = ExtResource("102_c5")
+pellets = 1
+spread_deg = 3
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(0.9, 1.4)
+sight_range = 280
+stationary = true
+start_facing = 1
+
+[node name="Count2" parent="." instance=ExtResource("103_c5")]
+position = Vector2(15750, -410)
+respawn_time = 0
+kind = "overcoat"
+stationary = true
+start_facing = 1
+look_back = Vector2(5, 8)
+
+[node name="Count3" parent="." instance=ExtResource("28_c5")]
+position = Vector2(17050, -410)
+respawn_time = 0
+kind = "coppola"
+stationary = true
+start_facing = -1
+
+[node name="Count4" parent="." instance=ExtResource("28_c5")]
+position = Vector2(17350, -410)
+respawn_time = 0
+kind = "overcoat"
+weapon = ExtResource("102_c5")
+pellets = 1
+spread_deg = 3
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(0.9, 1.4)
+sight_range = 280
+stationary = true
+start_facing = -1
+look_back = Vector2(4, 7)
+
+[node name="TntCrate" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(15010, -440)
+texture = ExtResource("104_c5")
+centered = false
+
+[node name="TntSpot" type="Area2D" parent="."]
+position = Vector2(15030, -435)
+script = ExtResource("24_c5")
+verb = "TAKE"
+once = false
+hint_offset = Vector2(0, -40)
+
+[node name="Shape" type="CollisionShape2D" parent="TntSpot"]
+shape = SubResource("RectangleShape2D_170")
+
+[node name="CountAmmo" parent="." instance=ExtResource("45_c5")]
+position = Vector2(16150, -422)
+
+[node name="CountFood" parent="." instance=ExtResource("40_c5")]
+position = Vector2(17450, -420)
+kind = &"medkit"
+
+[node name="CashLadder" type="Node2D" parent="."]
+position = Vector2(14950, -410)
+script = ExtResource("18_c5")
+side = 1
+length = 270
+
+[node name="CountBark" type="Area2D" parent="."]
+position = Vector2(16310, -525)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="CountBark"]
+shape = SubResource("RectangleShape2D_171")
+
+[node name="CashFloorA" type="StaticBody2D" parent="."]
+position = Vector2(13505, -60)
+
+[node name="Shape" type="CollisionShape2D" parent="CashFloorA"]
+shape = SubResource("RectangleShape2D_172")
+
+[node name="CashFloorB" type="StaticBody2D" parent="."]
+position = Vector2(16000, -60)
+
+[node name="Shape" type="CollisionShape2D" parent="CashFloorB"]
+shape = SubResource("RectangleShape2D_173")
+
+[node name="CashFloorArt" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+modulate = Color(0.7, 0.7, 0.72, 1)
+position = Vector2(13450, -140)
+texture = ExtResource("55_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 4100, 16)
+
+[node name="CashEarth" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(13450, -124)
+texture = ExtResource("7_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 4950, 144)
+
+[node name="CashWallL" type="StaticBody2D" parent="."]
+position = Vector2(13150, -65)
+
+[node name="Shape" type="CollisionShape2D" parent="CashWallL"]
+shape = SubResource("RectangleShape2D_174")
+
+[node name="CashWallLArt" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(12850, -390)
+texture = ExtResource("7_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 600, 650)
+
+[node name="CashWall" type="Sprite2D" parent="."]
+z_index = -20
+texture_repeat = 2
+position = Vector2(13450, -390)
+texture = ExtResource("98_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 4100, 250)
+
+[node name="CashWallR" type="StaticBody2D" parent="."]
+position = Vector2(17560, -275)
+
+[node name="Shape" type="CollisionShape2D" parent="CashWallR"]
+shape = SubResource("RectangleShape2D_175")
+
+[node name="OutsideEarth" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(17570, -410)
+texture = ExtResource("7_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 830, 430)
+
+[node name="OutsideBlock" type="StaticBody2D" parent="."]
+position = Vector2(17985, -275)
+
+[node name="Shape" type="CollisionShape2D" parent="OutsideBlock"]
+shape = SubResource("RectangleShape2D_176")
+
+[node name="VaultInside" type="Sprite2D" parent="."]
+z_index = -19
+position = Vector2(13470, -420)
+texture = ExtResource("105_c5")
+centered = false
+
+[node name="VaultTop" type="StaticBody2D" parent="."]
+position = Vector2(14262, -320)
+
+[node name="Shape" type="CollisionShape2D" parent="VaultTop"]
+shape = SubResource("RectangleShape2D_177")
+
+[node name="VaultDoor" type="StaticBody2D" parent="."]
+position = Vector2(14262, -195)
+script = ExtResource("106_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="VaultDoor"]
+shape = SubResource("RectangleShape2D_178")
+
+[node name="Sprite" type="Sprite2D" parent="VaultDoor"]
+z_index = 4
+position = Vector2(-12, -55)
+texture = ExtResource("107_c5")
+centered = false
+
+[node name="MoneyBag0" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(13700, -162)
+texture = ExtResource("108_c5")
+centered = false
+
+[node name="MoneyBag1" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(13950, -162)
+texture = ExtResource("108_c5")
+centered = false
+
+[node name="HatchLadder" type="Node2D" parent="."]
+position = Vector2(13600, -140)
+script = ExtResource("18_c5")
+side = 1
+length = 260
+
+[node name="Checkpoint18" type="Area2D" parent="."]
+position = Vector2(14320, -260)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="Checkpoint18"]
+shape = SubResource("RectangleShape2D_179")
+
+[node name="Spawn18" type="Marker2D" parent="."]
+position = Vector2(14360, -140)
+
+[node name="CashLamp1Cord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(14700, -390, 14700, -300)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="CashLamp1" type="StaticBody2D" parent="."]
+position = Vector2(14700, -300)
+script = ExtResource("19_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="CashLamp1"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_180")
+
+[node name="Lamp" type="Sprite2D" parent="CashLamp1"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("20_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="CashLamp1"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_181")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("21_c5")
+
+[node name="Light" type="Area2D" parent="CashLamp1"]
+position = Vector2(0, 94)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="CashLamp1/Light"]
+shape = SubResource("RectangleShape2D_182")
+
+[node name="CashLamp2Cord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(16300, -390, 16300, -300)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="CashLamp2" type="StaticBody2D" parent="."]
+position = Vector2(16300, -300)
+script = ExtResource("19_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="CashLamp2"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_183")
+
+[node name="Lamp" type="Sprite2D" parent="CashLamp2"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("20_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="CashLamp2"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_184")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("21_c5")
+
+[node name="Light" type="Area2D" parent="CashLamp2"]
+position = Vector2(0, 94)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="CashLamp2/Light"]
+shape = SubResource("RectangleShape2D_185")
+
+[node name="Cash1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(14700, -140)
+respawn_time = 0
+kind = "overcoat"
+weapon = ExtResource("102_c5")
+pellets = 1
+spread_deg = 3
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(0.9, 1.4)
+sight_range = 280
+stationary = true
+start_facing = -1
+look_back = Vector2(5, 8)
+
+[node name="Cash2" parent="." instance=ExtResource("103_c5")]
+position = Vector2(15350, -140)
+respawn_time = 0
+kind = "overcoat"
+patrol_span = 120
+
+[node name="Cash3" parent="." instance=ExtResource("28_c5")]
+position = Vector2(16050, -140)
+respawn_time = 0
+kind = "coppola"
+stationary = true
+start_facing = -1
+
+[node name="Cash4" parent="." instance=ExtResource("28_c5")]
+position = Vector2(16800, -140)
+respawn_time = 0
+kind = "overcoat"
+weapon = ExtResource("102_c5")
+pellets = 1
+spread_deg = 3
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(0.9, 1.4)
+sight_range = 280
+patrol_span = 100
+
+[node name="Cash5" parent="." instance=ExtResource("28_c5")]
+position = Vector2(17350, -140)
+respawn_time = 0
+kind = "overcoat"
+weapon = ExtResource("102_c5")
+pellets = 1
+spread_deg = 3
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(0.9, 1.4)
+sight_range = 280
+stationary = true
+start_facing = -1
+
+[node name="CashAmmo" parent="." instance=ExtResource("45_c5")]
+position = Vector2(15700, -152)
+
+[node name="CashFood" parent="." instance=ExtResource("40_c5")]
+position = Vector2(17450, -150)
+
+[node name="VaultBark" type="Area2D" parent="."]
+position = Vector2(14610, -260)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="VaultBark"]
+shape = SubResource("RectangleShape2D_186")
+
+[node name="TunnelFloor" type="StaticBody2D" parent="."]
+position = Vector2(15925, 190)
+
+[node name="Shape" type="CollisionShape2D" parent="TunnelFloor"]
+shape = SubResource("RectangleShape2D_187")
+
+[node name="TunnelWallL" type="StaticBody2D" parent="."]
+position = Vector2(13440, 70)
+
+[node name="Shape" type="CollisionShape2D" parent="TunnelWallL"]
+shape = SubResource("RectangleShape2D_188")
+
+[node name="TunnelWall" type="Sprite2D" parent="."]
+z_index = -20
+texture_repeat = 2
+position = Vector2(13450, 20)
+texture = ExtResource("109_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 4950, 100)
+
+[node name="TunnelRails" type="Sprite2D" parent="."]
+z_index = -1
+texture_repeat = 2
+position = Vector2(13450, 110)
+texture = ExtResource("110_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 4950, 10)
+
+[node name="TunnelBed" type="Sprite2D" parent="."]
+z_index = -2
+texture_repeat = 2
+position = Vector2(13450, 120)
+texture = ExtResource("7_c5")
+centered = false
+region_enabled = true
+region_rect = Rect2(0, 0, 4950, 140)
+
+[node name="Timber0" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(13668, 10)
+texture = ExtResource("111_c5")
+centered = false
+
+[node name="Timber1" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(13988, 10)
+texture = ExtResource("111_c5")
+centered = false
+
+[node name="Timber2" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(14308, 10)
+texture = ExtResource("111_c5")
+centered = false
+
+[node name="Timber3" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(14628, 10)
+texture = ExtResource("111_c5")
+centered = false
+
+[node name="Timber4" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(14948, 10)
+texture = ExtResource("111_c5")
+centered = false
+
+[node name="Timber5" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(15268, 10)
+texture = ExtResource("111_c5")
+centered = false
+
+[node name="Timber6" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(15588, 10)
+texture = ExtResource("111_c5")
+centered = false
+
+[node name="Timber7" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(15908, 10)
+texture = ExtResource("111_c5")
+centered = false
+
+[node name="Timber8" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(16228, 10)
+texture = ExtResource("111_c5")
+centered = false
+
+[node name="Timber9" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(16548, 10)
+texture = ExtResource("111_c5")
+centered = false
+
+[node name="Timber10" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(16868, 10)
+texture = ExtResource("111_c5")
+centered = false
+
+[node name="Timber11" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(17188, 10)
+texture = ExtResource("111_c5")
+centered = false
+
+[node name="Timber12" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(17508, 10)
+texture = ExtResource("111_c5")
+centered = false
+
+[node name="Timber13" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(17828, 10)
+texture = ExtResource("111_c5")
+centered = false
+
+[node name="Timber14" type="Sprite2D" parent="."]
+z_index = -10
+position = Vector2(18148, 10)
+texture = ExtResource("111_c5")
+centered = false
+
+[node name="TunnelLantern0Cord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(14400, 20, 14400, 30)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="TunnelLantern0" type="StaticBody2D" parent="."]
+position = Vector2(14400, 30)
+script = ExtResource("19_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="TunnelLantern0"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_189")
+
+[node name="Lamp" type="Sprite2D" parent="TunnelLantern0"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("20_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="TunnelLantern0"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_190")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("21_c5")
+
+[node name="Light" type="Area2D" parent="TunnelLantern0"]
+position = Vector2(0, 59)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="TunnelLantern0/Light"]
+shape = SubResource("RectangleShape2D_191")
+
+[node name="TunnelLantern1Cord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(15600, 20, 15600, 30)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="TunnelLantern1" type="StaticBody2D" parent="."]
+position = Vector2(15600, 30)
+script = ExtResource("19_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="TunnelLantern1"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_192")
+
+[node name="Lamp" type="Sprite2D" parent="TunnelLantern1"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("20_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="TunnelLantern1"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_193")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("21_c5")
+
+[node name="Light" type="Area2D" parent="TunnelLantern1"]
+position = Vector2(0, 59)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="TunnelLantern1/Light"]
+shape = SubResource("RectangleShape2D_194")
+
+[node name="TunnelLantern2Cord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(16800, 20, 16800, 30)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="TunnelLantern2" type="StaticBody2D" parent="."]
+position = Vector2(16800, 30)
+script = ExtResource("19_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="TunnelLantern2"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_195")
+
+[node name="Lamp" type="Sprite2D" parent="TunnelLantern2"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("20_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="TunnelLantern2"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_196")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("21_c5")
+
+[node name="Light" type="Area2D" parent="TunnelLantern2"]
+position = Vector2(0, 59)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="TunnelLantern2/Light"]
+shape = SubResource("RectangleShape2D_197")
+
+[node name="TunnelLantern3Cord" type="Line2D" parent="."]
+z_index = -3
+points = PackedVector2Array(18000, 20, 18000, 30)
+width = 1
+default_color = Color(0.12, 0.1, 0.1, 1)
+
+[node name="TunnelLantern3" type="StaticBody2D" parent="."]
+position = Vector2(18000, 30)
+script = ExtResource("19_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="TunnelLantern3"]
+position = Vector2(0, 8)
+shape = SubResource("RectangleShape2D_198")
+
+[node name="Lamp" type="Sprite2D" parent="TunnelLantern3"]
+z_index = -2
+position = Vector2(-15, 0)
+texture = ExtResource("20_c5")
+centered = false
+
+[node name="Glow" type="Sprite2D" parent="TunnelLantern3"]
+modulate = Color(1, 0.85, 0.55, 0.45)
+z_index = 3
+material = SubResource("CanvasItemMaterial_199")
+position = Vector2(0, 14)
+scale = Vector2(1.3, 1.3)
+texture = ExtResource("21_c5")
+
+[node name="Light" type="Area2D" parent="TunnelLantern3"]
+position = Vector2(0, 59)
+script = ExtResource("22_c5")
+
+[node name="Shape" type="CollisionShape2D" parent="TunnelLantern3/Light"]
+shape = SubResource("RectangleShape2D_200")
+
+[node name="Cart0" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(14610, 72)
+texture = ExtResource("112_c5")
+centered = false
+
+[node name="CartBody0" type="StaticBody2D" parent="."]
+position = Vector2(14650, 106)
+
+[node name="Shape" type="CollisionShape2D" parent="CartBody0"]
+shape = SubResource("RectangleShape2D_201")
+
+[node name="Cart1" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(15860, 72)
+texture = ExtResource("113_c5")
+centered = false
+
+[node name="CartBody1" type="StaticBody2D" parent="."]
+position = Vector2(15900, 106)
+
+[node name="Shape" type="CollisionShape2D" parent="CartBody1"]
+shape = SubResource("RectangleShape2D_202")
+
+[node name="Cart2" type="Sprite2D" parent="."]
+z_index = -3
+position = Vector2(17060, 72)
+texture = ExtResource("112_c5")
+centered = false
+
+[node name="CartBody2" type="StaticBody2D" parent="."]
+position = Vector2(17100, 106)
+
+[node name="Shape" type="CollisionShape2D" parent="CartBody2"]
+shape = SubResource("RectangleShape2D_203")
+
+[node name="Tunnel1" parent="." instance=ExtResource("28_c5")]
+position = Vector2(15000, 120)
+respawn_time = 0
+kind = "overcoat"
+weapon = ExtResource("102_c5")
+pellets = 1
+spread_deg = 3
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(0.9, 1.4)
+sight_range = 280
+stationary = true
+start_facing = -1
+needs_light = true
+look_back = Vector2(5, 8)
+
+[node name="Tunnel2" parent="." instance=ExtResource("28_c5")]
+position = Vector2(15700, 120)
+respawn_time = 0
+kind = "overcoat"
+weapon = ExtResource("102_c5")
+pellets = 1
+spread_deg = 3
+bullet_lifetime = 1.4
+preferred_range = 0
+cooldown = Vector2(0.9, 1.4)
+sight_range = 280
+patrol_span = 140
+needs_light = true
+
+[node name="Tunnel3" parent="." instance=ExtResource("103_c5")]
+position = Vector2(16500, 120)
+respawn_time = 0
+kind = "overcoat"
+stationary = true
+start_facing = -1
+needs_light = true
+
+[node name="Tunnel4" parent="." instance=ExtResource("28_c5")]
+position = Vector2(17400, 120)
+respawn_time = 0
+kind = "coppola"
+stationary = true
+start_facing = -1
+needs_light = true
+look_back = Vector2(4, 7)
+
+[node name="TunnelAmmo" parent="." instance=ExtResource("45_c5")]
+position = Vector2(16100, 108)
+
+[node name="TunnelFood" parent="." instance=ExtResource("40_c5")]
+position = Vector2(17700, 110)
+kind = &"medkit"
+
+[node name="ExitTunnel" type="Area2D" parent="."]
+position = Vector2(18330, 70)
+collision_layer = 0
+collision_mask = 2
+
+[node name="Shape" type="CollisionShape2D" parent="ExitTunnel"]
+shape = SubResource("RectangleShape2D_204")
+
+[node name="Ricco" parent="." instance=ExtResource("114_c5")]
+position = Vector2(150, 0)
+
+[node name="HUD" parent="." instance=ExtResource("115_c5")]
+position = Vector2(0, 0)

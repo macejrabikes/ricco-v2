@@ -90,7 +90,7 @@ func _build() -> void:
 			mug.draw_string(FONT, Vector2(8, y - 2), "%d'" % (6 - i), HORIZONTAL_ALIGNMENT_LEFT, -1, 8, Color(DIM, 0.6))
 		mug.draw_rect(Rect2(Vector2.ZERO, mug.size), CREAM, false, 1.0)
 		mug.draw_rect(Rect2(Vector2(48, 78), Vector2(80, 26)), Color8(20, 20, 22))
-		mug.draw_string(FONT, Vector2(54, 88), "CHICAGO P.D.", HORIZONTAL_ALIGNMENT_LEFT, -1, 8, CREAM)
+		mug.draw_string(FONT, Vector2(54, 88), str(_info().get("dept", "CHICAGO P.D.")), HORIZONTAL_ALIGNMENT_LEFT, -1, 8, CREAM)
 		mug.draw_string(FONT, Vector2(60, 100), "No. %05d" % (1927 + randi() % 80000), HORIZONTAL_ALIGNMENT_LEFT, -1, 8, CREAM))
 	_root.add_child(mug)
 	# silueta tučniaka v klobúku na kartičke
@@ -117,7 +117,8 @@ func _build() -> void:
 	stamp.rotation = -0.12
 	_root.add_child(stamp)
 	var l := Label.new()
-	l.text = LINES.pick_random() + "\nTHE CHAPTER STARTS OVER."
+	var info := _info()
+	l.text = str(info.get("line", LINES.pick_random())) + "\n" + str(info.get("tail", "THE CHAPTER STARTS OVER."))
 	l.add_theme_font_override(&"font", FONT)
 	l.add_theme_font_size_override(&"font_size", 8)
 	l.add_theme_color_override(&"font_color", CREAM)
@@ -154,6 +155,14 @@ func _input(event: InputEvent) -> void:
 	await get_tree().create_timer(1.0, true, false, true).timeout
 	_active = false
 	queue_free()
+
+
+## Level môže zmeniť texty (kapitola VI – šerif v Hot Springs): metóda arrest_info() -> {dept, line, tail}
+func _info() -> Dictionary:
+	var scene := get_tree().current_scene if is_inside_tree() else null
+	if scene and scene.has_method(&"arrest_info"):
+		return scene.arrest_info()
+	return {}
 
 
 func _exit_tree() -> void:

@@ -46,6 +46,16 @@ const LIST := [
 		"WATER STOP, 1909", ["SOMEWHERE IN KANSAS.", "THE TRAIN STOPPED FOR", "WATER. SHE WANTED TO", "GO BACK. I DIDN'T. - V."]],
 	["ch6_rusty", "res://levels/level6/rail.tscn", Vector2(-400, -400), 6,   # visí pod mostom 2 – rail.gd ho prevesí na most
 		"RUSTY, 1916", ["RUSTY DUNN. RODE EVERY", "FREIGHT FROM HERE TO", "FRISCO. NEVER PAID ONCE.", "NEITHER DID I."]],
+	["ch6_springs", "res://levels/level6/springs.tscn", Vector2(2600, -634), 6,
+		"HOT SPRINGS, 1913", ["MARGARET TOOK THE WATERS.", "I TOOK THE CARD TABLES.", "WE BOTH CAME HOME", "LIGHTER. - V."]],
+	["ch6_dome", "res://levels/level6/springs.tscn", Vector2(9568, -1182), 6,
+		"THE SOVEREIGN, 1921", ["SALVATORE AND ME UNDER", "THE GLASS ROOF. HE SAID", "'SOMEDAY, VITO, WE'LL", "OWN THE SKY.' HE MEANT IT."]],
+	["ch6_club", "res://levels/level6/springs.tscn", Vector2(15000, -954), 6,
+		"OZARK CLUB, 1924", ["GENTRY DEALT. I LOST", "MY WATCH, MY HAT AND", "A FIGHT WITH A COWBOY.", "BEST NIGHT IN ARKANSAS."]],
+	["ch6_mill", "res://levels/level6/ozarks.tscn", Vector2(1500, -372), 6,
+		"THE SAWMILL, 1905", ["FIRST JOB IN AMERICA:", "STACKING PINE FOR A", "DOLLAR A DAY. SALVATORE", "STACKED. I SUPERVISED."]],
+	["ch6_crane", "res://levels/level6/ozarks.tscn", Vector2(3300, -274), 6,
+		"THE MOUNTAINS, 1913", ["MARGARET WANTED TO SEE", "THE OZARKS FROM ABOVE.", "WE CLIMBED A FIRE TOWER.", "SHE WASN'T SCARED. I WAS."]],
 ]
 
 
